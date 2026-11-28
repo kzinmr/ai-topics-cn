@@ -1,7 +1,7 @@
 ---
 title: "MiniMax Group（稀宇科技）— 中国AIユニコーン、Talkie・Hailuo AIでグローバル展開"
 created: 2026-06-02
-updated: 2026-09-01
+updated: 2026-11-28
 tags: [company, ai, llm, china, text-to-video, ai-character, generative-ai, stock-100, video-generation]
 aliases: ["MiniMax", "稀宇科技", "Xīyǔ Kējì", "MiniMax Group Inc."]
 source_lang: zh-CN
@@ -196,6 +196,13 @@ MaxClaw（OpenClaw系第一梯隊適応）と阿里云 ACK/ACS の連携が、Ag
 IDC調査: AI推論が全token使用量・API呼び出しの47%。計算力の重心は「大規模post-training・inference実行＝Agent中心シナリオ」へ移行中。数十万Agentを7×24で collective 稼働する世界では、ACK/ACS等のコンテナサービスが「AI超级计算机のクラウドネイティブOS」になる、という位置づけ。
 
 **出典**: ChinAI #355（Jeff Ding、Synced/机器之心記事翻訳）— raw: `wiki/raw/articles/substack.com--redirect-070ac3dd-...--5315241b.md`
+
+## 2026年11月: 内部前沿モデルの「逆向工程」能力評価 — 200万行 Rust でクローズドバイナリ解析ソフトを機能複製（プレビューのみ・単一ソース・未検証）
+
+- **主張（見出し・プレビューのみ）**: 掘金「AI 写了 200 万行 Rust 克隆闭源二进制分析软件，软件保护的旧防线还稳吗」（可夫小子、本文日付 2026-11-28、score 0）によると、**2026-11-28 に MiniMax が内部前沿モデルの逆向工程（リバースエンジニアリング）能力評価レポートを公表**。隔離環境で内部モデルに**マルチエージェントを自律調度**させ、知名クローズドの**バイナリ解析ソフトウェア（IDA Pro 系か）のエンドツーエンド機能複製**を実験、その結果として **200 万行の Rust** によるクローンが得られたとされる。記事本文は「软件保护的旧防线还稳吗」（ソフトウェア保護の旧来の防御線はまだ保つのか）という問題提起で終わる解説系。本文はプレビュー止まりでレポート一次文書・再現条件は未受領。
+- **位置づけ（推論）**: 既存の Anthropic「逆向工程告発」チェーン（2026-02 NYT、上記 Sources）とは逆に、**自社モデルの逆向工程能力を企業側が主動的にベンチマーク化**した例として注目。ただし単一ソース・プレビューのみであり、公表主体が MiniMax 公式かメディア報じ分けかは未検証。
+
+> **出典**: 掘金 [post/7713039104955744306](https://juejin.cn/post/7713039104955744306)（可夫小子、収集 2026-11-28）[T3・プレビューのみ・単一ソース・未検証]
 
 ## Sources
 
