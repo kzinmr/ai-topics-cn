@@ -1,7 +1,7 @@
 ---
 title: "量化/Quantization — LLMの効率的な推論技術"
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-11-28
 tags: [concept, quantization, llm, optimization, inference, gpu, gpu-cloud, huggingface-hub]
 aliases: ["量化", "quantization", "LLM量化", "GGUF", "GPTQ", "AWQ", "INT8", "FP8", "量化技術", "模型量化"]
 source_lang: zh-CN
@@ -159,6 +159,13 @@ Hugging Face Hubは**量化済みモデル**の主要な配布プラットフォ
 - [[serving-llms-vllm]] — vLLM — 高速LLM推論
 - [[fine-tuning-with-trl]] — TRL — QATの実装
 - [[peft-fine-tuning]] — LoRA — 量化後の適応
+
+## 続報（2026-11-28 crawl-triage）: 27B の FP8 vs AWQ-INT4 — 702 ラウンド A/B 実測（単一ソース・要再現）
+
+- **主張（見出し・プレビューのみ）**: 掘金「700 轮 A/B 实测：27B 的 FP8 与 AWQ-INT4 差多少？单卡 48G 上的量化选型（vLLM 0.34 + xhigh 思考）」（想入Ai的菜鸡、本文日付 2026-11-28、score 0）によると、**デュアル RTX 4090（48G）の 1 枚で 27B モデル**を動かし、**FP8 と AWQ-INT4 を 702 ラウンド**比較。100 題のテキスト問題は **98.3% vs 97.7% でほぼ互角**、17 題のマルチモーダル問題は差が「一歩手前」レベル、**INT4 が prefill で 4.9 倍速い**。いずれも筆者のローカル実測とされる。環境固定（vLLM 0.34 + xhigh thinking）のため他環境への一般化は未検証。
+- **位置づけ（推論）**: 既存ページが整理する GGUF/GPTQ/AWQ/FP8 の規格比較に、**「精度はほぼ不変・prefit 速度で INT4 優位」という数量レベルの実務判断材料**を追加するもの。単一個人の自前実測でありベンチマーク一次ソースではない。再現実証待ち。
+
+> **出典**: 掘金 [post/7713002886971834406](https://juejin.cn/post/7713002886971834406)（想入Ai的菜鸡、収集 2026-11-28）[T3・プレビューのみ・単一ソース・要再現]
 
 ## ソース信頼性
 
