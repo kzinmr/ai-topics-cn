@@ -5168,3 +5168,16 @@ Originating conversation: (scheduled cron)
 クローリング候補：なし（source_count>=3の20件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
+|
+|## [2026-11-28] crawl-triage | shelley-triage.timer
+|
+|- run_id 20261128T211957Z - case-(b) 手動 トリアージ.
+|- pre-run script ok=false (parse fail) / ## Response = トリアージ 次第 (take 0 / 本文受順 4 / スキップ 2). checkpoint latest.json run_id 20261128T090611Z, カンデデート 60.
+|- checkpoint カンデデート: 53 = 2017 article aafeba3f group (再収集重複), v2ex 7 = 旧 スレッド (未取得). カンデデート 60 -> 実質 8 一意 = known teikei 定形崩壊.
+|- 新規 トリアージ (shinki take) 4: juejin today-file preview only.
+|- 1. juejin d92fd6ff (kleigsm, 11-28) prompt hardening raises injection success rate 0.50 -> 1.00; who/what/after 3-layer defense -> 更新 concepts/llm-security.md (更新 11-28 section).
+|- 2. juejin a48150ab (11-28) MiniMax internal frontier model reverse-engineering eval: multi-agent clone of closed binary analysis tool in 2M lines Rust -> 更新 entities/minimax.md (11-28 section).
+|- 3. juejin 20d7f3c8 (11-28) Claude desktop Install as app beta (11-24) artifact-as-app -> 更新 entities/anthropic.md (11-28 section).
+|- 4. juejin ed195f1a (11-28) 27B FP8 vs AWQ-INT4 702-round A/B on dual-4090 48G: 98.3% vs 97.7%, INT4 prefill 4.9x -> 更新 concepts/quantization.md (11-28 section).
+|- skip (main): DSH plugin/tutorial/Off-duty bell (08-13 release saturation recollection), 32 Skills + MCP (page-existing), Cursor->Codex (2026-05 old), super-mario horse-race (test), distillation explainer (page-existing), red-team already take, Qoder/K3 (08-04 old), Pi (07-27 old), 1B LLM cost sim (preview), 2028 Skills (10-13 old), memory sync tool, translation tool (promo), recharge (ad), NVIDIA job.
+|
