@@ -562,3 +562,18 @@ NEW leak-birth sites (this run):
     rather than patching a broken patch; TOK dict + put() asserts caught all
     codepoint-level typos (itiran U+699C, kuraisu U+30AF) pre-run.
 
+
+
+## 2026-11-28 evening crawl-triage (run_id 20261128T211957Z)
+
+- Pre-run ok=false parse-only; ## Response held a valid skip-only triage (take 0, skip 2) = case-(a) shape,
+  BUT same-day fresh inbox carried durable items, so ran manual triage (take/skip = own judgement, no LLM takes reused).
+- Checkpoint 20261128T090611Z: 60 candidates -> 8 unique (53x aafeba3f 2017 saturation + 7 stale v2ex) = permanent collapse fingerprint, not re-investigated.
+- 4 takes all from fresh 2026-11-28 juejin preview-only bodies (score 0-2, all dated today):
+  1. d92fd6ff prompt-hardening backfire (injection success 0.50->1.00, who/what/after defense) -> concepts/llm-security.md 11-28 section (marked unverifiable single-source).
+  2. a48150ab MiniMax internal-model reverse-engineering eval (2M lines Rust clone of closed binary-analysis tool) -> entities/minimax.md.
+  3. 20d7f3c8 Claude desktop 'Install as app' beta (11-24, artifact-as-app, online-required) -> entities/anthropic.md.
+  4. ed195f1a 27B FP8 vs AWQ-INT4 702-round A/B (98.3/97.7 pct, INT4 prefill 4.9x) -> concepts/quantization.md.
+- Skips: DSH plugin/tutorial trio (08-13 saturation recollection), 32 Skills+MCP (page-existing), Cursor->Codex (05-10 old), distillation explainer (page-existing), Qoder/K3 (08-04), Pi (07-27), 2028 Skills (10-13) - frontmatter-date check caught all stale resurfaces.
+- Leaks this run (all caught pre-commit by hex-probe + flow read): (i) latin 'jeszcz' intruded into a JP gloss in minimax.md (patch-tool typed text, tuple-blind) - fixed via chr()-tuple extracted replace after 2 assert-count-0 rounds because the first two fix attempts recalled the wrong latin fragment (probe the WRITTEN file first); (ii) 'prefit' one-l drop in quantization.md (flow read caught what tuple gates missed); (iii) ascii-decl SyntaxError from CJK in append-script COMMENTS (third recurrence of this class); (iv) percent-format arg-count mismatch (tuple-blind, script died before writing) and word-order defects (count token placed before numeral; reference-token emitted where a take-count was intended) caught by flow read, 2 fix rounds total, within budget.
+- Commits: 34711ce (pages 1-2), e3ddd9f (pages 3-4), 9e05e51 (log only), append-only invariant 0 deletions, blob verify green (good tuples incl. long-vowel triage + 4-mora queue forms, CN/latin bads absent).
