@@ -148,3 +148,24 @@ and only the intended diffs (counter digits) may appear. Zero-cost, caught (c).
 - Recipe deltas this run: zero-volume date list + counter bumped via ONE regex `(10-25(?:/\d\d-\d\d)+)ni-tsuzuki43-me` re.sub (no hand-typing, appended /11-22 -> 44th); source_count>=3 count 15->19 via single replace of the cp-built token; breakdown line = 3 scoped count .replace() on the grabbed committed line (single-token replace rule held).
 - Verify-side near-miss: first verify script carried raw CJK comment chars (the counter glyph + wave dash in a comment) -> SyntaxError encoding problem: ascii; ASCII decl gates scan the WHOLE file including comments (known class, re-confirmed).
 - Clean otherwise: zero put()/grab failures, zero fix rounds, single /tmp build pass, blob int-tuple verify green, push ok.
+
+## 2026-11-29 trending log.md append (commit 99db52c) - two grab-side defects, both pre-commit
+
+(1) NON-GREEDY COUNTER PARSE: splitting the zerovolume line at the first digit run with
+    `^(.*?)(\d+<me>)$` left the trailing particle phrase (ni-tsuzuki) glued to the dates group,
+    so the `endswith('11-27')` tail assert failed. Fix: anchor the split on the FULL particle
+    tuple (chr-tuple for ni-tsuzuki) BEFORE the digit run: `^(.*?)<ni-tsuzuki>(\d+)<me>$`.
+    Rule: never split a copied register line at the first digit -- digits appear inside the
+    date list too; split only at a verified multi-char codepoint anchor.
+
+(2) VERIFY-SIDE PHANTOM CHECK WORD (11e(i) family again): the good-tuple for the recommend
+    word was hand-typed as (U+5968, U+7DE0) -- U+7DE0 (red-thread variant) is not in the
+    committed register at all; live dump of the blob after the recommend char showed U+63A8
+    U+5968 (2 chars, no third char). Two more phantom pairs (ninshiki, wrong 2nd char) also
+    fired before convergence. Rule (reconfirmed): every verify check word must be EXTRACTED
+    from the blob itself (find first char, print the following codepoints) before being
+    asserted -- a 2-char word does not get a 3-char check tuple.
+
+(3) WIN: chr()-tuple U() helpers + re.escape() anchors made all grab()s succeed on the first
+    build except the counter parse; counter 49->50 via copy-append of '/11-28' only. Deny +
+    range audit + flow readback all green pre-commit; zero fix rounds on the shipped entry.
