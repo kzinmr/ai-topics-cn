@@ -577,3 +577,14 @@ NEW leak-birth sites (this run):
 - Skips: DSH plugin/tutorial trio (08-13 saturation recollection), 32 Skills+MCP (page-existing), Cursor->Codex (05-10 old), distillation explainer (page-existing), Qoder/K3 (08-04), Pi (07-27), 2028 Skills (10-13) - frontmatter-date check caught all stale resurfaces.
 - Leaks this run (all caught pre-commit by hex-probe + flow read): (i) latin 'jeszcz' intruded into a JP gloss in minimax.md (patch-tool typed text, tuple-blind) - fixed via chr()-tuple extracted replace after 2 assert-count-0 rounds because the first two fix attempts recalled the wrong latin fragment (probe the WRITTEN file first); (ii) 'prefit' one-l drop in quantization.md (flow read caught what tuple gates missed); (iii) ascii-decl SyntaxError from CJK in append-script COMMENTS (third recurrence of this class); (iv) percent-format arg-count mismatch (tuple-blind, script died before writing) and word-order defects (count token placed before numeral; reference-token emitted where a take-count was intended) caught by flow read, 2 fix rounds total, within budget.
 - Commits: 34711ce (pages 1-2), e3ddd9f (pages 3-4), 9e05e51 (log only), append-only invariant 0 deletions, blob verify green (good tuples incl. long-vowel triage + 4-mora queue forms, CN/latin bads absent).
+
+
+## 2026-11-30 evening crawl-triage case (b) - run_id 20261130T090501Z
+
+- Pre-run script: ok=false, "failed to parse JSON response from crawl-triage output".
+- ## Response section ABSENT; ## Error = RuntimeError: Response truncated due to output length limit -> case (b), no LLM triage data.
+- Injected checkpoint INTACT (ok=true, 60 candidates). Hash-dedupe 60 -> 8 unique: 53x aafeba3f (2017-12 saturation recollection, permanent fingerprint) + 7 old v2ex (Apr/Jul 2026 dates, 6x (empty-body) placeholder + 1 empty-content gossip thread, score 0).
+- Same-day dedup baseline: morning commit 3488a7a already took the only durable candidates (alibaba M890 Day0 Xing4.1-Preview 31e8a837 -> entities/alibaba.md; llm-security 7-attacks 2a12fc1a -> concepts/llm-security.md, preview-only), log 462f51a.
+- Fresh 11-30 inbox (~58 juejin/v2ex files) already triaged by the morning run (reference bullets in its log entry) - no un-triaged durable item found.
+- Outcome: clean [SILENT] skip-only no-op. No repo writes, no collect strays (standing techtaiwan raw fetched_at touch left alone; Aug daily_digests untracked = stale pre-existing).
+- Builder hygiene: ASCII /tmp append script, no CJK in this section (kanji words avoided), END-append + header double-append guard, register size sanity assert before append.
