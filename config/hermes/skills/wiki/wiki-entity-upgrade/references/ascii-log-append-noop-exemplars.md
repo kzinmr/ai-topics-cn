@@ -137,3 +137,12 @@ copy-derived literals, never \\\\u.
 - NEW-LEXICON PROBE rejected the hand-built katakana 'sudu-no' (count 0 in committed corpus) -> romaji '(sudu)' fallback shipped; fix round 1 removed the parenthetical because committed hiragana SUMI (U+3059 U+307F) already sat before it = composition redundancy machine gates cannot see (token-wise), flow-read only.
 - builder v1 carried a lone katakana in an assert MESSAGE string -> SyntaxError: encoding problem: ascii. Message/COMMENT strings count as non-ascii sources same as identifiers; recovery = ord>127 line-dump scan script, never hand-edit the dying builder.
 - commits: log-only 040df38 (append-only invariant 0 deletions, push clean); [SKIP] record first-try to output_path; exemplar append converged first-try.
+
+## 2026-11-30 (run_id 20261130T070023Z)
+
+- Case-(a) empty-queue ノーオペレーション (カンデデート 0) + catch-up collect (37th isomorphic family instance).
+- Builder: pure-ASCII int-tuple script, reference lexicon grabbed from the committed 2026-11-27 entry via disk-read count asserts; PAGE token (U+30DA U+30FC U+30B8) was absent from the 11-27 reference REGION, so grab() needed a file-wide fallback source (extend grab(tok, desc, source=s) - a region-scoped grab fails on tokens the anchor entry happens not to use).
+- Flow-read catch: the first build shipped a code-mixing defect - one bullet mixed an English verb frame with the 保存すみ pair. Machine gates (good-tuple, CN-denylist, katakana inventory) were ALL green - same token-wise blindness as the 11-24 grammar class. Grammar fix round 1: rebuild the line as an ASCII frame with the JP token pairs hoisted to sentence-initial noun position.
+- Recovery pattern for a mis-worded UNCOMMITTED tail: pure-ASCII truncate script with the uncommitted-only guard (assert phrase not in `git show HEAD:wiki/log.md` output), rfind the entry header, cut, re-run the fixed builder. Never `git checkout --`.
+- Catch-up collect 918016d: 2026-11-27 ダイジェスト 135d0ace (TechTaiwan, 最新) + 6 raw multi-URL duplicates, 3rd digest of the Jensen-Huang chain; 保存 log b287420, append-only invariant 0 deletions; [SKIP] record first-try to output_path.
+- Same-day morning 確認 (検証): trending (f2a8202) and active-crawl (5144d1c) fired earlier, so the 07:00 wave is not collect strays; the standing techtaiwan raw fetched_at touch (0674ce3b) left alone.
