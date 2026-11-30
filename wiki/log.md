@@ -46,6 +46,21 @@
 |
 |
 |
+|
+|## [2026-11-30] active-crawl | VRAM-Optimization(FP8/INT4実測) / Model-Filing(具身智能备案初) / Coding-Plan(静穏)
+|
+|### Wiki更新
+|- `concepts/vram-optimization.md` — **更新**: 11/30節追記。27B FP8 vs AWQ-INT4 702轮A/B実測(想入Ai的菜鸡 掘金11/28/score0・単一ソース未検証)—文本100道 98.3%vs97.7%打平、INT4 prefill 4.9倍、48G単卡。updated 11/30。
+|- `concepts/china-ai-model-filing.md` — **更新**: 11/30節追記。智元WITA(硅光动语)=全国初の具身智能交互大模型备案(上海市网信办5/18公告、11/29クロールで初捕捉・新智元4本集約・単一ソース未検証)。备案カテゴリが人形ロボット交互智能へ拡大。updated 11/30。
+|
+|### 見送り(判定記録)
+|- coding-plan — 11/23-29固有の新価格改定・新プランなし(代充/中转/成品号販促のみ=定型除外、Claude Mythos5.1/5.2套餐言及はプレビューのみ参照)。last_crawledのみ更新。
+|
+|### hot-topics.yaml更新
+|- slug: vram-optimization / china-ai-model-filing / coding-plan — last_crawled 2026-11-30
+|- 選択記録: high+prereq/deepdive/laterals+3日以上未crawlで該当3件のみ(vram=prereq 8/26、filing=laterals 8/10、coding-plan=deepdive 8/13)。high残りは全て11/17-19クロール済みで3日ルール未達。highスロット未達をmedium 1枠(filing)で補完。
+|- 監視トピック(censorship-bypass/china-gpu-restrictions/cursor-china-adoption=monitor、last_crawled null)は仕様上スキップ。
+|
 |## [2026-11-23] active-crawl | MCP-China(ツール過剰期) / Vibe-Coding / CodingAssistants / Coze(静穏確認)
 |
 |### Wiki更新
