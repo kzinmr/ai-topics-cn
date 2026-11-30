@@ -1,6 +1,18 @@
 # AI Topics China Wiki — Index
 
-最終更新: 2026-11-23
+最終更新: 2026-11-30
+
+### 本日更新（2026-11-30 Crawl Triage: 灵骏真武 M890 Day0 適配・网站 AI 智能体 7 種攻撃）
+- `entities/alibaba.md` — **更新**: 灵骏真武 M890 超节点の星辰大模型 Xing4.1-Preview Day0 適配発表（権重ロード/算子/並列/在线服务 全栈調優、単一ソース・ベンチ未検証）。
+- `concepts/llm-security.md` — **更新**: 企業 website AI 智能体への 7 種攻撃分類（Javo 実測の全文转译、本文プレビューのみ・未検証）。
+
+### 本日更新（2026-11-27 Crawl Triage: SemiAnalysis GDPx 評測・Claude 黎曼猜想声明・MAGI-2 価格破壊・GLM-5.4 対比）
+- `concepts/gpt-5-6.md` — **更新**: SemiAnalysis GDPx 評測（11 分野 206 タスク、総榜 6.2 Astra>Fable 5.2>Opus 5.5>6.2 Sol>Gemini 4 Carbon>Neon）と X 世論乖離分析（単一ソース・未検証）。
+- `entities/anthropic.md` — **更新**: Levent Alpöge と Claude による黎曼猜想「証明」声明（2026-11-20、Lean 1700 万行、数学界は保留、プレビューのみ・未検証）。
+- `concepts/ai-video-generation.md` — **更新**: MAGI-2 の 0.5 元/秒 生成コスト主張（業界常见 4 元/秒 と対照、プレビューのみ・未検証）。
+- `entities/glm-zhipu.md` — **更新**: GLM-5.4 第三者対比観測（5.3 比進歩・Kimi と順位はタスク依存、Loop 实验/JavaGuide 交付記録、プレビューのみ・未検証）。
+- `entities/deepseek.md` — **更新（reference）**: dsh-superagent の router/worker 分工解説（SQLite 状態管理・5 秒自動バックグラウンド化）。
+- `concepts/model-distillation.md` — **更新（reference）**: 蒸留解説コンテンツ 2 本の継続的再収載を観察記録として追記。
 
 ### 本日更新（2026-11-23 Active Crawl: MCP-China ツール過剰期の按需加载クラスター）
 - `concepts/mcp-china.md` — **更新**: §12追記。11月中旬掘金の「ツール過剰」記事群（泯泷/Gemini Tool Retrieval/BM25実装/153サーバー実測/AG-UI紹介）をクラスター化。ag-ui Stars 21,241 をGitHub一次確認。

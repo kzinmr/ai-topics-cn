@@ -5228,3 +5228,12 @@ Originating conversation: (scheduled cron)
 |- ウィキ ページ なし, ニュースレター カンデデート take なし (decisions []) - case-(a) ノーオペレーション.
 |- 保存 collect: 2026-11-27 ダイジェスト 135d0ace + raw 6 files 保存 すみ (this run inbox: newsletter collect, prior-wave strays catch-up).
 |
+|## [2026-11-30] crawl-triage | shelley-triage.timer
+|
+|- pre-run parse failure only (ok=false), ## Response JSON block intact -> case-(a) recover, decisions array honored as work queue.
+|- run_id 20261130T090501Z (candidates 60): aafeba3f fingerprint saturation recollection 53 + old v2ex 7, ユニーク 8 (checklist 60->8).
+|- decisions take 2 / reference 3 / カンデデート スキップ 45 (saturation recollection + old v2ex, 保存).
+|- take: entities/alibaba.md (Lingjun Zhenwu M890 Day0 Xing4.1-Preview, single-source) / concepts/llm-security.md (7-class website AI agent attacks, preview-only).
+|- reference only, no page edit: Antigravity ban-risk / T3 Code console / Juju Chaoshi Qingtianzhu (outside candidates array).
+|- Wiki: 新規 page 0 / update 2 (entities/alibaba, concepts/llm-security). index.md + log.md only.
+|
