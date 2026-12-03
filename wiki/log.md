@@ -5270,3 +5270,11 @@ Originating conversation: (scheduled cron)
 クローリング候補：なし（source_count>=3の17件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
+|
+|## [2026-12-03] newsletter-triage | shelley-newsletter-triage.timer
+|
+|- run_id 20261203T070007Z - case-(a) ノーオペレーション.
+|- pre-run script parse-only failure (ok=false), ## Response JSON intact -> case-(a) recover, チェック empty queue honored.
+|- collect archive ボイラープレート 394 bytes, latest ダイジェスト 2026-11-27 (135d0ace), 新規 ダイジェスト なし.
+|- ニュースレター カンデデート take なし (decisions []) - case-(a) ノーオペレーション.
+|
