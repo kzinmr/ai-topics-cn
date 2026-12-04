@@ -47,6 +47,19 @@
 |
 |
 |
+|
+|## [2026-12-04] active-crawl | Coze(套餐停止新售・AgentCore迁移) / MCP-China(AgentCore鑑権)
+|
+|### Wiki更新
+|- `concepts/coze.md` — **更新**: 12/1 阿里云云原生（公式競合アカウント）発で「扣子一部套餐停止新售」と「扣子应用迁移至阿里云 AgentCore操作指南」を捕捉（score 0・プレビューのみ）。競合メーカー発信のため火山引擎公式発表未取得＝未検証。11/23 静止期判定直後の構造変化。出典: 掘金 post/7714149956781752346
+|- `concepts/mcp-china.md` — **更新**: §13 追記。阿里云 AgentCore の出站 MCP ツール級鑑権（入站ユーザー身分に基づく二段授権／12/3・プレビューのみ・未検証）+ WorkBuddy「确实需要时再配 MCP」運用論（知行砚 12/3）。
+|
+|### 見送り
+|- deepseek/qwen/chatglm/kimi/doubao/tencent-hunyuan/openclaw/dify 他（china-ai-agent-ecosystem は notes のみ更新）: last_crawled が 3 日未満（11/30〜12/02）のため対象外。yi は 11/21 sibling カバー済み。
+|
+|### hot-topics.yaml更新
+|- slug: coze / china-ai-agent-ecosystem / mcp-china — last_crawled 2026-12-04、notes に 12/04 追記
+|
 |## [2026-11-30] active-crawl | VRAM-Optimization(FP8/INT4実測) / Model-Filing(具身智能备案初) / Coding-Plan(静穏)
 |
 |### Wiki更新
@@ -5277,4 +5290,16 @@ Originating conversation: (scheduled cron)
 |- pre-run script parse-only failure (ok=false), ## Response JSON intact -> case-(a) recover, チェック empty queue honored.
 |- collect archive ボイラープレート 394 bytes, latest ダイジェスト 2026-11-27 (135d0ace), 新規 ダイジェスト なし.
 |- ニュースレター カンデデート take なし (decisions []) - case-(a) ノーオペレーション.
+|
+
+|
+|## [2026-12-04] trending-topics | shelley-trending-topics.timer
+|
+|12-02〜12-04
+|内訳: v2ex 83 / juejin 109 / 36kr 0件 / zhihu 0件 / wechat 0件。
+|- ゼロボリューム 10-25/10-26/10-27/10-28/10-29/10-30/10-31/11-01/11-02/11-03/11-04/11-05/11-06/11-07/11-08/11-09/11-10/11-11/11-12/11-13/11-14/11-15/11-16/11-17/11-18/11-19/11-20/11-21/11-22/11-23/11-24/11-25/11-26/11-27/11-28/11-29/11-30/12-01/12-02/12-03に続き55目（監視アイテム，据え置き）。
+|- 新規ページ推奨：なし。AI Agent=ai-agent, Claude=claude, OpenAI=openai, GPT=gpt, DeepSeek=deepseek, Gemini/Google=gemini-google, Vibe Coding=vibe-coding, MCP=mcp, Cursor=cursor, RAG=rag, Kimi/Moonshot=kimi-moonshot, Anthropic=anthropic, DouBao/ByteDance=doubao-bytedance, Qwen=qwen, 混元/Tencent=tencent-hunyuan, AI安全=ai-safety-subconscious, RLHF/対齐=rlhf-alignment, Function Calling=function-calling, Llama/Meta=llama-meta, Vector DB=vector-db, 多模态=multimodal, 微調=fine-tuning, MiniMax=minimax。
+クローリング候補：なし（source_count>=3の18件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
+判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
+|
 |
