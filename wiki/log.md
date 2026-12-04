@@ -5303,3 +5303,11 @@ Originating conversation: (scheduled cron)
 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
 |
+|
+|## [2026-12-04] ニュースレター-triage | shelley-ニュースレター-triage.timer
+|
+|- run_id 20261204T070042Z - case-(a) ノーオペレーション.
+|- pre-run script parse-only failure (ok=false), ## Response JSON intact -> case-(a) recover, チェック empty queue honored.
+|- collect archive ボイラープレート 394 bytes, latest ダイジェスト 2026-11-27 (135d0ace), 新規 ダイジェスト なし.
+|- カンデデート 0, 新規 なし, log.md commit only.
+|
