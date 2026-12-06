@@ -5331,3 +5331,11 @@ Originating conversation: (scheduled cron)
 |- クローリング候補：なし（source_count>=3の20件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
 |- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
+|## [2026-12-06] トリアージ | newsletter (ingest run_id 20261206T071250Z)
+|
+|- case-(a) parse-only: pre-run script reported ok:false (parse error), but ## Response held the intact empty-queue JSON (checkpoint 20261206T070035Z, ok:true) - recovered as the legitimate empty queue, no decisions to honor.
+|- collect side: collect file is the 394-byte ボイラープレート variant, カンデデート 0 (なし) - true zero-mail day.
+|- 新規 ダイジェスト: なし (latest digest 2026-12-04 d1cbe841, staged by this run's catch-up collect below).
+|- catch-up collect: prior wave's 2026-12-05 collection (Tech Taiwan Ren-Zhengfei/Huawei digest d1cbe841 + 5 multi-URL Substack raws 38ed7774/914b80f7/90b3bc14/f503b41e/06d2a80d) sat untracked - staged as inbox: newsletter collect 2026-12-06. Take decisions deferred to the next authorized triage (decisions=[] means zero wiki edits this run).
+|- ノーオペレーション: wiki なし, index.md なし. コレクト なし (未取得本文 / duplicate items なし).
+|
