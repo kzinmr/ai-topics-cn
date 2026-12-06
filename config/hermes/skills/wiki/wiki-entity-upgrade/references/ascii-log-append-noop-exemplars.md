@@ -152,3 +152,32 @@ copy-derived literals, never \\\\u.
 - case-(a) parse-only failure (pre-run ok=false), ## Response JSON intact with decisions=[], checkpoint empty queue honored. 394-byte collect boilerplate, latest digest 2026-11-27 (135d0ace) committed, -newermt + git status zero collect strays, trending fired earlier same day (f2c79f2), standing techtaiwan raw 0674ce3b fetched_at touch left alone.
 - NEW leak class in the FIX round (11-26 class (1) recurrence on the skip-record line): the hand-typed short no-op katakana form (NI-inserted two-mora variant, i.e. the ノイーオペレーション shape) leaked in one build and the FIRST repair re-leaked the identical BAD form on its right side, so the fixed file still failed the good-tuple gate while every token rendered plausibly. CONVERGENCE: repair sides must BOTH come from chr()-int tuples verified against committed log.md counts (the committed ノーオペレーション is x32; the BAD variant is x0 file-wide, so the corpus probe is the arbiter, never recall).
 - Builder convergence unchanged: pure-ASCII hex codepoint table (no CJK byte in script source), tokens pre-probed with s.count(tok) over committed log.md (カンデデート double-DE form x23 committed taken per 4th gate), good-tuple>=1 + derived-bad-form==0 + pipe-prefix + CN-denylist + append-only 0-deletions over the rfind-scoped region, then tail prose read. [SKIP] record first-try to output_path.
+
+## 2026-12-06 ingest no-op (run_id 20261206T071250Z, 38th isomorphic)
+
+Case-(a) parse-only (pre-run ok:false, ## Response intact empty-queue JSON, checkpoint
+20261206T070035Z ok:true, candidate_count 0, 394-byte collect boilerplate). Catch-up
+collect companion: prior 2026-12-05 wave's Tech Taiwan Ren-Zhengfei/Huawei digest
+d1cbe841 + 5 multi-URL Substack raws sat untracked -> staged as its own collect commit
+(9edd820) before the log-only no-op commit (f94c3ac), two-commit discipline.
+
+NEW FINGERPRINT - placeholder-assignment chain in the builder: TORIKOMI was written as
+three sequential "placeholder, replaced below" reassignments; the LAST one (kanji + four
+repeated U+307F) shipped 0x307F x4 into the entry, rendering as garbage reduplication
+that a token-wise gate cannot see (each kana valid+committed). The good-tuple assert only
+saved it because the bogus tuple was defined but the entry line used it verbatim - the
+dead-token guard would have fired had I dropped the line. RULE: no placeholder chains;
+define each lexicon token exactly once from a probed int tuple. Recovery was the standard
+grab-from-committed-text + scoped replace round (GOOD=0x30B3 0x30EC 0x30AF 0x30C8, the
+committed katakana collect form, copied live from a prior "collect side zero strays"
+line), 1 fix round, within budget.
+
+Second small catch: the [SKIP]-record idempotency guard `if "[SKIP]" in s` false-fired on
+the pre-run file because the INJECTED SKILL BODY itself mentions [SKIP] - guard must
+anchor on the record's unique header form, never a bare token.
+
+Lexicon probes this run (committed log.md counts): TRIAGE-long x83 vs short x9 (take
+long), NOOP long-O form x33 vs NI-phantom x0, CAND double-DE x24 vs single-DE x1,
+BOIL x21, SHINDIG spaced x8, katakana-collect x2 (torikomi kanji+kana hybrid x0 -
+rejected pre-build per probe-REJECT rule). Flow read caught nothing else; append-only
+invariant 0 deletions both commits.
