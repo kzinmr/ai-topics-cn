@@ -2,8 +2,8 @@
 
 最終更新: 2026-12-07
 
-### 本日更新（2026-12-07 Crawl Triage: Apache Casbin AI Agent授権ホライトペーパー）
-- `concepts/on-device-ai-agent-security.md` — **更新**: Apache Casbinコミュニティの『Zero Trust Authorization for AI Agents』ホライトペーパー（V2EX t/1262538、本文全文受領）を日付セクションとして収録。委任チェーン交差集合/外部コンテンツ読解後の副作用ツール回収/10領域3段階。単一ソース・未検証
+### 本日更新（2026-12-07 Crawl Triage: Apache Casbin AI Agent授権ホワイトペーパー）
+- `concepts/on-device-ai-agent-security.md` — **更新**: Apache Casbinコミュニティの『Zero Trust Authorization for AI Agents』ホワイトペーパー（V2EX t/1262538、本文全文受領）を日付セクションとして収録。委任チェーン交差集合/外部コンテンツ読解後の副作用ツール回収/10領域3段階。単一ソース・未検証
 - `concepts/harness-engineering.md` — **参考追記**: CosolarのPi/OpenCode/Hermes/OpenClaw対比研究（掘金12-04、プレビューのみ）を日付ブルレット化
 - `entities/qwen.md` — **参考追記**: Strata vs llama.cpp 200K長文コンテキスト実測（公表4倍/実測4%、同一筆者の8->80 tok/s調優シリーズ続報、未検証）
 
@@ -335,7 +335,7 @@
 - `concepts/dify.md` — **更新**: 7日間クロールギャップ。v1.15.0以降の新リリース確認されず。静定期継続
 - `config/hot-topics.yaml` — **last_crawled/notes更新**: deepseek/doubao/coze/dify 4トピック
 ### 本日更新（2026-08-04 Newsletter Triage: ChinAI #369 Kimi K3）
-- `concepts/kimi.md` — **更新**: ChinAI #369 newsletter triage。K3 Epoch Capabilities Index（Opus 4.6〜4.7の間/中国トレンドライン完全一致）。UK AISI/CAISI共同サイバー能力評価（ExploitBench 32%/TLO 17ステップ到達）。AgentENV分散エージェントRL基盤公開（Firecracker microVM/50ms起動）。株式市場影響（Google -4.4%/SpaceX -3.1%）。米国規制検討再燃（ホワイトハウス/Commerce Department/Dean Ball提言）。蒸留疑惑（Claude Fable由来）。
+- `concepts/kimi.md` — **更新**: ChinAI #369 newsletter triage。K3 Epoch Capabilities Index（Opus 4.6〜4.7の間/中国トレンドライン完全一致）。UK AISI/CAISI共同サイバー能力評価（ExploitBench 32%/TLO 17ステップ到達）。AgentENV分散エージェントRL基盤公開（Firecracker microVM/50ms起動）。株式市場影響（Google -4.4%/SpaceX -3.1%）。米国規制検討再燃（ホライトハウス/Commerce Department/Dean Ball提言）。蒸留疑惑（Claude Fable由来）。
 ### 本日更新（2026-08-02 Active Crawl: ChinaLocalDeployment/OpenClaw/ChinaOpenSourceAI）
 - `concepts/china-local-deployment.md` — **更新**: Kimi K3 OSS化(2.8T/KDA+AttnRes/MXFP4-MXFP8/1M ctx)。DeepSeek V4 Flash正式版＆V4正式版(7/31)。梁文鋒秘録(GPU ~2万/昇騰950=CGB300の1/4/CUDAモート崩壊論)。ローカルデプロイコスト論争(3000万元必要)。火山引擎veStack K3 Day0適配。9日間ギャップ後更新
 - `entities/openclaw.md` — **更新**: 7/26-8/2にOpenClaw固有リリースなし。Harness限界論(Claude Code之父「保質期半年」)。三大Agent Token効率比較(最大30倍差)。DeepSeek Harness内参開始。memU共通メモリ層。Agent安全性問題
