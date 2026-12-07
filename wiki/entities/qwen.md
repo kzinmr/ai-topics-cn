@@ -1,7 +1,7 @@
 ---
 title: Qwen（通义千问）— 阿里云大模型旗舰
 created: 2026-04-17
-updated: 2026-11-19
+updated: 2026-12-07
 tags: [llm, model, china, open-source-ai, alibaba, qwen, agentic-coding, ai-infrastructure, qwen3.7, qwen3.8, agent-era, qwen-image-3, tts]
 aliases: ["Qwen", "通义千问", "qwen", "Qwen3.5", "Qwen3-Coder", "Qwen3.6", "Qwen3.6-Plus", "Qwen3.6-27B", "Qwen3.6-35B-A3B", "Qwen3.7-Max", "Qwen3.7-Plus", "Qwen3.8-Max", "千问云", "Qianwen Cloud", "千問办公"]
 source_lang: zh-CN
@@ -1161,6 +1161,22 @@ Alibaba Qwenチーム関連論文として、China AI Bulletin 9がハイライ�
 - **Qwen3.8-Max の継続露出**: 掘金「Qoder+Qwen3.8Max白嫖测试！」（甲维斯、date 8/4・ハッシュ40fc748f）が11/10〜18に毎日再収集 =  saturation-recollection（旧記事）だが、Qwen3.8-Max のコミュニティでの比較参照持続を示す。固有の新リリース・価格改定は上記以外未取得。
 
 > **出典**: 日次ダイジェスト 2026-11-12〜11-18 / inbox juejin（墨林陌 11/17・甲维斯 11/12・8/4）frontmatter 日付検証済み（active-crawl 2026-11-19）。OpenLM.ai 11/19 直接取得では Qwen4 系の公式一次情報は取得できず — 全項目 単一ソース・未検証。
+
+### 2026年11月19日〜12月6日の状況（続報）
+
+- **Qwen4-Max 報道の追認（12/5〜6 再収集）**: 11/12 付け「Qwen4 被嘲笑了！国模被啥锁死了？」（甲维斯、score 84）が 12/5・12/6 に毎日再収集。無料試用なしの有料転換への批判（Hy4 限时免费 と比較）がコミュニティで参照され続けているシグナル。新事実は上記 11 月節から増えず、単一ソース・未検証の判定据え置き。
+- **Qwen4-35B-A3B のローカル推論実測（掘金、12/4 収集・単一ソース・未検証）**: 「我是如何在一张2000元的卡上把 Qwen4-35B-A3B 从 8tok/s 调到 80tok/s 的？」（用户133599394542、12/4、score 2・プレビュー本文のみ）— **22GB RTX 2080 Ti（2000元級）で Qwen4-35B-A3B を 200K コンテキスト・初期 8 tok/s から 80 tok/s へ最適化**したと主張。A3B 活性の MoE が旧世代 consumer GPU で実用速度に到達したとする報告で、Qwen4 世代のローカルデプロイ到達点を示す傍証（未検証・プレビュー本文のみ）。
+- **11/19〜12/6 の固有大型リリース・価格改定は未取得**: 阿里系の inbox 露出は百炼 HiRoute 決策モデル（12/3・→[[china-ai-agent-ecosystem]] 側で追跡）と AgentCore 系記事が中心で、Qwen モデル固有の公式発表なし。
+
+**出典**: inbox juejin 2026-12-04〜06（ハッシュ e506b839 / d6ca3fb5）frontmatter 日付検証済み（active-crawl 2026-12-07）[T1・プレビューのみ・単一ソース・未検証]
+
+
+### 2026年12月7日の状況（続報）
+
+- **Strata vs llama.cpp の200K長文コンテキスト対決（掘金、12-05 収集・単一ソース・未検証）**: 「看起来快 4 倍，实测只快 4%：Strata 与 llama.cpp 的 200K 长上下文対决！」（用户133599394542、12-05、score 0、プレビュー本文のみ）— Qwen4-35B-A3B（35B総参数・活性約3B・20B n-gram/Engram表・原生1Mコンテキスト）を対象に、新推長の推論エンジン Strata が llama.cpp 比で公称4倍とうたわれつつ実測では約4%しか速くないという対照実験を報告。同一著者は 12-04 の「2000元の卡 8->80 tok/s」調優記事（上節で記録済み）の執筆者であり、A3B ローカル推論の実測シリーズの続報と読める。公称値と実測の乖離自体が本地部署コミュニティでの新エンジン検証文化の傍証。単一ソース・プレビューのみ・未検証。
+
+**出典**: inbox juejin 2026-12-07（ハッシュ 800ddada）frontmatter 日付検証済み（crawl-triage 2026-12-07）[T1・プレビューのみ・単一ソース・未検証]
+
 
 ### 外部ソース
 
