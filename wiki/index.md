@@ -1,6 +1,17 @@
 # AI Topics China Wiki — Index
 
-最終更新: 2026-11-30
+最終更新: 2026-12-07
+
+### 本日更新（2026-12-07 Crawl Triage: Apache Casbin AI Agent授権ホライトペーパー）
+- `concepts/on-device-ai-agent-security.md` — **更新**: Apache Casbinコミュニティの『Zero Trust Authorization for AI Agents』ホライトペーパー（V2EX t/1262538、本文全文受領）を日付セクションとして収録。委任チェーン交差集合/外部コンテンツ読解後の副作用ツール回収/10領域3段階。単一ソース・未検証
+- `concepts/harness-engineering.md` — **参考追記**: CosolarのPi/OpenCode/Hermes/OpenClaw対比研究（掘金12-04、プレビューのみ）を日付ブルレット化
+- `entities/qwen.md` — **参考追記**: Strata vs llama.cpp 200K長文コンテキスト実測（公表4倍/実測4%、同一筆者の8->80 tok/s調優シリーズ続報、未検証）
+
+### 本日更新（2026-12-04 Active Crawl: Coze 停止新售・阿里云 AgentCore への迁移）
+- `concepts/coze.md` — **更新**: 阿里云云原生（公式）12/1 発で「扣子一部套餐停止新售」と「阿里云 AgentCore への迁移指南」が公開。競合メーカーの発信のためプレビューのみ/未検証。静止期判定直後の構造変化
+- `concepts/mcp-china.md` — **更新**: §13 追記。阿里云 AgentCore の出站 MCP ツール級鑑権（身份伝達/二段授権）+ WorkBuddy「确实需要时再配 MCP」運用論。
+- `config/hot-topics.yaml` — **last_crawled 更新**: coze / china-ai-agent-ecosystem / mcp-china
+
 
 ### 本日更新（2026-11-30 Crawl Triage: 灵骏真武 M890 Day0 適配・网站 AI 智能体 7 種攻撃）
 - `entities/alibaba.md` — **更新**: 灵骏真武 M890 超节点の星辰大模型 Xing4.1-Preview Day0 適配発表（権重ロード/算子/並列/在线服务 全栈調優、単一ソース・ベンチ未検証）。

@@ -5350,3 +5350,16 @@ Originating conversation: (scheduled cron)
 |- クローリング候補：なし（source_count>=3の18件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
 |- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
+
+|
+|## [2026-12-07] crawl-triage | トリアージ failure (case-b), manual triage
+|
+|LLM triage stage died with 'Response truncated due to output length limit' (pre-run ok:false). Checkpoint 20261206T210229Z intact: 60 candidates -> 8 unique by content hash (53x aafeba3f 2017-12 saturation recollection + 7 stale v2ex, all 1970-01-01 frontmatter = case-(b) daily-collapse fingerprint, run 42+).
+|
+|Manual トリアージ over fresh-day inbox (juejin/v2ex 2026-12-06~07). Take 2 / Reference 2 / Skip the rest:
+|-　Take: V2EX Apache Casbin AI Agent authorization whitepaper (66907f86, 2026-12-06, author-declared community post, full body) -> concepts/on-device-ai-agent-security.md dated section: Zero Trust Authorization for AI Agents -- delegation-chain intersection / external-content read revokes side-effect tools / 3-tier 10-capability model. 単一ソース・未検証 (third-party self-report, not CAICT).
+|-　Reference: juejin Agent Harness architecture comparison Pi/OpenCode/Hermes/OpenClaw (41b03a90, Cosolar, 12-04, preview-only) -> concepts/harness-engineering.md dated bullet (series continuation, no new durable facts).
+|-　Reference: juejin Strata vs llama.cpp 200K long-context A/B (800ddada, 12-05, preview-only) -> same author as the Qwen4-35B-A3B 8->80 tok/s optimization already recorded in qwen.md 11/19-12/6 section; one dated cross-reference bullet, claims stay 未検証.
+|-　Skip (durable 永続価値 absent): Gemini Computer-Use via Antigravity+Cua Driver (6da957f7, preview-only third-party driver workaround, single source), Qwen4-35B-A3B optimization re-collected under 12-07 filename (same hash d6ca3fb5, saturation-recollection of committed qwen.md take), Seed2.1pro test (a31d7491, frontmatter 09-18 = old recrawl), FastAPI tutorial re-collect (d9869960), V2EX promo/regional/vip spam set.
+|
+|Same-day trending-topics (c452d11) and newsletter no-op (f94c3ac) do not overlap with this run's subjects. 手動 トリアージ split is this agent's own judgment (no LLM decisions existed).
