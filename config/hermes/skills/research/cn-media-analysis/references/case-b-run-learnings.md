@@ -599,3 +599,46 @@ NEW leak-birth sites (this run):
   (2) HALF-WIDTH COLON after fullwidth-close-paren in two lead-in labels (structural, tuple-blind) -- machine gates blind; only the prose read caught them. Region-scoped replace fired count 0 because an earlier fix pass HAD already landed the fullwidth form (fix-run overlap artifact); the safe final shape was a file-wide replace guarded by count==1 asserts on both patterns.
   (3) A dangling two-kanji fragment (xin-wen = 'new news') got spliced before 'body-less' in the skip list by token concat -- flow read caught it; fixed to the committed body-not-obtained lexicon token.
 - Same-day trending job fdc2e18 (59th 36kr+zhihu zero) subjects disjoint, stated in log entry.
+
+
+## 2026-12-08 evening crawl-triage(2) run (run_id 20261208T211726Z)
+
+Case-(a) parse-only, NOT case-(b): pre-run ok:false 'failed to parse JSON response' but
+the ## Response section held a fully intact strict-JSON decisions array (evening echo of
+the morning skip-only report, 45th isomorphic). Checkpoint 20261208T090514Z intact:
+60 candidates -> 8 unique (53x aafeba3f 2017-12 saturation recollection + 7 stale v2ex,
+all body-not-obtained). Dedup baseline = morning manual triage commits 8514f61 / 1181c85
+already logged the same wave (log.md crawl-triage entry + case-b learnings 01b9f85), so
+per the same-day-rerun guard the checkpoint queue needed zero re-processing.
+
+Fresh-day scan (juejin/v2ex 2026-12-08 files, checkpoint had zero fresh) yielded exactly
+1 durable take: juejin c557c672 'Gemini API supports mid-conversation instruction update'
+(score 0, preview-only) -> new dated subsection sono-2 on entities/gemini-google.md
+(Interactions API mid-conversation system-instruction/tool update keeping prompt cache
+warm; single-source unverified). Skips: c67114e6 QoderCN promo (frontmatter 11-05, old
+preview-only promo despite score 44), d01ec498 AI-detector-evasion finetune (score 0
+side-project, preview-only), morning skip-list families recrawled (DeepSeek Harness
+plugin lists, AgentCore advertorials, WorkBuddy pair, Pi-DeepSeek praise).
+
+NEW FINGERPRINTS this run (all caught pre-commit by machine gates):
+(1) index-side leak class: the index bullet shipped two valid-kanji wrong-word leaks in
+ONE build - nos-ki kana hybrid for the shuuroku token (kanji + hiragana-mi instead of
+kanji pair) and claim-word second char U+5F59 for U+5F35 - both passed the CN denylist
+(both chars legit Japanese) and the first flow read; caught only on the second prose
+read. Fix = chr()-tuple extracted replace with HEAD-blob guard (assert bad forms absent
+from git show HEAD first) - both good tuples probe-verified committed (shuuroku x2,
+shuchou x23) before replacing. Budget: 1 fix round.
+(2) log-append denylist FALSE POSITIVE: the U+5BF9 deny flag fired legitimately - the
+char sits inside the verbatim Chinese title quote, which is allowed. Rule: codepoint
+denylist asserts must EXCLUDE quoted crawl titles; on a deny-hit, dump the context
+(first probe showed API+support-in-CN-title) before "fixing".
+(3) ascii-decl died again on raw CJK inside the build script's COMMENT lines (the
+good-tuple comment carried kanji) - strip comments to ASCII, re-probe with the
+[ord(c)>127 line] scan before executing. Same class as 11-04/11-23, reconfirmed.
+(4) SUITA (suutsu) katakana token had committed-count 0 in log.md -> rejected per the
+new-lexicon-probe rule, replaced with an ASCII 'intact (ok:true)' phrasing instead of
+emitting the un-vetted tuple. Probe-REJECT worked as designed, third documented instance.
+
+Two-commit shape clean: 57c8786 (page only) + 7d76ac7 (index+log), append-only invariant
+0 deletions both, blob verify green (good tuples present / bad tuples absent in both
+committed blobs), pushed. No collect strays (12-08 inbox committed by the morning run).
