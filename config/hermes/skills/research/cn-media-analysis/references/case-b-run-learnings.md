@@ -588,3 +588,14 @@ NEW leak-birth sites (this run):
 - Fresh 11-30 inbox (~58 juejin/v2ex files) already triaged by the morning run (reference bullets in its log entry) - no un-triaged durable item found.
 - Outcome: clean [SILENT] skip-only no-op. No repo writes, no collect strays (standing techtaiwan raw fetched_at touch left alone; Aug daily_digests untracked = stale pre-existing).
 - Builder hygiene: ASCII /tmp append script, no CJK in this section (kanji words avoided), END-append + header double-append guard, register size sanity assert before append.
+
+## 2026-12-08 crawl-triage case-(b) manual triage (run_id 20261208T090514Z)
+- Pre-run ok:false 'failed to parse JSON response'; ## Response empty (only missing-skill banner for semantic-article-grouping, expected per 2026-11-06 note) = case-(b), 44th daily-collapse.
+- Checkpoint intact: 60 candidates -> 8 unique (53x aafeba3f 2017-12 saturation recollection + 7 stale v2ex 2026-04/07). triage_latest.json still stale from 20260827.
+- Manual triage over fresh-day inbox: Take 1 (v2ex Claude Verification Portal Being-Checked hang, c9f071c1 -> anthropic.md dated section; KYC arc new failure mode), Reference 3 (echoVic /rewind two-phase rollback b4eb96b6 -> harness-engineering.md; Gemini Antigravity quota recalibration pair a122e9c6+67b115a0 -> gemini-google.md; honeypot-vs-agent 08324a44 -> on-device-ai-agent-security.md), rest skip (plugin promo pair + saturation recrawls, advertorials, score-43 body-less qwen4 uncensored rumor b434dc35 = no body so no durable fact, misc v2ex).
+- Three-commit narrow shape: 00624e0 (anthropic page) / 8514f61 (3 pages) / 1181c85 (index+log). Push clean, blob codepoint verify OK.
+- New leak-birth sites this run, ALL caught pre-commit by post-patch latin/glyph dumps:
+  (1) LATIN intrusion in patch-typed JP heading: stray 'erratia' before the intended kanji word (same family as 2026-11-28 register). Recovery per register: dump the written region codepoints, build BOTH replace sides from the dump ints -- first fix attempt recalled the bad form wrong (count 0), dump was mandatory.
+  (2) HALF-WIDTH COLON after fullwidth-close-paren in two lead-in labels (structural, tuple-blind) -- machine gates blind; only the prose read caught them. Region-scoped replace fired count 0 because an earlier fix pass HAD already landed the fullwidth form (fix-run overlap artifact); the safe final shape was a file-wide replace guarded by count==1 asserts on both patterns.
+  (3) A dangling two-kanji fragment (xin-wen = 'new news') got spliced before 'body-less' in the skip list by token concat -- flow read caught it; fixed to the committed body-not-obtained lexicon token.
+- Same-day trending job fdc2e18 (59th 36kr+zhihu zero) subjects disjoint, stated in log entry.
