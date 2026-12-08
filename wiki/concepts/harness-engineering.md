@@ -1,7 +1,7 @@
 ---
 title: "Harness Engineering — LLM Agentの外化（Externalization）パターン"
 created: 2026-04-18
-updated: 2026-12-07
+updated: 2026-12-08
 tags: [ai-agents, coding-agents, framework, llm, mcp]
 aliases: ["エージェントハーネス", "LLM外化パターン", "Externalization in LLM Agents"]
 source_lang: zh-CN
@@ -151,6 +151,13 @@ Harness Engineeringの文脈において、CLI・MCP・GUIの役割分担が明�
 - [[openclaw]] — オープンソースHarness実装
 - [[minimax]] — MiniMaxのHarness実装（MaxClaw/MaxHermes）
 - [[cli-agent-patterns]] — CLI vs MCP vs GUI のエージェントインタラクションパターン
+
+## 続報（2026-12-08）: Coding Agent 向け /rewind チェックポイント実装の工学的復盤（参考情報・プレビューのみ）
+
+- 掘金「给 Coding Agent 加一颗「后悔药」：/rewind 检查点与两阶段回滚复盘」（echoVic、本文日付 2026-12-07、score 0、プレビューのみ）: Agent が未コミットファイルを壊した際に git では復旧できない問題への **/rewind 機能実装の完全な工程復盤**。要点は (1) **ターン実行前のファイル状態をプリイメージ（pre-image）として保存**、(2) 保存基盤は **JSONL + Blob ストレージ**、(3) **6 種のフォールバック出口**、(4) **two-phase rollback（2 段階ロールバック）**。Rust 製 Coding Agent での実装とされる。
+- 位置づけ（推論）: 2026-11-06 に同ページへ記録した「Undo/Rollback tool layer」議論の実装側続報で、チェックポイント保存形式（JSONL+Blob）と 2 段階コミットという**具体的な設計選択**が初めて Chinese 開発者側から提示された事例。本文プレビュー止まりのため数値・API 詳細は未検証。
+
+> 出典: 掘金 [post/7716453038513291290](https://juejin.cn/post/7716453038513291290)（echoVic、収集 2026-12-08）[T1・単一ソース・プレビューのみ・未検証]
 
 ## 出典
 

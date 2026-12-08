@@ -1,7 +1,7 @@
 ---
 title: "Gemini/Google — Google AI基盤モデルとオープンソースGemma"
 created: 2026-04-17
-updated: 2026-11-19
+updated: 2026-12-08
 tags: [llm, model, google, gemini, gemma, inference, open-source-ai]
 aliases: ["Gemini", "Google AI", "Gemma"]
 source_lang: zh-CN
@@ -120,6 +120,13 @@ Geminiは[[openai|OpenAI]]のGPTシリーズ、[[anthropic|Anthropic]]のClaude�
 - **構図（推論）**: GPT-6.2 Astra（11-18 観測、openai.md 参照）の前夜発表というタイミングは、三巨頭が順繰りに更新する「轮番更新」节奏の一環として読める（この併走解釈は本 agent の推論）。Argon の限定先行から一歩進んだ全面テスト可能なリリースである点が差分。
 
 > **出典**: 掘金 post/7709719643250884659（stormzhangV）、収集: 2026-11-19 [T1・単一ソース・プレビューのみ・未検証]
+
+## 続報（2026-12-08）: Antigravity 額度の再設計観測 — 5時間/週次レートの変動（単一ソース・未検証）
+
+- **主張（本文受領・単一ユーザー報告）**: V2EX「到底谁在吹 Gemini」（Retr0x、12-08、t/1263098、score 6）によると、**Gemini AI Pro** で **Gemini 4 Carbon Medium** を使い**質問 2 件**（既存アプリの 4 画面再設計 + App への反映というコード集約タスク）しただけで **5 時間額度が枯渇し、週次額度が 26% 消費**された。同投稿者は「実用には Ultra 級が必要」と結論。同日の別スレッド「Gemini Pro 额度变化」（EverEvo、12-08、t/1263092、score 0）でも、**Antigravity の換算レート（2.5 × 5 時間額度 = 週次額度 1 相当だった比率）が変化した**体感報告があり、週次枠の拡大か 5 時間枠の縮小かを問う内容。両者独立のユーザーによる同日のレート変更体感で、Google 公式のアナウンスはクロール範囲内で未確認。
+- **位置づけ（推論）**: 10-16 の Gemini 4 実測アーク（採用側シグナル）に対する**供給側の逆風**で、09-08 の「実効コスト +40%」claim と同型の額度引き締め弧の続報。名称体系（Carbon/Medium の位置づけ）の混乱も既存弧（10-16 異名混在）の延長。単一ソース・ユーザー体感のため未検証。
+
+> **出典**: V2EX [t/1263098](https://www.v2ex.com/t/1263098)（Retr0x）・[t/1263092](https://www.v2ex.com/t/1263092)（EverEvo）、収集: 2026-12-08 [T1・単一ソース・未検証]
 
 ## ソース信頼性
 
