@@ -181,3 +181,24 @@ long), NOOP long-O form x33 vs NI-phantom x0, CAND double-DE x24 vs single-DE x1
 BOIL x21, SHINDIG spaced x8, katakana-collect x2 (torikomi kanji+kana hybrid x0 -
 rejected pre-build per probe-REJECT rule). Flow read caught nothing else; append-only
 invariant 0 deletions both commits.
+
+## 2026-12-08 ingest no-op (run_id 20261208T070045Z, 39th isomorphic)
+
+Case-(a) parse-only (pre-run ok:false, ## Response intact empty-queue JSON, checkpoint
+20261208T070045Z ok:true, candidate_count 0, 394-byte collect boilerplate). Register
+commit 793a325 had already landed pre-session; zero repo writes this run (no log/index
+edits per 10-19 no-op exemplar; [SKIP] record appended to output_path only).
+
+Four leak classes, all caught pre-delivery (3 repair rounds, within budget):
+1. bare kanji typed into an ascii-declared builder line (件) -> SyntaxError encoding
+   problem: ascii; ord>127 line-dump scan BEFORE executing.
+2. 取り込み shipped as katakana-hybrid 取りコみ (U+30B3) - good-tuple passed vacuously
+   (build asserted its own wrong tuple); only the committed-HEAD corpus probe + flow
+   read caught it. Committed authority: 取り込み U+53D6 U+308A U+8FBC U+307F x7.
+3. ニュースレター shipped with an extra tsu (ニュースレッター, count 0) - committed
+   canonical is no-tsu x13; derived-bad-form count==0 assert caught it. Count the BARE
+   word in corpus probes, not prefix-joined Counter hits.
+4. English-copula + valid-but-wrong-word grammar defect: "チェックポイント is 整形"
+   (整形 x11 committed as a different concept) - all machine gates green, flow-read
+   only; fixed to ASCII frame + committed 正常 (U+6B63 U+5E38 x12) parenthetical.
+Full section: references/ascii-log-append-noop-exemplars-2026-12-08.md.
