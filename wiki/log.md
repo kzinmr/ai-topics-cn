@@ -5363,3 +5363,13 @@ Originating conversation: (scheduled cron)
 |-　Skip (durable 永続価値 absent): Gemini Computer-Use via Antigravity+Cua Driver (6da957f7, preview-only third-party driver workaround, single source), Qwen4-35B-A3B optimization re-collected under 12-07 filename (same hash d6ca3fb5, saturation-recollection of committed qwen.md take), Seed2.1pro test (a31d7491, frontmatter 09-18 = old recrawl), FastAPI tutorial re-collect (d9869960), V2EX promo/regional/vip spam set.
 |
 |Same-day trending-topics (c452d11) and newsletter no-op (f94c3ac) do not overlap with this run's subjects. 手動 トリアージ split is this agent's own judgment (no LLM decisions existed).
+
+|
+|## [2026-12-08] trending-topics | shelley-trending-topics.timer
+|
+|12-05〜12-08
+|- 内訳: v2ex 83 / juejin 93 / 36kr 0件 / zhihu 0件 / wechat 15件。
+|- ゼロボリューム 10-25/10-26/10-27/10-28/10-29/10-30/10-31/11-01/11-02/11-03/11-04/11-05/11-06/11-07/11-08/11-09/11-10/11-11/11-12/11-13/11-14/11-15/11-16/11-17/11-18/11-19/11-20/11-21/11-22/11-23/11-24/11-25/11-26/11-27/11-28/11-29/11-30/12-01/12-02/12-03/12-04/12-05/12-06/12-07に続き59目（監視アイテム，据え置き）。
+|- 新規ページ推奨：なし。AI Agent=ai-agent, Claude=claude, OpenAI=openai, GPT=gpt, DeepSeek=deepseek, Gemini/Google=gemini-google, Vibe Coding=vibe-coding, MCP=mcp, Cursor=cursor, RAG=rag, Kimi/Moonshot=kimi-moonshot, Anthropic=anthropic, DouBao/ByteDance=doubao-bytedance, Qwen=qwen, 混元/Tencent=tencent-hunyuan, AI安全=ai-safety-subconscious, RLHF/対齐=rlhf-alignment, Function Calling=function-calling, Llama/Meta=llama-meta, Vector DB=vector-db, 多模态=multimodal, 微調=fine-tuning, MiniMax=minimax。
+|- クローリング候補：なし（source_count>=3の19件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
+|- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
