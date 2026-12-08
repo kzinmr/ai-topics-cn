@@ -8,6 +8,9 @@
 - `concepts/harness-engineering.md` — **参考追記**: echoVic『/rewind 检查点与两阶段回滚复盘』（12-07、プレビューのみ）— ターン前プリイメージ/JSONL+Blob/6フォールバック出口/2段階ロールバック。11-06 Undo/Rollback議論の実装側続報
 - `concepts/on-device-ai-agent-security.md` — **参考追記**: 掘金安东尼『用蜜标遏制 AI 智能体』（12-05、プレビューのみ）— 蜜標（honeypot）おとり検知を多層防御の一層として提案。12-07 Casbinゼロトラスト節と接続
 
+### 本日更新（2026-12-08 Crawl Triage(2): Gemini Interactions API 観察）
+- `entities/gemini-google.md` — **更新**: 掘金「Gemini API 支持在对话中途更新指令」（c557c672、12-08、score 0、プレビューのみ）を日付き続報その2として収録。Interactions APIで対話途中にシステム指令/ツールをプロンプトキャッシュを保ったまま更新できるとの主張。単一ソース・未検証
+
 ### 本日更新（2026-12-07 Crawl Triage: Apache Casbin AI Agent授権ホワイトペーパー）
 - `concepts/on-device-ai-agent-security.md` — **更新**: Apache Casbinコミュニティの『Zero Trust Authorization for AI Agents』ホワイトペーパー（V2EX t/1262538、本文全文受領）を日付セクションとして収録。委任チェーン交差集合/外部コンテンツ読解後の副作用ツール回収/10領域3段階。単一ソース・未検証
 - `concepts/harness-engineering.md` — **参考追記**: CosolarのPi/OpenCode/Hermes/OpenClaw対比研究（掘金12-04、プレビューのみ）を日付ブルレット化

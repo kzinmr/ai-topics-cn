@@ -5387,3 +5387,14 @@ Originating conversation: (scheduled cron)
 |
 |Same-day trending-topics job (fdc2e18, 59th 36kr+zhihu zero) does not overlap with this job's subjects. 0 new pages / 3 pages updated. log.md+index.md commit after page commits.
 |
+
+|
+|## [2026-12-08] crawl-triage(2) | crawl-triage rerun
+|
+|トリアージ rerun (evening wave, 20261208T211726Z): pre-run ok:false 'failed to parse JSON response' but チェックポイント 20261208T090514Z intact (ok:true), チェックポイント decisions 全て skip (7 stale v2ex + 53x aafeba3f 2017-12 再収集) = 未取得本文 daily-collapse fingerprint. 反映 baseline: morning manual トリアージ (commits 8514f61 / 1181c85) already covered the same wave.
+|
+|fresh-day scan (juejin/v2ex 2026-12-08 only; checkpoint has zero fresh): take 1 / 反映 0 / skip 8+.
+|-take: juejin 'Gemini API 支持在对话中途更新指令' (c557c672, 12-08, score 0) -> entities/gemini-google.md 新規 dated subsection 二: Interactions API mid-conversation system-instruction/tool update keeping prompt cache warm; 単一ソース-未検証 (preview-only, no official announcement in crawl scope).
+|-skip (no 永続価値): c67114e6 QoderCN promo (frontmatter 2026-11-05, old, preview-only; Qoder CN arc already on qwen.md), d01ec498 AI-detector-evasion finetune (score 0, preview-only side project), 11cba8dd / e4d00229 DeepSeek Harness plugin lists (morning skip-list family), 06f1ca6a AgentCore advertorial (morning skip-list), 884257af Pi-DeepSeek praise (morning skip-list), WorkBuddy pair afbdbae5/9fd25c71 (morning skip-list), tutorial 3fa9e4a8 basic model call.
+|
+|0 新規ページ / 1 更新ページ. no collect strays (12-08 inbox committed in morning run 8514f61). トリアージ すみ.
