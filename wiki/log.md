@@ -5373,3 +5373,17 @@ Originating conversation: (scheduled cron)
 |- 新規ページ推奨：なし。AI Agent=ai-agent, Claude=claude, OpenAI=openai, GPT=gpt, DeepSeek=deepseek, Gemini/Google=gemini-google, Vibe Coding=vibe-coding, MCP=mcp, Cursor=cursor, RAG=rag, Kimi/Moonshot=kimi-moonshot, Anthropic=anthropic, DouBao/ByteDance=doubao-bytedance, Qwen=qwen, 混元/Tencent=tencent-hunyuan, AI安全=ai-safety-subconscious, RLHF/対齐=rlhf-alignment, Function Calling=function-calling, Llama/Meta=llama-meta, Vector DB=vector-db, 多模态=multimodal, 微調=fine-tuning, MiniMax=minimax。
 |- クローリング候補：なし（source_count>=3の19件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
 |- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
+|
+|## [2026-12-08] crawl-triage | トリアージ failure (case-b), manual トリアージ
+|
+|LLM triage stage died: pre-run ok:false 'failed to parse JSON response' with an empty ## Response (no decisions array) = case-(b). チェックポイント 20261208T090514Z intact: 60 candidates -> 8 unique by content hash (53x aafeba3f 2017-12 saturation 再収集 + 7 stale v2ex dated 2026-04-19/21 and 07-28) = daily-collapse fingerprint (run 44+). 36kr/zhihu/juejin/wechat all 0 in checkpoint.
+|
+|Manual トリアージ over fresh-day inbox (juejin/v2ex 2026-12-08, + two 12-05/12-07 dated juejin bodies). Take 1 / 参照 3 / rest スキップ:
+|- Take: v2ex Claude Verification Portal 'Being Checked' hang (c9f071c1, 12-08, body received) -> entities/anthropic.md dated subsection: 12-month KYC arc's new failure mode = verification-portal stuck in Being Checked state. 単一ソース・未検証.
+|- 参照: juejin /rewind checkpoint + two-phase rollback for Coding Agent (b4eb96b6, echoVic, 12-07, preview-only) -> concepts/harness-engineering.md dated bullet: pre-turn snapshot / JSONL+Blob store / 6 rollback exits / two-phase commit -- same theme as 11-06 'Undo/Rollback tool layer' record.
+|- 参照: v2ex Gemini Pro quota recalibration pair (a122e9c6 score 6 + 67b115a0 score 0, 12-08) -> entities/gemini-google.md one dated bullet: Antigravity 5h/weekly quota ratio change (weekly -26% after 2 prompts on Gemini 4 Carbon Medium), two independent voices = supply-fragility observation, claims stay 単一ソース・未検証.
+|- 参照: juejin honeytoken-vs-agent (08324a44, 12-05, preview-only) -> concepts/on-device-ai-agent-security.md one dated bullet (honeypot-token decoys as multi-layer guardrail, no body).
+|- スキップ (no 永続価値): qwen4-35b-a3b uncensored HF 'rumor' (b434dc35, score 43 but (no body)), DeepSeek Harness plugin promo pair (11cba8dd/e4d00229 = 08-19 saturation 再収集 family + 468ec87d side-project promo), 20-item DeepSeek Harness list, SenseNova-U1-6 deploy how-to, WorkBuddy promo pair, AgentCore enterprise advertorials x2 (06f1ca6a/0ee3c77f), Pi-DeepSeek-v4-Flash praise post, BizBuddy (10-04 old date), Self-Consistency explainer (927a43d2), 未取得本文 v2ex misc (BTC/server rental/CMB VISA/account-hosting/Slipout promo/anti-mix colleague vent/AI writes complex code/app-store growth/Google Flow film), 7 stale v2ex checkpoint items, 53x aafeba3f.
+|
+|Same-day trending-topics job (fdc2e18, 59th 36kr+zhihu zero) does not overlap with this job's subjects. 0 new pages / 3 pages updated. log.md+index.md commit after page commits.
+|

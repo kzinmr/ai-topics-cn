@@ -1,6 +1,12 @@
 # AI Topics China Wiki — Index
 
-最終更新: 2026-12-07
+最終更新: 2026-12-08
+
+### 本日更新（2026-12-08 Crawl Triage: Claude Verification Portal 障害・Gemini 額度変更観測）
+- `entities/anthropic.md` — **更新**: V2EX「Claude Verification Portal 一直处于 Being Checked」（t/1263088、本文受領）を日付セクション化。4月KYC義務化→凍結問題に続く認証インフラ側の新failure mode（portal状態停滞）。単一ソース・未検証
+- `entities/gemini-google.md` — **参考追記**: Antigravity 額度レートの再設計観測（t/1263098 score 6 + t/1263092、12-08 独立2声が同日）。Gemini 4 Carbon Medium 2質問で5時間额度枯渇・週次-26%。09-08実効コスト+40%弧の続報、未検証
+- `concepts/harness-engineering.md` — **参考追記**: echoVic『/rewind 检查点与两阶段回滚复盘』（12-07、プレビューのみ）— ターン前プリイメージ/JSONL+Blob/6フォールバック出口/2段階ロールバック。11-06 Undo/Rollback議論の実装側続報
+- `concepts/on-device-ai-agent-security.md` — **参考追記**: 掘金安东尼『用蜜标遏制 AI 智能体』（12-05、プレビューのみ）— 蜜標（honeypot）おとり検知を多層防御の一層として提案。12-07 Casbinゼロトラスト節と接続
 
 ### 本日更新（2026-12-07 Crawl Triage: Apache Casbin AI Agent授権ホワイトペーパー）
 - `concepts/on-device-ai-agent-security.md` — **更新**: Apache Casbinコミュニティの『Zero Trust Authorization for AI Agents』ホワイトペーパー（V2EX t/1262538、本文全文受領）を日付セクションとして収録。委任チェーン交差集合/外部コンテンツ読解後の副作用ツール回収/10領域3段階。単一ソース・未検証
