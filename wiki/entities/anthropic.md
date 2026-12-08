@@ -1,7 +1,7 @@
 ---
 title: Anthropic — AI研究企業
 created: 2026-04-17
-updated: 2026-11-28
+updated: 2026-12-08
 tags: [company, lab, ai-safety, claude, anthropic]
 aliases: ["Anthropic", "anthropic"]
 source_lang: zh-CN
@@ -478,4 +478,11 @@ Anthropicの「2028 scenarios」論文は以下の点で重要：
 - **位置づけ（推論）**: artifact を「会話の一時的産物」から「常駐アプリ」へ昇格させる動きで、Claude Code / Cowork 系のエージェント・アプリ化トレンド（[[claude-code]]）と地続き。オンデバイス常駐化は [[on-device-ai-agent-security]] の論点とも接続する。単一ソースのため日付・機能範囲は未検証扱い。
 
 > **出典**: 掘金 [post/7711983801211322404](https://juejin.cn/post/7711983801211322404)（収集 2026-11-28）[T3・プレビューのみ・単一ソース・未検証]
+
+## 続報（2026-12-08 crawl-triage）: Claude Verification Portal が Being Checked でフリーズ — KYC アークの新 failure mode（単一ソース・未検証）
+
+- **主張（本文受領・単一ユーザー報告）**: V2EX（zhouyvchen、本文日付 2026-12-08、score 0、t/1263088）によると、**Claude Verification Portal** のステータスが長時間 **"Being Checked"** のまま動かず、本人確認が完了できない障害が発生。身元確認書類をアップロード済みでも審批が完了せず、**数日待っても Being Checked から解除されない**という報告で、コミュニティ側での対処法も未確立とされる。
+- **位置づけ（推論）**: 2026-04 の KYC 義務化（本ページ「強制身分認証（KYC）導入」節）→ 4 月「KYC 凍結問題」→ 12-08 の **portal ステータス停滞**という弧の続きで、認証インフラ側の運用障害として新たな failure mode を追加。中国語圏ユーザーの実利用阻害要因（代替モデル移行圧力）を強化するシグナルだが、単一ユーザー報告のため障害の範囲・原因は未検証。
+
+> **出典**: V2EX [t/1263088](https://www.v2ex.com/t/1263088)（収集 2026-12-08）[T1・単一ソース・未検証]
 
