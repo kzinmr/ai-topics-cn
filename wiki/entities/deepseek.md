@@ -1,7 +1,7 @@
 ---
 title: DeepSeek — 中国オープンソースLLM企業
 created: 2026-04-17
-updated: 2026-11-27
+updated: 2026-12-10
 tags: [company, llm, model, china, open-source-ai, deepseek, v4, ascend, funding, series-a, huawei, coding-plan]
 aliases: ["DeepSeek", "深度求索", "deepseek"]
 source_lang: zh-CN
@@ -516,6 +516,10 @@ V2EX に非公式渠道の告知が投稿され、同日中に複数スレッド
 - **位置づけ**: 08-13 の dsh OSS 公開 → 09-16「200k+ star」→ 09-30 公式デスクトップ版と続く dsh/Harness アークの**実装解剖**層に当たる記録。always-on agent の router/worker 分工は本页既存の [[agent-team-swarm]] 論点（11-25 antigravity /swarm 採用）の DeepSeek 側具体実装として参考価値あり。本文は途中で截断、単一ソース・未検証。
 
 > **出典**: V2EX [t/1260050](https://www.v2ex.com/t/1260050)（lordmanderly、収集 2026-11-26）[T1・単一ソース・未検証]
+
+## 続報（2026-12-10 crawl-triage・reference）: Harness プラグイン解説の再クロール（新事実なし）
+
+- 本 run（case-(b) 手動トリアージ）で受領した Harness 系 5 本（「昨晚刚开源了 Harness」保姆级教程＝本文日付 2026-08-13・score 205、「值得安装的 15 款插件」「10 个神级插件」「实测：一毛钱干三活」「二开 WorkBuddy」）はいずれも 08-13 の dsh OSS 公開時コンテンツの再クロール、または插件一覧・体感系の実務共有で、既存の 09-16 / 09-30 / 11-27 各節がカバー済みのアークに属す。恒久新事実なしのため参照のみ（saturation-recollection）。
 
 ## 関連リンク
 
