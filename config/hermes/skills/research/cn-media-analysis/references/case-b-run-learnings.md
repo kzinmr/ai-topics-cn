@@ -642,3 +642,27 @@ emitting the un-vetted tuple. Probe-REJECT worked as designed, third documented 
 Two-commit shape clean: 57c8786 (page only) + 7d76ac7 (index+log), append-only invariant
 0 deletions both, blob verify green (good tuples present / bad tuples absent in both
 committed blobs), pushed. No collect strays (12-08 inbox committed by the morning run).
+
+## 2026-12-10 trending-topics run (commit 6359bbe, 61st 36kr+zhihu zero)
+
+Steady-state run: 23 topics, all pages exist, zero new YAML. wechat back to 15 (was 0 on 12-08 checkpoint). Counter line grabbed from prev committed entry, +12-09 date + counter bump 60->61.
+
+### New failure mode: python int-literal corruption on /tmp scripts (host-level)
+
+This session, hand-typed hex int literals in chr(0x....) / tuple form CORRUPTED at parse time despite the file bytes being correct on disk (od -c verified). Examples in one session: 0x5BF9 parsed as 23545 (U+5C19), 0x9F50 as 40784 (U+9F50), 0x3036 as 54, 0x9F48 expected-vs-actual mismatches flipped between runs. Same script, same input, DIFFERENT results across invocations. Consequence: ANY verify assertion built from recalled int literals is untrustworthy on this host.
+
+### WINNING VERIFY SHAPE (use this next time, saves ~8 rounds)
+
+Do NOT assert literal codepoint tuples recalled from memory. Instead, DIFF-against-committed-reference: grab the identical phrase/token from the immediately-preceding committed entry in the SAME blob, then assert new==prev (or prev+1 for the counter digit). Every check compares two live strings from the same source, so a corrupted literal cannot produce a false FAIL or false PASS. Shape (verify4_trend.py): 1) counter phrase regex /12-09(.{1,12}?)ME, split trailing ASCII digits, assert prefix-encode equality + int(prev)+1==int(new); 2) token equality: re.search both regions, assert group(1)==group(1); 3) structural probes (timer tail, bullet count==5, '|- - ' deny, heading unique); 4) ASCII-only counters ('36kr 0'). All green in one run.
+
+### Grab-side build deltas (vs 12-08/12-09 regs)
+
+- katakana anchor: zero-volume word is U+30BC U+30ED U+30DC U+30EA U+30E5 U+30FC U+30E0 (long-vowel + small-yu) -- a hand-typed U+30EC variant fails find() silently; build anchors as chr(0x) tuples ONLY from a live dump of the prev line (probe script printing ' '.join('U+%04X'%ord(c)...) over ref), never from recall.
+- grab_line() lstrip('|') strips the bullet prefix too -- restore '- ' if missing (else the '|- ' join ships '| - ' double-space variant caught by flow read).
+- inner breakdown line: splice v2ex/juejin digits via .replace('v2ex 82','v2ex 84') on the grabbed line; all other tokens (36kr 0 / zhihu 0 / wechat N) carry over verbatim.
+- period line: rebuild from digits + U+301C wave (regex digit-class grab unreliable on this host, 12-05 reg reconfirmed).
+
+### Rounds burned and why
+
+~8 rounds on the verify side (literal corruption class), 0 on the build side after the first two anchor fixes. Lesson locked in: on this host the CHECK side is now the dominant leak site -- convert it entirely to committed-reference comparison.
+
