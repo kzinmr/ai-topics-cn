@@ -5448,3 +5448,14 @@ Originating conversation: (scheduled cron)
 |- ニュースレター カンデデート 0, 新規 take なし (decisions []) - case-(a) ノーオペレーション.
 |- catch-up collect: prior wave (2026-12-10) digest debf9866 + 13 multi-URL Substack raws sat untracked -> staged as inbox: newsletter collect 2026-12-11 (commit ff57017). Take decisions deferred to the next authorized トリアジ (decisions=[] means zero wiki edits this run).
 |
+|## [2026-12-11] crawl-triage(2) | shelley-triage.timer
+|-
+|- チェックポイント run_id 20261211T090509Z (2026-12-11 09:05 UTC wave; latest.json re-read at report time unchanged).
+|- pre-run ok:false + ## Error = RuntimeError 'Response truncated due to output length limit' = case (b) (トリアージ LLM stage failure, no decisions).
+|- チェックポイント 60 候補 -> hash dedupe 8 unique (53x aafeba3f 2017-article flood = permanent norm; 7 v2ex zanmu (no-body) placeholders, all previously logged).
+|- manual トリアージ: take 0 / reference 0 / スキップ 8 on the deduped set + 56 fresh-day inbox files (juejin 29 + v2ex 27) scanned - all re-collection or promo/tutorial/no-body:
+|-   - juejin today files 再収集 12-10 taken posts by post ID (Gemini Nano Banana 3 24628dee, Microsoft Skill Recorder 7ab54875, Codex+Jev 76816b31 all covered by the 12-10 commit per register d17e964 dedup rule).
+|-   - DeepSeek Harness trio (e911a6c5 frontmatter 08-14, 0a760426 08-16, 27801ae3 08-19) = saturation-recollection of the 09-30 deepseek.md take (27801ae3 logged skipped since 10-01).
+|-   - remaining juejin = SEO explainers / side-project promo / job posts; v2ex today = 未取得本文 + promo (ChatGPT top-up, gift cards, Gemini sub resale).
+|- 報告 contract = structured report (not strict-JSON), so this log entry + [SKIP] record to the output_path file, log.md-only narrow commit; 0 wiki page edits (no durable new facts).
+|-
