@@ -306,6 +306,15 @@ path sliced verbatim from the candidate (11m-ext equality held - no CJK re-typed
 candidate_wiki_path reused verbatim from existing_wiki_pages. semantic-article-grouping
 missing-skill banner: 4th+ confirmation, expected permanent.
 
+JOB-TYPE SPLIT for this exact fingerprint (same day, same checkpoint): when the delivery
+prompt requires the structured 📊 report instead of a strict-JSON contract, the isomorphic
+skip-only run is NOT a pure no-op - it must still (1) append the [SKIP] record to the
+output_path file via a /tmp ASCII script (truncate-at-HEAD + rebuild if the first record
+shipped defects - never sequential replaces), (2) append a `|## [date] crawl-triage` entry
+to wiki/log.md with the pipe-prefix style and commit log.md ONLY (`git add wiki/log.md &&
+git commit --no-verify -q -m ...`), (3) deliver the 📊 report as the final response. Only a
+strict-JSON-contract sibling skips all repo writes.
+
 
 ## 2026-11-15 morning crawl-triage variant (run_id 20261115T090206Z, ~34th isomorphic skip-only)
 
@@ -336,3 +345,25 @@ NEW leak-birth sites (first two shipped in the SAME build, both flow-readback-ca
 Wins to keep: pick() copy-derivation from committed log.md (checkpoint x79, triage x4,
 noop x17, page x395 - all first-try clean), [SKIP]-record truncation-and-rebuild from the
 HEAD marker, blob verify via git show + chr()-tuple ints + unicodedata.name dump.
+
+COROLLARY to site 2 (same run, build-script level): a lexicon "pick()" whose committed-text
+probe returns count 0 for a word, paired with an expect built from that same 0-count word,
+asserts GREEN on a token absent from the entire corpus (a saturation word at log count 0
+shipped silently). Zero-count over committed wiki/log.md is itself a reject signal - a token
+the register has never used is exactly the un-vetted class; never emit it even when val==expect
+agree. Route it instead to: sanctioned inline-lexicon hex tuple (check the wiki-entity-upgrade
+inline table FIRST - this run's 0x30DE/0x4E0D hand-types both had verified analogs sitting in
+that table), then ASCII paraphrase, romaji only for short standalone labels, never mid-sentence.
+
+PIPELINE NOTE: this file (and its sibling dated registers) live in the ai-topics-cn REPO at
+config/hermes/skills/research/cn-media-analysis/references/ - the working tree there carries
+many sibling sessions' SKILL.md modifications/deletions, so stage ONLY this file's explicit
+path (never config/ or config/hermes/skills/) when committing a register append.
+
+
+## 2026-12-11 run 20261211T090509Z (46th isomorphic-shape run, manual decisions - triage_latest stale all-skip)
+
+- FRESH-NEW-FILE IS NOT NEW CONTENT: two juejin today-dated inbox files (Gemini Nano Banana 3 -24628dee, Microsoft Skill Recorder -7ab54875) carried frontmatter date 2026-12-10 and were ALREADY taken this morning (git log 8fe2298 crawl-triage 2026-12-10 covered the same juejin post IDs 7717519268204691494 / 7717190033090379786, visible in the pre-run stdout_tail). RULE: dedup take candidates against today's commit diffs by juejin POST ID (url path segment), never by filename date - the daily crawl re-collects yesterday's taken posts under today's filename.
+- aafeba3f flood confirmation (12th+): 60 candidates -> 8 unique, 53 copies of the 2017 article. triage_latest.json stale (20 skip entries, run_id empty) - went straight to manual decisions per the established norm.
+- Take: Codex+Jev (juejin 7688401277182066738, score 99, author name ASCII-safe) -> concepts/jev-decision-engine.md dated subsection (page exists; prior Jev runs all skipped/monitor, this is the first substantive take).
+- All 7 v2ex checkpoint items = no-content (zanmu) placeholders, all previously logged (Google UK Plus abuse x2 in log lines 1299/1972, Codex SSH already in claude-code.md per log 3890).
