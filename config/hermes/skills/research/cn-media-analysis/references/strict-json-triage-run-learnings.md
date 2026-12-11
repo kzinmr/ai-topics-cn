@@ -367,3 +367,13 @@ path (never config/ or config/hermes/skills/) when committing a register append.
 - aafeba3f flood confirmation (12th+): 60 candidates -> 8 unique, 53 copies of the 2017 article. triage_latest.json stale (20 skip entries, run_id empty) - went straight to manual decisions per the established norm.
 - Take: Codex+Jev (juejin 7688401277182066738, score 99, author name ASCII-safe) -> concepts/jev-decision-engine.md dated subsection (page exists; prior Jev runs all skipped/monitor, this is the first substantive take).
 - All 7 v2ex checkpoint items = no-content (zanmu) placeholders, all previously logged (Google UK Plus abuse x2 in log lines 1299/1972, Codex SSH already in claude-code.md per log 3890).
+
+
+## 2026-12-11 evening run 20261211T090509Z (47th isomorphic skip-only, case-b REPORT-type variant, commit a4d6a40)
+
+- pre-run ok:false, ## Error = 'RuntimeError: Response truncated due to output length limit' (NEW case-(b) error string beside 5xx/context-length) -> case (b), no decisions. Tailing last ~1KB of output_path is what surfaced it (Error section sits AFTER the ~180KB injected prompt+checkpoint).
+- Same 60 -> 8 fingerprint (53x aafeba3f, 13th+ confirmation; 7 v2ex all zanmu placeholders previously logged). triage_latest.json unused (stale norm).
+- REPORT-type job contract per the JOB-TYPE SPLIT block above: [SKIP] record to output_path (append mode) + |## crawl-triage(2) log.md entry + log-only narrow commit + structured report as final response. Strict-JSON sibling would skip all repo writes.
+- FRESH-FILE DEDUP reconfirmed: all 3 headline juejin today-files (24628dee, 7ab54875, 76816b31) were 12-10 posts re-collected under today's filenames; dedup by juejin post ID against the 12-10 commit (8fe2298) + morning register d17e964, NOT filename date. DeepSeek Harness trio = saturation-recollection of 09-30 deepseek.md take.
+- NEW build defect class: pipe-DOUBLE on the header line -- the header was built as PIPE + HEAD where HEAD already begins with '|', shipping '||## [ ... the good-tuple/CN-denylist/pipe-prefix machine gates ALL passed (||## startswith '|' is true); only the diff read caught it. RULE: never concat a '|' prefix onto an already-pipe-headed HEAD string; build the header exactly once as '|' + '## ' + rest, and eyeball the FIRST diff '+' line for '||##'. Converged in 1 fix round via chr(0x7C)-built literal replace (never typed), deletion-line invariant 0 held throughout.
+- KOUHOU token: hand-typed 0x88dc was the wrong codepoint on first build (probe assert caught count 0 before append); U+88DC is the committed form. Int-tuple + region-count assert did its job pre-commit.
