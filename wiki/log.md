@@ -5439,3 +5439,12 @@ Originating conversation: (scheduled cron)
 |
 |- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
+|
+|## [2026-12-11] トリアジ-triage | shelley-ニュースレター-triage.timer
+|
+|- run_id 20261211T070006Z - case-(a) ノーオペレーション.
+|- pre-run script parse-only failure (ok=false), ## Response JSON intact -> case-(a) recover, トリアジ empty queue honored.
+|- collect archive ボイラープレート 394 bytes, latest ダイジェスト 2026-12-09 (debf9866, Pat Gelsinger interview, processed 2026-12-10), 新規 ダイジェスト なし.
+|- ニュースレター カンデデート 0, 新規 take なし (decisions []) - case-(a) ノーオペレーション.
+|- catch-up collect: prior wave (2026-12-10) digest debf9866 + 13 multi-URL Substack raws sat untracked -> staged as inbox: newsletter collect 2026-12-11 (commit ff57017). Take decisions deferred to the next authorized トリアジ (decisions=[] means zero wiki edits this run).
+|
