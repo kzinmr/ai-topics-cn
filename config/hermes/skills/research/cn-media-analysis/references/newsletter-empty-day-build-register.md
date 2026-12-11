@@ -100,3 +100,71 @@ New leak-birth sites this run (all caught pre-delivery; 4 build-script rounds,
 
 Korekara-wa was a phantom too (probe fired) — dropped, s5 became
 xinjouhou-no-shuushuu-mo-hoji-nashi.
+
+### 2026-11-18 (run_id 20261118T070002Z) — 3 build rounds, 0 delivered defects
+
+Clean case-a no-op. Two facts green pre-run: collect file 394 bytes (wc -c),
+latest inbox/newsletters = 2026-11-13 (no 11-18 digest). decisions [], no repo
+writes. Delivered: 0件 / 394バイトのボイラープレートバージョン / 新受なし / no-opです /
+判定0件でした。
+
+NEW leak-birth sites this run (both NEW classes for this register):
+
+1. HAND-COMPOSED SENTENCE PHANTOM KATAKANA/VERB CLASS — the whole-sentence
+   put() rule kills the FRAGMENT seam leaks but not the content-word recall
+   event itself, and a phantom multi-mora katakana or verb passes val==expect
+   green (11-09/11-11 phantom gate extension). Three phantoms shipped past
+   every codepoint assert and died ONLY at the flow readback:
+   - イ ン バ ッ ク ス (fabricated "inbox" katakana — never in committed log);
+   - 冷却しました ("cooled" as a no-op verb — phantom, 0 in committed blob);
+   - デ ッ シ ョ ン ("decision" katakana — 0 in committed blob; the register's
+     verdict word is 判定 U+5224 U+5B9A x111).
+   RULE: before the first build, run the phantom presence gate (log.count>0
+   over committed wiki/log.md blob) on EVERY non-trivial content word AND
+   predicate token — verbs included — not just rare kanji. A 0-count token is
+   swapped to a committed synonym (新着→新規受信, decision→判定, cooled→dropped);
+   never ship it green on val==expect. Copy the committed shape via a live
+   regex probe (the 新規受信なし line settled s3 in one probe).
+
+2. VERIFY/GOOD-ASSERT CHECK-SIDE TYPED-CJK LEAK (11h(iii)/10-26 family, NEW
+   site: the in-build-script GOOD list, not only the post-commit verify). A
+   GOOD membership check literal typed as raw CJK (I wrote the 受信 check as
+   the wrong-homoglyph pair) false-FAILED on a CLEAN written file — the FAIL
+   was the check side, the file was perfect. RULE: build EVERY check word
+   (deny AND good, in-build and post-commit) via chr(0x....) HEX-INT literals
+   copied from a live codepoint dump — never a typed CJK literal. On any GOOD
+   "missing" assert, dump the written file's codepoints FIRST: the file is
+   usually clean and the check literal is the wrong-homoglyph recall.
+
+Protocol wins to keep: ascii-decl guard held (no raw-CJK death this run —
+comments pure ASCII), deny list + surrogate/octal pre-greps all green, cp()-
+derived expects caught the expect-side typos (the U+898F 規 family). Budget
+was 3 build rounds (2 phantom swaps + 1 check-side fix), 0 delivered rounds.
+
+## 2026-12-11 run (run_id 20261211T070006Z, log-only commit b626cbf + collect ff57017)
+
+Case-(a) parse-only no-op (pre-run ok=false, injected ## Response JSON intact with
+decisions=[]). 394-byte collect boilerplate, checkpoint ok:true, latest digest
+2026-12-09 (debf9866, Pat Gelsinger interview, processed 2026-12-10). Catch-up
+collect commit ff57017 staged that digest + 13 multi-URL Substack raws from the
+2026-12-10 wave; log entry b626cbf. Zero wiki page edits.
+
+Fingerprints:
+
+1. TRIAGE-FORM PROBE DECISION: committed log.md carries  (short, x9) and
+    (long, x93) - the short form is the established variant in
+   newsletter-triage entry HEADERS/body (12-03, 12-04, 11-27 exemplars), so the
+   entry used the short form deliberately (4th gate = grep the WORD in committed
+   log.md; file-wide frequency alone would have picked wrong here). Gate asserts
+   pinned BOTH: good short count>=1 AND long-form count==0 in the region.
+2. Dead-token guard: first builder draft carried two dead tokens (CHK placeholder
+   expression, TORI unused) - removed before first run per the 11-13 rule; also
+   dropped unused HONBU/SAIZE tokens mid-build after editing bullets.
+3. First-build katakana all converged via probe-verified int tuples (NL with
+   derived NL_BAD count==0, NOOP long-O form, CAND double-DE + single-DE bad
+   assert, BOIL, DIJ). Zero fix rounds.
+4. Flow read after machine gates confirmed grammar/word order clean.
+5. Append-only invariant git diff grep -c '^-[^-]' == 0; pipe-prefix invariant
+   over region; CN deny (U+6536/7EE7/5BF9/9F48/8282/67E5/5B9E/7684/5148/5FDC/7741)
+   clean over region.
+
