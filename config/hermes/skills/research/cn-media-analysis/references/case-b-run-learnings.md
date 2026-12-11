@@ -666,3 +666,10 @@ Do NOT assert literal codepoint tuples recalled from memory. Instead, DIFF-again
 
 ~8 rounds on the verify side (literal corruption class), 0 on the build side after the first two anchor fixes. Lesson locked in: on this host the CHECK side is now the dominant leak site -- convert it entirely to committed-reference comparison.
 
+
+## 2026-12-11 trending-topics run (62nd zero-vol, steady state)
+
+- Pipeline: shelley-trending-topics.timer. 12-08..12-11 window; 36kr/zhihu/wechat all 0.
+- ZERO-DURABLE steady state confirmed: 26 topics, all paged, zero new YAML. Commit b8c9063 (log.md only).
+- ENV INT-LITERAL CORRUPTION CLASS RECURRENCE (12-10 class): hand-typed regex literals died 3 ways on the FIRST build: U+30E0 typed as 0x30EA inside the zero-volume token (mu absent), and 0x5962 vs committed 0x5968 inside the suisho anchor. Full pattern: dump committed codepoints FIRST, build every grab anchor as chr(0x) int tuples copied from the dump, never from belief; a failed grab = codepoint-probe the region, never re-guess a digit.
+- WINNING SHAPE held: grab() from the immediately-preceding committed entry + verbatim line copies (pagemap/crawl/verdict), counter bump via regex capture group int+1, dates-list append-only, pre-run ord>127 scan incl. comments (one raw fullwidth-paren U+FF09 in a comment killed the ascii decl), cjk_audit on the /tmp entry pre-append, blob verify with chr(0x) int tuples.
