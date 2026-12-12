@@ -169,3 +169,18 @@ and only the intended diffs (counter digits) may appear. Zero-cost, caught (c).
 (3) WIN: chr()-tuple U() helpers + re.escape() anchors made all grab()s succeed on the first
     build except the counter parse; counter 49->50 via copy-append of '/11-28' only. Deny +
     range audit + flow readback all green pre-commit; zero fix rounds on the shipped entry.
+
+
+## 2026-12-12 trending log.md append (commit 96cce5e) - THREE NEW/RECONFIRMED LEAK CLASSES
+
+Run: daily trending report, steady state (20 trending topics all paged, zero new YAML, zero-vol 63rd, 36kr+zhihu+wechat all 0).
+
+1. ENV INT-LITERAL CORRUPTION recurrence (12-10/12-11 class, 3rd day running): hand-typed U+596C for the second char of the newpage prefix 'shinki page SUISUI: nashi.' (suisui) landed one codepoint off -- probe of committed text showed the register is U+63A8 U+5968 (U+5968, NOT U+596C). Confirms the 12-11 rule: dump the prev committed entry's codepoints via a standalone chr(0x) probe BEFORE writing any anchor int, and NEVER type an int from belief even in chr()/U() form. The wrong int survived 3 build rounds because re.search on a corrupt-literal anchor just fails silently and the fix re-typed the same digit.
+
+2. RECALL-vs-REGISTER particle form: KENW_MID was typed as 'ken WA subete chokusetsu' (U+3069 U+3066) but the committed register is 'ken WA SUBETE chokusetsu' (U+3079 U+3066) -- str.find on a recalled particle silently returns -1 (assert catches it, good). Always probe the full anchor token presence BEFORE composing a grab pattern.
+
+3. COMPOSITION-SEAM class RECONFIRMED (tuple-blind, flow-readback-only): first build spliced the ibun (inner-translation) line from fragments and shipped 'juejin 90 /0.' -- the committed register is '/ 36kr 0ken / zhihu 0ken / wechat 0ken.' (kanji-count token = U+4EF6 + space, NOT U+4EF6 + fullstop, except the LAST one). FIX THAT WORKED: stop splicing line templates onto grabbed heads -- use find_line(start_anchor, end_anchor) FULL-LINE grabs from the immediately-preceding committed entry and apply single-token .replace() ONLY for the digits that change (v2ex 85->83, juejin 92->90, >=3 no 21->20). Zero hand-composed CJK in the entry except the period line (digits + tilde only) and the zero-vol date tail (ASCII dates + appended /12-11).
+
+4. Recovery discipline: bad entry had ALREADY been appended when defects were caught in the flow readback -- truncate-at-heading + FULL rebuild (11f(a)) via a /tmp truncate script (find HEAD, rfind preceding newline, rewrite) then fresh append with double-append guard. git diff --stat showed the truncated+re-appended entry nets to exactly +16 lines vs HEAD (clean).
+
+5. Probe-then-copy round count: 6 failed-grab rounds were all the SAME class (int literal from belief). Winning flow: (a) standalone probe script dumping U+XXXX tables of every anchor region from the committed prior entry; (b) copy the printed ints into chr() tuples in the build script; (c) full-line find_line grabs + digit-only replaces; (d) range audit + flow readback printed BEFORE append; (e) truncate-and-rebuild beats line-patching when a shipped entry is defective.
