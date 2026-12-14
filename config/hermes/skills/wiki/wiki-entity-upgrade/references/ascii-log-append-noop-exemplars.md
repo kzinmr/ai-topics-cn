@@ -202,3 +202,38 @@ Four leak classes, all caught pre-delivery (3 repair rounds, within budget):
    (整形 x11 committed as a different concept) - all machine gates green, flow-read
    only; fixed to ASCII frame + committed 正常 (U+6B63 U+5E38 x12) parenthetical.
 Full section: references/ascii-log-append-noop-exemplars-2026-12-08.md.
+
+
+## 2026-12-14 newsletter-triage no-op (run_id 20261214T070051Z, case-(a) empty queue + catch-up collect)
+
+Commits: catch-up collect 7308eeb + log-only eab7ae1. Isomorphic family instance:
+pre-run ok=false parse-only, ## Response JSON intact, decisions=[], candidate_count=0,
+394-byte collect boilerplate, latest digest 2026-12-11 (38d2ddf7, AI-bubble/Stargate,
+processed 2026-12-12 - two consecutive empty days). NEW variant: the prior wave's
+2026-12-12 collection (digest 38d2ddf7 + 5 multi-URL Substack raws) sat untracked ->
+two-commit shape (collect first, log-only second); standing techtaiwan 0674ce3b raw
+fetched_at touch left alone.
+
+NEW LEAK FINGERPRINTS this run:
+1. NEWSLEADER double-phantom (the word is in NO inline lexicon): the FIRST build
+   shipped the long-U variant (U+30CB U+30E5 U+30FC U+30B9 U+30EC U+30BF U+30FC family, minority variant) AND the build
+   script's deny tuple WAS that same minority form, so the good/bad asserts were
+   self-agreeing (bad==0 vacuous, good==1 matched the wrong variant). The 2nd build
+   dropped the long-U (NU-form, corpus x1 - itself a committed historical leak form)
+   and again passed every machine gate. CONVERGENCE: for katakana words absent from
+   the inline table, run the corpus Counter dump FIRST - re.finditer katakana-word
+   regex over the HEAD blob, filter by a middle segment, print int tuples + counts -
+   and take the MAXIMUM-count variant. The good tuple must be copy-derived from the
+   dump's winning int tuple; derive bad tuples from the good one by single-char
+   mutation, never from recall in parallel. Cost: truncate + rebuild + 1 repair
+   round (extracted replace, both sides int-tuples, HEAD-blob uncommitted-only
+   guard) = 2 rounds, within budget.
+2. TOKEN-COMPOSITION SPACE: 未取得 + space + 本文 shipped where the
+   committed phrase is the UNSPACED 5-kanji form 未取得本文 (attested x5 in HEAD);
+   both per-token asserts passed because each part is individually committed. Put the
+   FULL committed phrase in the good-tuple list, not just its parts - only the
+   whole-phrase tuple and the flow-read catch spacing defects.
+3. log_append_verify.py BAD list contains U+672C, so any entry legitimately using
+   本文 (body) trips scripted VERIFY FAIL on a CLEAN entry. The deny targets
+   standalone CN leaks; on a hit dump +-8 chars of context and only repair when the
+   char sits in prose where a CN form was actually leaked.
