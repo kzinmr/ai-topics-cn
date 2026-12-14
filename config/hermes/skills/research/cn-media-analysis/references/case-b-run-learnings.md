@@ -673,3 +673,56 @@ Do NOT assert literal codepoint tuples recalled from memory. Instead, DIFF-again
 - ZERO-DURABLE steady state confirmed: 26 topics, all paged, zero new YAML. Commit b8c9063 (log.md only).
 - ENV INT-LITERAL CORRUPTION CLASS RECURRENCE (12-10 class): hand-typed regex literals died 3 ways on the FIRST build: U+30E0 typed as 0x30EA inside the zero-volume token (mu absent), and 0x5962 vs committed 0x5968 inside the suisho anchor. Full pattern: dump committed codepoints FIRST, build every grab anchor as chr(0x) int tuples copied from the dump, never from belief; a failed grab = codepoint-probe the region, never re-guess a digit.
 - WINNING SHAPE held: grab() from the immediately-preceding committed entry + verbatim line copies (pagemap/crawl/verdict), counter bump via regex capture group int+1, dates-list append-only, pre-run ord>127 scan incl. comments (one raw fullwidth-paren U+FF09 in a comment killed the ascii decl), cjk_audit on the /tmp entry pre-append, blob verify with chr(0x) int tuples.
+
+
+<!-- appended 2026-12-14 newsletter empty-day no-op (run_id 20261214T070051Z) -->
+
+# Newsletter empty-day no-op - register 2026-12-14 (run_id 20261214T070051Z)
+
+CASE: ok:true, candidate_count 0, candidate_count_emitted 0, decisions [],
+checkpoint intact (ok:true, run_id matches). Two-fact empty-day verified in ONE
+terminal call: newsletter_collect_20261214T070051Z.json = 394-byte boilerplate
+variant + latest inbox/newsletters/ digest dated 2026-12-11 (AI-bubble critique
+digest, 38d2ddf7 - same latest-digest as 12-13 run, two consecutive empty days).
+Contract is strict JSON (no [SILENT]) -> emitted contracted report JSON,
+decisions [], processed_count 0. ZERO repo writes.
+
+## (A) Winning build shape (this run, ~8 tool calls, 0 rebuild rounds)
+
+1. One terminal call for BOTH empty-day facts (ls collect dir + cat today's
+   collect file + tail inbox/newsletters).
+2. Gate probe over git show HEAD:wiki/log.md blob: chr()-tuple INT counts for
+   every lexicon atom BEFORE building. PHANTOMS this run (count=0, do not use):
+   nouopeereeshon, kandideeto-as-standalone-verify... NOTE: kandideeto and
+   nyuusuretaa showed count 0 in the FIRST probe because the probe dict
+   hand-typed the katakana tuples wrong (double-mora/long-vowel drops) while the
+   SAME words count 26/33 in a second probe built from live log fragments
+   (re.finditer over r'.{12}...{12}'). Lesson: when a count-0 result surprises
+   you for a word the 12-13 register lists as attested, RE-PROBE via regex over
+   a live committed fragment before declaring phantom - the phantom verdict
+   itself is a recall site.
+3. Builder: chr(0x)-INT tuples ONLY, put(key,cps,expect) uppercase-hex expects,
+   single-char atoms as trailing-comma tuples (0x306E,).
+4. Verify script: json round-trip, schema asserts, CN deny (U+6536 U+5BF9
+   U+9F48 U+7EE7 U+65E0 U+5B98), copula-splice denies, ord-range audit
+   (3000-30FF/4E00-9FFF/FF00-FFEF + 3001/3002), good-tuple presence via chr(0x)
+   INT literals. ALL GREEN first pass.
+5. Flowing-prose read caught ONE tuple-blind defect: S2 shipped
+   "boira-plate no 394-byte" (boiler-plate-of-394-bytes - possessive nonsense;
+   the committed register shape is "394-byte [collect file] confirmed"). Fixed
+   via targeted replace to "shuushu file wa 394-byte" (old!=new assert).
+
+## (B) NEW/confirmed classes this run
+
+(i) PARTICLE KEY OVERLOAD: builder had put("wa") only but composition code
+    referenced LEX["ha"] 3x -> KeyError 3 rounds. Rule: one particle key per
+    codepoint, referenced consistently; if you only need ha, name it "ha".
+(ii) Attested-good tuples RECONFIRMED this run (new probe counts): kandideeto
+     x26, nyuusuretaa x33, daijesuto x47, boiraa_plate x23, zeroboryuumu x57,
+     chekku_pointo x87, shuushu x120, konkai x23, toriaji x95, henkou U+5909
+     U+66F4 x29, michouhin x11, sude_ni x12, commit_zumi x18, saishin x35,
+     kiji x155, nashi x653, baito U+30D0 U+30A4 U+30C8 x6.
+(iii) Sentence shapes that flow-read clean: "konkai no nyuusuretaa shuushu wa
+     0 kandideeto nashi." / "chekku_pointo wa ok:true, toriaji wa
+     zeroboryuumu, wiki kiji henkou nashi."
+(iv) Zero repo writes, no commit, no log.md append (strict-JSON contract).
