@@ -129,3 +129,33 @@ chains, cp()-derived expects, uppercase normalization inside put(), deny asserts
 nakattadeshita / toriaru) + CN shuu U+6536 absent + good tuples present
 (news-letter 7-char, shuushuu U+53CE U+96C6, boiler-plate 8-char) + surrogate and
 octal pre-greps. ascii-decl guard did NOT fire this run (comments pure ASCII).
+
+## 2026-12-15 run (run_id 20261215T070037Z) - clean case-a no-op, 2 build rounds, 0 delivered rounds
+
+Two-fact empty-day green: collect file 394 bytes, latest inbox/newsletters
+digest 2026-12-11 (38d2ddf7, AI-bubble critique). decisions [], processed_count 0,
+ZERO repo writes. Contract strict JSON (no SILENT).
+
+New leak-birth sites this run (both caught ONLY by the mandated flow readback,
+both tuple-blind - val==expect was green):
+
+1. TOKEN-DOUBLING AT CONCAT SEAM: BYTE(U+30D0 U+30A4 U+30C8) + VER(U+30D0 U+30D0
+   U+30FC...) shipped (BU+30FC)BA-BA-VERSION (double leading token). Any ASCII-
+   adjacent katakana compound whose neighbor starts with the same mora must be
+   flow-read at the JOIN, not just per-token.
+2. COPULA-NEGATION SEMANTIC INVERSION: 'no-op de wa nakatta' (-de wa inakatta,
+   'was NOT a no-op') shipped green - codepoints valid, val==expect perfect, but
+   the MEANING inverted the run's own verdict. RULE: for empty-day verdict lines
+   use plain affirmative copula (U+3067 U+3042 U+308B / U+3067 U+3042 U+3063 U+305F)
+   and flow-read the JUDGMENT sentence for polarity, not just particles.
+3. PHRASE-RECALL CLASS (11-17 counter-negation family extension): the numeral
+   '00' was hand-composed as two 0x30 digits where the committed register is the
+   single-digit '0' - tuple-valid but wrong phrase shape. Prefer a single digit
+   for zero counts unless the committed shape proves otherwise.
+
+Wins: chr(0x)-INT tuples only, ASCII decl (no raw CJK incl. comments), phantom
+gate over git show HEAD:wiki/log.md dropped zero-glyph phantoms before build
+(deshita count=0, keirei count=0 - dropped; Nashi/kekkou/pantei/zenoboryuumu
+verified count>0). Single-char tuples used trailing-comma (0x306E,) form (12-13
+lesson held). 2 build rounds (1 tuple-concat TypeError on int-vs-tuple + 1 flow
+readback fix), 0 delivered-defect rounds.
