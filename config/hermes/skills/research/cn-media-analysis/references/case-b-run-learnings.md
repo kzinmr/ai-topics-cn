@@ -726,3 +726,11 @@ decisions [], processed_count 0. ZERO repo writes.
      0 kandideeto nashi." / "chekku_pointo wa ok:true, toriaji wa
      zeroboryuumu, wiki kiji henkou nashi."
 (iv) Zero repo writes, no commit, no log.md append (strict-JSON contract).
+
+## 2026-12-15 trending-topics run (clean, no case-b)
+- Pre-run script OK; trending_topics.py ran cleanly, no LLM-triage failure. Reported per contract, no triage decisions involved.
+- Data: v2ex 83 / juejin 95; 36kr, zhihu AND wechat all 0 (66th zero-volume day, counter continued from committed 65th). wechat-media dir last crawl 2026-12-06/07 (find -newermt 12-07 = 0 files) -> wechat at 0 is a real pipeline stall since 12-07, not just topic absence. Watch item only, no escalation per skill steady-state rule.
+- Builder: grab-from-preceding-entry shape (12-14 entry as register authority). ALL grabs green on first build, zero fix rounds. Counter line: copied date list from committed entry + appended 12-14 + bumped 65->66 via int math, never retyped.
+- New leak-birth site: the ascii coding-decl died on raw CJK that came from MY OWN grabbed literals (breakdown/zero-volume tokens etc.), not just hand-typed comments -- the decl is incompatible with any script that embeds committed CJK. Fix: omit the decl, keep the ord-range audit gate instead (5th+ instance of the ascii-decl family).
+- cjk_audit.py arg2 quirk reconfirmed: passing 22 still dumped the whole file (hundreds of U+ table rows); rely on the build script's per-char range audit (blocks 3000-30FF / 4E00-9FFF / FF00-FFEF) instead for appended entries.
+- Commit eab52da (log.md only, 16 lines). Blob verify via chr(0x) INT tuples OK, no known-bad codepoints in region.
