@@ -159,3 +159,12 @@ gate over git show HEAD:wiki/log.md dropped zero-glyph phantoms before build
 verified count>0). Single-char tuples used trailing-comma (0x306E,) form (12-13
 lesson held). 2 build rounds (1 tuple-concat TypeError on int-vs-tuple + 1 flow
 readback fix), 0 delivered-defect rounds.
+
+## 2026-12-16 run_id 20261216T070053Z
+
+- Case-(a) empty-queue no-op. Pre-run ok:false parse-only; ## Response JSON intact (decisions=[]).
+- 394-byte collect boilerplate; latest digest 2026-12-11 (38d2ddf7) committed; -newermt + git status zero strays
+  (2026-12-14 wave raw 5 files committed by 2026-12-15 catch-up 5197842).
+- NEW leak class: bare すみ (スミ-suffix) spliced as a verb after a noun phrase -> grammar leak the good-tuple gate PASSED (token individually committed); flow read caught it.
+- Fix rounds re-leaked twice (hand-built particle junk, then composition seam); converged in the 3rd repair round via live hex-dump + replace on the FULL extracted bullet line. RULE: a catch-up-done bullet should copy a committed shape (e.g. コミット 済み) instead of composing new particles.
+- Log-only commit d23ed96, append-only invariant 0 deletions, [SKIP] record first-try to output_path.
