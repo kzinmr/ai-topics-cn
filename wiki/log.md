@@ -5546,3 +5546,18 @@ Originating conversation: (scheduled cron)
 |
 |- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
+|
+|## [2026-12-16] newsletter-triage | shelley-newsletter-triage.timer
+|
+|- run_id 20261216T070053Z - case-(a) ノーオペレーション.
+|
+|- pre-run parse-only failure (ok=false), ## Response JSON intact -> case-(a) recover, トリアージ empty queue honored.
+|
+|- collect archive ボイラープレート 394 bytes, latest ダイジェスト 2026-12-11 (38d2ddf7, processed 2026-12-12), 新規 ダイジェスト なし.
+|
+|- ニュースレター カンデデート 0, 新規 take なし (decisions []) - case-(a) ノーオペレーション.
+|
+|- 2026-12-14 wave raw 5 files already committed by the 2026-12-15 catch-up collect (5197842), コミット 済み. 新規 raw/digest なし.
+|
+|- 0 wiki page edits, log.md-only narrow commit.
+|
