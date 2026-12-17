@@ -48,6 +48,22 @@
 |
 |
 |
+|## [2026-12-17] active-crawl | DeepSeek(V4.1-Flash-1214 Ascend hun-training) / Vibe-Coding (zhongzhuan cache arithmetic)
+|
+|### Wiki更新
+|- `entities/deepseek.md` — **更新**: 12/14 の DeepSeek-V4.1-Flash-1214 こっそり更新を観測。昇騰混訓・訓練耗时半減主張+性能差も明示(蝎子莱莱爱打怪 12/15・プレビューのみ・見出し説明寄り)。五項基準全涨への复测口径検証記事(星核0penstarry)、GPT-6.3 Astra 対比の懐疑反応(甲维斯)、中転站の即日上架・閑時価格プロモ(V2EX t/1264800/t/1264723)、dsh Goクライアントの claude code/codex 接続対応+モバイル利用可(V2EX t/1265322・本文短)。全て単一ソース・プレビューのみ・未検証。切り替え後の評価分岐は 09-15 節の逆向き反応別と同型
+|- `concepts/vibe-coding-china.md` — **更新**: 11/24〜12/16 定着期継続を確認、新概念なし。新機軸は Claude Code キャッシュ算術で中転站の実質コストを分解する V2EX 分析(t/1265226・pureide・課金ログ分析・未検証)+400K 自動圧縮窓(約367K 作動)の実測。「エージェント実務のインフラ経済学」方向への重心移動は本 agent の推論。恒久参考価値として
+|
+|### 見送り記録
+|- Qwen: 12/7 クロールから10日=3日ルール未達+固有大型リリースなし(e506b839 の再収集のみ)で見送り
+|- ChatGLM: 12/7 クロールから10日+digest 12/1-16 に智谱言及なし+GLM-5.4 未確認継続で見送り
+|- 36kr=0/zhihu=0: 10/25 以来の継続ウォッチ対象として据え置き(10:00 JST trending ジョブ側で_counter_管理、本ジョブでは据え置き)
+|
+|### hot-topics.yaml更新
+|- slug: deepseek: last_crawled 2026-12-17(notes に 12/17 節追記+昇騰混訓 search_hint 追加)
+|- slug: vibe-coding-china: last_crawled 2026-12-17(notes に 12/17 節追記)
+|- slug: china-gpu-restrictions: last_crawled null→2026-12-17(昇騰混訓一手観察を notes に記録)
+|
 |## [2026-12-04] active-crawl | Coze(套餐停止新售・AgentCore迁移) / MCP-China(AgentCore鑑権)
 |
 |### Wiki更新
@@ -5560,4 +5576,20 @@ Originating conversation: (scheduled cron)
 |- 2026-12-14 wave raw 5 files already committed by the 2026-12-15 catch-up collect (5197842), コミット 済み. 新規 raw/digest なし.
 |
 |- 0 wiki page edits, log.md-only narrow commit.
+|
+
+|
+|## [2026-12-17] trending-topics | shelley-trending-topics.timer
+|
+|12-14〜12-17
+|
+|- 内訳: v2ex 84 / juejin 71 / 36kr 0件 / zhihu 0件 / wechat 30件。
+|
+|- ゼロボリューム 10-25/10-26/10-27/10-28/10-29/10-30/10-31/11-01/11-02/11-03/11-04/11-05/11-06/11-07/11-08/11-09/11-10/11-11/11-12/11-13/11-14/11-15/11-16/11-17/11-18/11-19/11-20/11-21/11-22/11-23/11-24/11-25/11-26/11-27/11-28/11-29/11-30/12-01/12-02/12-03/12-04/12-05/12-06/12-07/12-08/12-09/12-10/12-11/12-12/12-13/12-14/12-16/12-17に続き68目（監視アイテム，据え置き）。
+|
+|- 新規ページ推奨：なし。AI Agent=ai-agent, Claude=claude, OpenAI=openai, GPT=gpt, DeepSeek=deepseek, Gemini/Google=gemini-google, Vibe Coding=vibe-coding, MCP=mcp, Cursor=cursor, RAG=rag, Kimi/Moonshot=kimi-moonshot, Anthropic=anthropic, DouBao/ByteDance=doubao-bytedance, Qwen=qwen, 混元/Tencent=tencent-hunyuan, AI安全=ai-safety-subconscious, RLHF/対齐=rlhf-alignment, Function Calling=function-calling, Llama/Meta=llama-meta, Vector DB=vector-db, 多模态=multimodal, 微調=fine-tuning, MiniMax=minimax。
+|
+|- クローリング候補：なし（source_count>=3の20件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
+|
+|- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
