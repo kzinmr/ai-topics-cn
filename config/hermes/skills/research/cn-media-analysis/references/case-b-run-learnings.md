@@ -742,3 +742,37 @@ decisions [], processed_count 0. ZERO repo writes.
 - Catch 2 (hand-composed tail clause drops a mora): the counter-line tail built from a U() chain shipped the sueoki clause one mora short (missing the trailing ki) -- valid-looking Japanese, tuple-blind, caught only by the mandatory flowing-prose readback BEFORE appending. Fixed by codepoint-probing the committed neighbor clause (5-char dump) and copying the full INT tuple into the U() chain. Rule: hand-composed recurring clauses (sueoki, tsuzuki-N-me) must be live-grabbed or dumped-then-copied, never assembled from recall even in U() form.
 - Cost: 2 fix rounds total, zero post-commit archaeology (both caught pre-append). Winning shape held: ref-window grabs for breakdown/newpage/candidate/verdict lines + counter line = copy date list + int bump + append date, period line rebuilt from scratch, range audit + surrogate pre-grep green, append via io.open 'a' with double-append guard, scoped blob verify with chr(0x) INT check-words only.
 - No index.md edits (steady state, no page roster change). No wiki page edits.
+
+
+## 2026-12-18 run (run_id 20261217T210518Z) - strict-JSON crawl-triage, skip-only
+
+- Pre-run script ok:true, candidate_count=60. Checkpoint entirely stale: 53x aafeba3f flood
+  (2017-12-06 sogou article, saturation-recollection, 51 log mentions) + 7 empty-body v2ex
+  placeholders. 60 -> 8 unique, permanent baseline.
+- Job contract: strict JSON, no wiki edits, no collection. Decisions: take 0, reference 0,
+  skip 7 (one per unique hash; flood collapsed into one skip entry per convention).
+- source_counts reported from script stdout: 36kr=0, zhihu=0, wechat-media=0, juejin=15,
+  v2ex=15 (pair-zero continues; wechat zero this run).
+- Fresh-day non-checkpoint scan noted for next ingest job (NOT decisions here since
+  contract says evaluate only checkpoint candidates): Skydive explainer juejin c88a5792
+  (score 16, dated 2026-12-16, real body, no Skydive coverage in entities/openai.md yet),
+  Skydive reverse-engineering v2ex 68db38fd (score 0, single-user, unverified),
+  Qwen-SVG juejin c6a36dd4, DeepSeek-1214 juejin ed9c15ba.
+- No repo writes (strict-JSON contract). No log.md, no commit.
+
+## 2026-12-19 trending-topics run (report job, commit 934f8a0)
+
+- Job type: shelley-trending-topics.timer daily report. Steady state: 23 trending topics all paged, zero new YAML. Committed log.md only.
+
+- Volumes: v2ex 85 / juejin 79 / 36kr 0 / zhihu 0 / wechat 15. 36kr+zhihu pair zero = 70th consecutive (list copied + appended 12-19, counter 69 -> 70).
+
+- NEW: wechat fell 30 -> 15 (halved). Per the 12-16 watch rule, probe inbox freshness before calling it a stall vs genuine low volume.
+
+- Build leaks (2 rounds, both caught pre-commit by attest gate):
+
+  (i) tsuzuki-phrase recalled WRONG: shipped U+7EED U+3044 for committed U+7D9A U+304D (ni-tsuzuki). The attest-first gate (assert word in HEAD blob) caught it on first build. Rule reconfirmed: build every lexicon word from a live codepoint probe of the previous committed entry, never from recall, even in hex-escape form.
+
+  (ii) page/crawl line grabs with lazy '|-' prefix matched the pipe-wrapper lines only, silently dropping both copied lines. Fix: anchor full-width CJK prefix built as U(0x...) tuple + re.escape, with re.M '^' anchor. Recovered via a separate ASCII fix script (assert old in src before replace).
+
+- Post-commit blob verify: good tuples (zerovol, tsuzuki, sueoki, 70me) present; known-bad U+6536 U+7EE7 U+9F48 U+8846 absent from appended region. Push clean.
+
