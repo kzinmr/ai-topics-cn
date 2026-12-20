@@ -5658,3 +5658,16 @@ Originating conversation: (scheduled cron)
 |
 |- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
 |
+
+|## [2026-12-20] newsletter-triage | Tech Taiwan (case-a empty-queue no-op)
+|
+|- run_id: 20261220T070011Z (pre-run parser ok:false, ## Response JSON intact -> case-(a) parse-only recovery)
+|
+|- 新規収集: 0 candidates (collect file 394-byte ボイラープレート), ゼロボリューム day.
+|
+|- トリアージ 決定: take 0 / reference 0 / skip 0 (なし) -> ノーオペレーション.
+|
+|- ダイジェスト: 2026-12-18 Tech Taiwan Nvidia-stock article (7322dc51) + 5 multi-URL Substack raw copies were untracked -> catch-up commit (inbox: newsletter collect 2026-12-20).
+|
+|- wiki edits: none. 収集 なし.
+|
