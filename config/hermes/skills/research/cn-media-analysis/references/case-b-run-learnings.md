@@ -776,3 +776,26 @@ decisions [], processed_count 0. ZERO repo writes.
 
 - Post-commit blob verify: good tuples (zerovol, tsuzuki, sueoki, 70me) present; known-bad U+6536 U+7EE7 U+9F48 U+8846 absent from appended region. Push clean.
 
+
+
+## 2026-12-20 trending-topics run (commit 1ba152b + 8ed0ef3) - SIBLING-APPEND HIJACK class
+
+- CLEAN trend (unlike 12-19): grabbed lines + counter append via /tmp script, ZERO CJK leaks
+  in first commit. Counter line: copied date list from committed 12-19 entry, appended 12-20,
+  bumped 70->71. tsuzuki verified at U+7D9A (not U+7E79) in committed blob. 71st zero-volume day.
+- NEW FAILURE CLASS: sibling-session append hijack on a shared tail-appended file. My first
+  commit (git add wiki/log.md) captured the SIBLING's uncommitted newsletter-triage block
+  (12-19, written by the newsletter session during my session) but NOT my own appended block --
+  the sibling had rewritten the file tail (its append clobbered mine in the working tree)
+  between my read/append and my `git add`. Detection: post-commit blob check
+  `git show HEAD:wiki/log.md` + rfind of my heading asserted FALSE while the diff showed the
+  sibling's block. (A word-existence check on the working file would have MISSED this --
+  blob check caught it.)
+- RECOVERY shape that worked: extract my block to /tmp file, git-commit the sibling's block
+  first (narrow, it was complete text from its own session), then re-append my block from the
+  /tmp copy and commit separately. Never re-type the block from belief -- the /tmp copy
+  survived because I had written it during the split step.
+- RULE for log.md in sibling-active sessions: do the append and the `git add` in the SAME
+  /tmp python script (open, assert heading absent, append, then subprocess git add) OR commit
+  within seconds of the append; between read-modify-write and git add there is a race window.
+  ALWAYS blob-verify (git show HEAD | rfind heading) before declaring the run done.
