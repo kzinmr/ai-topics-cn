@@ -1,0 +1,25 @@
+---
+title: "Nvidia’s Stock Has Halved. Three Overlooked Stories Reveal Its Real Vulnerability"
+url: "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9jd25ld3Nyb29tLnN1YnN0YWNrLmNvbS9wL252aWRpYS1zdG9jay1oYXMtaGFsdmVkLXRocmVlLW92ZXJsb29rZWQtc3Rvcmllcy1yZXZlYWwtaXRzLXJlYWwtdnVsbmVyYWJpbGl0eT91dG1fY2FtcGFpZ249ZW1haWwtaGFsZi1wb3N0JnI9MmZseDYmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1EZzNORGd5TENKd2IzTjBYMmxrSWpveU1qazROekUxTWprc0ltbGhkQ0k2TVRjNU56VTRPVGMxTXl3aVpYaHdJam94T0RBd01UZ3hOelV6TENKcGMzTWlPaUp3ZFdJdE16UXlNelF3T0NJc0luTjFZaUk2SW5CdmMzUXRjbVZoWTNScGIyNGlmUS4xQkJsVmVsSnhSTjhzZm9HNTFyMWJIekJrODNzdHdFdkptRUNzWUNfSXBJIiwicCI6MjI5ODcxNTI5LCJzIjozNDIzNDA4LCJmIjp0cnVlLCJ1Ijo0MDg3NDgyLCJpYXQiOjE3OTc1ODk3NTMsImV4cCI6MjExMzE2NTc1MywiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.YkV5DNd42dTeBLnZGyWboW-SvuNF4QEP5tX296ylwL4?"
+fetched_at: 2026-12-19T07:00:36.655193+00:00
+source_date: 2026-12-18
+tags: [newsletter, auto-ingested]
+source_lang: zh-CN
+---
+
+# Nvidia’s Stock Has Halved. Three Overlooked Stories Reveal Its Real Vulnerability
+
+Source: https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9jd25ld3Nyb29tLnN1YnN0YWNrLmNvbS9wL252aWRpYS1zdG9jay1oYXMtaGFsdmVkLXRocmVlLW92ZXJsb29rZWQtc3Rvcmllcy1yZXZlYWwtaXRzLXJlYWwtdnVsbmVyYWJpbGl0eT91dG1fY2FtcGFpZ249ZW1haWwtaGFsZi1wb3N0JnI9MmZseDYmdG9rZW49ZXlKMWMyVnlYMmxrSWpvME1EZzNORGd5TENKd2IzTjBYMmxrSWpveU1qazROekUxTWprc0ltbGhkQ0k2TVRjNU56VTRPVGMxTXl3aVpYaHdJam94T0RBd01UZ3hOelV6TENKcGMzTWlPaUp3ZFdJdE16UXlNelF3T0NJc0luTjFZaUk2SW5CdmMzUXRjbVZoWTNScGIyNGlmUS4xQkJsVmVsSnhSTjhzZm9HNTFyMWJIekJrODNzdHdFdkptRUNzWUNfSXBJIiwicCI6MjI5ODcxNTI5LCJzIjozNDIzNDA4LCJmIjp0cnVlLCJ1Ijo0MDg3NDgyLCJpYXQiOjE3OTc1ODk3NTMsImV4cCI6MjExMzE2NTc1MywiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.YkV5DNd42dTeBLnZGyWboW-SvuNF4QEP5tX296ylwL4?
+
+贈送訂閱
+Hello everyone,
+It has been nearly a month since Jensen Huang returned as Nvidia’s CEO on November 23.
+During this period, whether testifying before Congress (three times in ten days) or making other public appearances, Huang has been wearing either a suit or a navy-blue fabric jacket. His signature leather jacket appears to have been put away.
+Vogue
+calls it “redemption dressing.”
+What also appears to have faded is Huang’s seemingly boundless charisma, along with Nvidia’s once-unstoppable momentum.
+Nvidia’s stock price has been cut in half since its all-time high in October. (Though it surged 11% last night.)
+Has Nvidia really lost its magic?
+I believe some clues can be found in
+three overlooked stories
+from the past tumultuous month, overshadowed by the drama surrounding Huang’s congressional questioning.
