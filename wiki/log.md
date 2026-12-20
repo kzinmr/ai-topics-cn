@@ -5623,3 +5623,21 @@ Originating conversation: (scheduled cron)
 |- クローリング候補：なし（source_count>=3の20件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐=各コンセプトページ, 多模态=各モデルエンティティ hints），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor）は意圖的未登録を維持）
 |
 |- 判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
+
+|## [2026-12-19] newsletter-triage | shelley-newsletter-triage.timer
+|
+|- run_id 20261219T070032Z - case-(a) recover.
+|
+|- pre-run script parse-only failure (ok=false), ## Response JSON intact -> case-(a) recover, トリアージ queue honored.
+|
+|- ニュースレター ダイジェスト 1 新規 (Tech Taiwan 2026-12-18, digest 7322dc51), candidates 6 (1 article x multi-URL dedup).
+|
+|- take 1 / reference 1 / skip 4 - take is 単一ソース 続報 of the existing 連続 watch on entities/nvidia.md.
+|
+|- entities/nvidia.md updated: 続報 追記 section (2026-12-18: stock halved from Oct high, reported 2026-11-23 CEO return - contradicts the 11-13 resignation assertion, recorded as single-source self-contradiction, not asserted as fact). 本文 is preview-only 823 chars (full text 未取得).
+|
+|- reference (Tech Taiwan profile link, 139 chars) - no new durable facts, already covered. skip 4 = duplicate Substack delivery URLs of the same article.
+|
+|- collect: digest 7322dc51 + 6 raw files (a4383a0d take, 0674ce3b reference, 4 duplicate raws) committed as inbox: newsletter collect 2026-12-19.
+|
+|- 1 wiki page updated, 0 new pages. append-only invariant checked, deletions なし.
