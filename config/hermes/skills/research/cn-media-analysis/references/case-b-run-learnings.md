@@ -799,3 +799,11 @@ decisions [], processed_count 0. ZERO repo writes.
   /tmp python script (open, assert heading absent, append, then subprocess git add) OR commit
   within seconds of the append; between read-modify-write and git add there is a race window.
   ALWAYS blob-verify (git show HEAD | rfind heading) before declaring the run done.
+
+## 2026-12-22 trending-topics run (73rd zero-volume, CLEAN single-script build)
+- run: shelley-trending-topics.timer, window 12-19~12-22, v2ex 82 / juejin 79 / 36kr 0 / zhihu 0 / wechat 0.
+- Outcome: zero new pages, zero new YAML (steady state). Committed 45e6b2d (wiki/log.md only).
+- Builder shape that worked: grab EVERYTHING reusable from the immediately-preceding 12-21 entry via re.search on ref window (period line shape, 内訳 line template, ゼロボリューム prefix, full date-list up to 'ni-tsuzuki', watch suffix INCLUDING trailing full-stop, page list line, candidate line, verdict line). Only the counter integer (prev+1=73), the appended date '/12-22', and juejin 78->79 were edited by token-level .replace(). Zero hand-typed CJK in composed content -> zero leak rounds, one script, clean first commit.
+- NEW PITFALL (watch-suffix terminator): grabbing the watch suffix with pattern FF08-class '[^FF09]*...FF09' stops before the sentence final U+3002, shipping '(...sueoki)' without the full stop. First build had this defect caught in the flow readback. Fix: anchor the grab on the counter itself -- re.search(U-ni+U-tsuzuki + r'\d+' + U-me + r'([^\n]+)') and take group(1), then assert it endswith U+3002. Rule: when reusing a tail clause, grab it as the REST-OF-LINE after a unique ASCII/kanji anchor, never as a bracket-balanced fragment (terminators/particles live outside the brackets).
+- Counter lineage continued: 72 (12-21) -> 73 (12-22). Date list appended '12-22' verbatim from committed list (never retyped). 36kr+zhihu dual-zero pair unbroken since 10-25.
+- Pre-run git log check found 12-21 trending already committed (032d602) -- no same-day rerun conflict.
