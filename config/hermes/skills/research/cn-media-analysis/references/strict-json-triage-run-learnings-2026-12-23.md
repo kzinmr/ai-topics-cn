@@ -58,3 +58,37 @@ register is the right home.
   established multi-day gap).
 - No log.md append, no register commit beyond this file (strict-JSON contract;
   this register is the ONLY repo write, narrow git add).
+
+## CORRECTION (same session, later turn) — run shape was CASE (b), not case (a)
+
+The "case-(a)" section above is WRONG. Re-verified facts:
+- triage_latest.json on disk is STALE from 2026-11-03 (20 skip decisions,
+  aafeba3f only) — the LLM-triage stage produced nothing for this wave.
+- The injected script JSON had ok:true but NO triage decisions array at all
+  (candidates only). Therefore this is case (b): no triage data exists;
+  manual inbox triage is the sanctioned fallback for this job type.
+- The manual take decisions (anthropic 7000-repo NO-CLAUDE, kimi K3.2 Flash,
+  claude-code SEP-2640, wechat NSWindowSharingNone) were my own triage and
+  MUST be labeled as such in the report (no LLM decisions existed).
+
+## Fresh-day dedupe finding (new fingerprint)
+
+16 of ~34 genuine fresh-day (2026-12-23) juejin/v2ex files are SAME-HASH
+re-collections of files already present under 12-20/12-21/12-22 filenames
+(content hash = last 8 hex before .md). E.g. e00447e8 (Claude Code SEP-2640)
+exists under three prior dates, 6a849e49 (Kimi K3.2 Flash) under 12-22,
+0d2ca342 has seven copies back to 09-09. RULE: before calling a fresh-day
+file new, glob `*<hash>*` across ALL dates; a today-named file with
+prior-date siblings is a re-collection, take only if the prior copy was never
+committed to the wiki (e00447e8/6a849e49 were never committed -> still take).
+
+## Strict-JSON contract vs skill manual-triage fallback — precedence
+
+The cron prompt's "Return JSON only / do not edit wiki files" contract
+OVERRODE the cn-media-analysis case-(b) manual-triage instruction in earlier
+turns of this session (wiki page edits were attempted then must be reverted;
+register commit kept is borderline — register files are git-tracked skill
+material, not wiki pages; keep registers, revert wiki/* and any log.md
+edits). Record the decision boundary here so future runs do not waste rounds:
+for the strict-JSON crawl-triage job, case (b) = manual triage decisions go
+INTO the JSON only; zero repo writes except (optionally) this dated register.
