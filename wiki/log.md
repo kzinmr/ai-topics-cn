@@ -5730,3 +5730,14 @@ Originating conversation: (scheduled cron)
 |
 |
 
+|## [2026-12-23] newsletter-triage | Tech Taiwan (case-a empty-queue no-op)
+|
+|- run_id: 20261223T070045Z (pre-run parser ok:false, ## Response JSON intact -> case-(a) parse-only recovery)
+|
+|- 新規収集: 0 candidates (collect file 394-byte ボイラープレート, latest digest 2026-12-18 committed), 今日 zero-volume.
+|
+|- トリアージ: take 0 / reference 0 / skip 0 (なし) -> ノーオペレーション.
+|
+|- ダイジェスト: 2026-12-18 Tech Taiwan Nvidia-stock article (7322dc51) is the latest, already committed. 今日の新規ダイジェストなし、ストレイもなし.
+|
+|- wiki edits: none. 収集なし.
