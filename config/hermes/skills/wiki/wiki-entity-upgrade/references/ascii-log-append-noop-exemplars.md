@@ -237,3 +237,50 @@ NEW LEAK FINGERPRINTS this run:
    本文 (body) trips scripted VERIFY FAIL on a CLEAN entry. The deny targets
    standalone CN leaks; on a hit dump +-8 chars of context and only repair when the
    char sits in prose where a CN form was actually leaked.
+
+# 2026-12-24 — run_id 20261224T070057Z (case-a empty-queue no-op)
+
+Thirty-second isomorphic empty-queue no-op. Pre-run parser `ok:false` (failed to parse
+JSON response) but `## Response` held the intact empty-queue JSON (`decisions: []`,
+processed_count 0) = case-(a) parse-only recovery. Checkpoint ok:true,
+candidate_count 0; collect file 394-byte boilerplate; latest digest 2026-12-18
+(7322dc51) already committed; `-newermt 2026-12-24` zero new files; only working-tree
+change was the standing techtaiwan raw fetched_at touch (left alone). Trending job had
+already fired earlier the same day (c0485b3).
+
+## Build outcome
+
+- log.md append: ascii-log-append.py + grab/copy-derive (BOILER/TRIAGE/NOOP/KYOU/
+  SHINKY/SHUUCHOU/ZENNOU from the committed 2026-12-23 entry) + chr()-tuples for the
+  rest (ダイジェスト, ゼロボリューム, また, 最新, fullwidth parens). CN-denylist clean,
+  marker grep 1, append-only invariant 0 deletions, flow read clean. ZERO typo-fix
+  rounds. Log-only narrow commit a1ce386.
+- [SKIP] record to output_path: same grab+tuple protocol, per-token good-tuple asserts
+  over the written region + CN-denylist + pipe-prefix + fullwidth-paren balance —
+  ALL GATES PASS first try.
+
+## New fingerprint this run
+
+**Dead unused token caught by the pre-write presence gate (11-13 rule RE-CONFIRMED,
+now in the builder not post-append)**: NL (ニュースレター) and CAND (カンデデート)
+were built via T() but referenced by NO line — the entry's header carries the
+newsletter word in ASCII framing and "0 candidates" uses ASCII, so the tokens were
+orphan constants. The pre-write sanity loop `assert tok in joined` (run BEFORE writing
+the lines JSON) fired `token missing from entry` and the append never ran with dead
+tokens. This is the cheaper sibling of the 11-13 post-append `missing good tuple`
+failure: fold the presence check INTO the builder (iterate the token list against
+`"\n".join(L)`) and delete orphans instead of post-hoc debugging. Guard also caught a
+NameError when the list was edited — keep the token list and the constant definitions
+in the same edit.
+
+**Grab miss → tuple fallback pattern**: 最新 was absent from the 12-23 ref window
+(grab assert fired `grab failed: saishu`); recovery was a one-shot probe script
+printing per-token found/MISSING over the ref region, then switching the miss to a
+chr()-tuple. Also: fullwidth parens are structural, not lexical — build them as
+T(0xFF08)/T(0xFF09) wrapped around a grabbed inner token instead of grabbing the
+whole （なし） compound (grab missed it because the committed form uses a different
+inner word spacing).
+
+No skill patches were needed this run (no wiki body edits, no new pitfalls beyond the
+two above, both already covered by prior extensions). No collect strays → no collect
+commit. Report emitted normally (not [SILENT]) — case-a no-op with a fresh log entry.
