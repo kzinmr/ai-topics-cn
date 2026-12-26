@@ -1,7 +1,7 @@
 ---
 title: Qwen（通义千问）— 阿里云大模型旗舰
 created: 2026-04-17
-updated: 2026-12-07
+updated: 2026-12-26
 tags: [llm, model, china, open-source-ai, alibaba, qwen, agentic-coding, ai-infrastructure, qwen3.7, qwen3.8, agent-era, qwen-image-3, tts]
 aliases: ["Qwen", "通义千问", "qwen", "Qwen3.5", "Qwen3-Coder", "Qwen3.6", "Qwen3.6-Plus", "Qwen3.6-27B", "Qwen3.6-35B-A3B", "Qwen3.7-Max", "Qwen3.7-Plus", "Qwen3.8-Max", "千问云", "Qianwen Cloud", "千問办公"]
 source_lang: zh-CN
@@ -1176,6 +1176,13 @@ Alibaba Qwenチーム関連論文として、China AI Bulletin 9がハイライ�
 - **Strata vs llama.cpp の200K長文コンテキスト対決（掘金、12-05 収集・単一ソース・未検証）**: 「看起来快 4 倍，实测只快 4%：Strata 与 llama.cpp 的 200K 长上下文対决！」（用户133599394542、12-05、score 0、プレビュー本文のみ）— Qwen4-35B-A3B（35B総参数・活性約3B・20B n-gram/Engram表・原生1Mコンテキスト）を対象に、新推長の推論エンジン Strata が llama.cpp 比で公称4倍とうたわれつつ実測では約4%しか速くないという対照実験を報告。同一著者は 12-04 の「2000元の卡 8->80 tok/s」調優記事（上節で記録済み）の執筆者であり、A3B ローカル推論の実測シリーズの続報と読める。公称値と実測の乖離自体が本地部署コミュニティでの新エンジン検証文化の傍証。単一ソース・プレビューのみ・未検証。
 
 **出典**: inbox juejin 2026-12-07（ハッシュ 800ddada）frontmatter 日付検証済み（crawl-triage 2026-12-07）[T1・プレビューのみ・単一ソース・未検証]
+
+
+### 2026年12月26日の状況（続報）
+
+- **Qwen4-35B-A3B 开源首日深度拆解（掘金、Margrop、12-23 付・単一ソース・未検証）**: 「35B 躯壳竟藏 56.8B 体重？Qwen4-35B-A3B 开源首日深度拆解：20.5B Engram 外存卸载、MLX 量化翻车真相与三端全自动避坑脚本」— 2026-12-04 の正式开源を前提に、**総参数 35B に対し実効 56.8B 相当（20.5B の Engram 表を外存卸载で退避する設計）**というパラメータ会計を提示。MLX 量子化の失敗事例と三端（macOS/Linux/Windows 推定）向け自動避坑スクリプトを附す。本页 12/4・12/7 節の A3B ローカル推論実測シリーズ（8→80 tok/s 調優、Strata vs llama.cpp）と同じ関心系列の、开源直後のアーキテクチャ解説として記録。単一ソース・プレビュー本文のみ・未検証。
+
+**出典**: inbox juejin 2026-12-26（ハッシュ 7214fe05、frontmatter date 2026-12-23）検証済み（crawl-triage 2026-12-26）[T1・プレビューのみ・単一ソース・未検証]
 
 
 ### 外部ソース
