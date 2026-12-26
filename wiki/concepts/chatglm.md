@@ -3,7 +3,7 @@ title: "ChatGLM (智谱清言) — Zhipu AI"
 type: concept
 tags: [LLM, chinese-ai, open-source, agent, zhipu, multimodal]
 created: 2026-04-20
-updated: 2026-11-20
+updated: 2026-12-07
 aliases: ["智谱清言", "GLM-4", "GLM-5", "GLM-5.1", "GLM-5.2", "GLM-5.3", "GLM-5.3-Flash", "GLM-5-Turbo", "Zhipu AI", "智谱AI", "ZCode"]
 source_lang: zh-CN
 ---
@@ -455,6 +455,15 @@ AutoClaw（澳龙）のiOSアプリ版が正式リリース。PC版のローカ�
 - **位置づけ**: 今回のギャップ期の最大の耐久事実は**オープンウェイト公開の実現**（4リポジトリ実在確認＝一次検証済み）と、公式ドキュメントのセキュリティ能力記述の深化（漏洞利用链＋漏洞収集的定量値）。リリース自体は 8 月のまま据え置きで、コミュニティ注目は他社リリース（Hy4、Qwen4-Max 報道等）に集中していたとみられる。
 
 - **出典**: Hugging Face API huggingface.co/api/models?author=zai-org（2026-11-20 直接取得）[T1]、智谱BigModel公式ドキュメント docs.bigmodel.cn/cn/guide/models/text/glm-5.3（2026-11-20 直接取得・dateModified 2026-11-11）[T1]、zcode.z.ai/cn（2026-11-20 直接取得）[T1]、daily-digest 2026-09-12〜2026-11-19 [T1]
+
+### 2026年12月7日 Active Crawl（11/20〜12/6 ギャップ調査）
+
+- **GLM-5.4 は依然未確認（Hugging Face、12/7 直接取得）**: zai-org オーガナイゼーションの最新リポジトリは依然 GLM-5.3 / GLM-5.3-Flash / BF16  variants の4本（最終更新 2026-10-15 のまま、11/20 確認時から変化なし）。HF search「GLM-5.4」のヒットは第三者リポジトリのみ — jm2787/GLM5.4-5B-1130（base_model: zai-org/GLM-5.3 の 5B ループ型微調・tags に loop-transformer / mini_twinlm_glm54_loop_fp8）と PreTrainBench の glm-5.4-seed1〜3（評価用スナップショットとみられる）。**智谱公式の GLM-5.4 は確認できず**。
+- **コミュニティ側の GLM-5.4 観測記事（掘金、12/3 収集・単一ソース・未検証）**: 「GLM-5.4 把 28 層跑了两轮，换了什么，代价如何」（星核0penstarry、12/3、score 2・プレビュー本文のみ）が **GLM-5.4 = Loop Transformer（28層共有重みを2ラウンド循環）** と主張。本文によれば検証済みの収益は 30B 規模に留まり、「2–3T 級」は宣称、実運用上の代償は遅延で、受控実験の結論と実測が一致しないとされる。公式リポジトリ不在（上記）と併せ、**アーキテクチャ描述はコミュニティ推定・未検証**として記録。11/20 時点の「GLM-5.4 未確認」判定は据え置きつつ、名称先行のリーク段階に入ったことを初記録。
+- **ローカルダイジェスト（11/21〜12/6）に智谱/ChatGLM 固有イベントなし**: inbox juejin/v2ex の該当期間で智谱関連は上記記事と 8/26 付け GLM-5.3-Flash 紹介（ハッシュ 77620636・saturation-recollection）のみ。
+
+- **出典**: Hugging Face API huggingface.co/api/models?author=zai-org および search=GLM-5.4（2026-12-07 直接取得）[T1・検証済]、inbox juejin 2026-12-05（星核0penstarry 12/3・ハッシュ b8b847a5 / 王若风 8/26・ハッシュ 77620636）frontmatter 日付検証済み [T1・プレビューのみ・単一ソース・未検証]、daily-digest 2026-11-21〜12-06 [T1]
+
 
 ## 出典一覧
 

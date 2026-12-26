@@ -79,9 +79,9 @@ topics:
       - "Qwen Image 3 画像生成"
     wiki_pages:
       - entities/qwen
-    notes: "2026.11.19更新: 9/5〜11/18ギャップ調査。Qwen4-Maxリリース報道（墨林陌日報11/17/単任務成本58%減・単一ソース未検証）、Qwen4有料転換批判（甲维斯11/12/Hy4限时免费と比較）。OpenLM.ai SPA化で旧静的ページ404・公式一次未取得。Qoder+Qwen3.8Max白嫖（40fc748f/8/4付け）の毎日再収集はsaturation-recollectionとしてスキップ。entities/qwen.mdに11月節追加。 2026.09.04更新: 公式一次情報で静穏期確認(OpenLM.ai 9/4取得/Qwen3.8ページは8/2日付のまま/Qwen4.0未リリース)。掘金でQwen3.8-Max EC資料チェック事例が3日連続再収集(9/1-3)。V2EX 9/3 DGX SparkローカルLLM比較にDeepSeekと並ぶ。 2026.08.27更新: Qwen3.5-397B-A17BをThomson Reuters(湯森路透)が4,000万ドル規模のプライベートモデル基盤で採用(8/26/Juejin/単一ソース・公式確認待ち)。OpenLM.ai公式Qwen3.8ページでQwen 3.8-Max(8/2/2.4T/Qwen-Max級初オープンウェイト)+Qwen3.8-Flash-Next(125B+51B N-gram埋め込み/6B活性/GDN+QSAハイブリッド注意/Qwen4先行プレビュー)再確認。Qwen4.0・Qwen Code v0.17.x未リリース。"
+    notes: "2026.12.07更新: 11/19〜12/6継報調査。Qwen4有料転換批判記事(e506b839/11-12付き/score84)の毎日再収集継続=トラクション持続。掘金12/4(d6ca3fb5/score2/プレビューのみ)がRTX 2080 Ti 22GBでQwen4-35B-A3Bを200Kコンテキスト・8tok/sから80tok/sへ最適化と主張=単一ソース未検証のローカル到達点傍證。固有大型リリースなし。entities/qwen.mdに12/7継報節追記。 2026.11.19更新: 9/5〜11/18ギャップ調査。Qwen4-Maxリリース報道（墨林陌日報11/17/単任務成本58%減・単一ソース未検証）、Qwen4有料転換批判（甲维斯11/12/Hy4限时免费と比較）。OpenLM.ai SPA化で旧静的ページ404・公式一次未取得。Qoder+Qwen3.8Max白嫖（40fc748f/8/4付け）の毎日再収集はsaturation-recollectionとしてスキップ。entities/qwen.mdに11月節追加。 2026.09.04更新: 公式一次情報で静穏期確認(OpenLM.ai 9/4取得/Qwen3.8ページは8/2日付のまま/Qwen4.0未リリース)。掘金でQwen3.8-Max EC資料チェック事例が3日連続再収集(9/1-3)。V2EX 9/3 DGX SparkローカルLLM比較にDeepSeekと並ぶ。 2026.08.27更新: Qwen3.5-397B-A17BをThomson Reuters(湯森路透)が4,000万ドル規模のプライベートモデル基盤で採用(8/26/Juejin/単一ソース・公式確認待ち)。OpenLM.ai公式Qwen3.8ページでQwen 3.8-Max(8/2/2.4T/Qwen-Max級初オープンウェイト)+Qwen3.8-Flash-Next(125B+51B N-gram埋め込み/6B活性/GDN+QSAハイブリッド注意/Qwen4先行プレビュー)再確認。Qwen4.0・Qwen Code v0.17.x未リリース。"
     added: 2026-04-17
-    last_crawled: 2026-11-19
+    last_crawled: 2026-12-07
 
   - slug: chatglm
     title: "ChatGLM (智谱清言) — Zhipu AI"
@@ -108,9 +108,9 @@ topics:
       - "Zcode glm-5.3-flash 免费时间 定时任务"
     wiki_pages:
       - concepts/chatglm
-    notes: "2026.11.20更新: 9/12〜11/19ギャップ調査。HF直接取得でGLM-5.3/GLM-5.3-Flash/BF16の4リポジトリ確認（作成8/25、最終更新10/15）=APIのみだったオープンウェイト悬案がクローズ（一次検証済み）。docs.bigmodel.cn GLM-5.3ページdateModified 11/11で漏洞利用链段階推論と269プロジェクト/2,436漏洞/中高危1,097の安全協働実績を公式明記。GLM-5.4未確認、ZCode記述不変、ダイジェストに智譜関連エントリーゼロ。wiki concepts/chatglm.mdに11/20節追記。 2026.09.11更新: GLM-5.3-Flash公式ドキュメントページ(/cn/guide/models/vlm/glm-5.3-flash/9/9更新stamp)確認—GLM-5系列首个原生多模态(動画・画像・テキスト・ファイル入力/1M/128K)/総320B激活18B/稀疏+線形注意力混合アーキテクチャ首个开源前沿模型(注意力計算量1/3.01・KV cache 1/4.44)/視覚Coding/GLM Coding Plan全量上線・額度3倍/跑在国产芯片上。V2EX(9/7)Zcode定時タスクでglm-5.3-flash無料時間帯を搾る実務=free tier定着シグナル。固有メジャーリリースなし=静穏。9/4-9/11。2026.08.27更新: GLM-5.3正式APIリリース確認(8/27公式ドキュメントdocs.bigmodel.cn/GLM-5.3 Hot+GLM-5.3-Flash New/「迁移至GLM-5.3」ガイド公開)。仕様:1Mコンテキスト/最大出力128K/テキストのみ/思考常時オン(無効化非互換/reasoning_effort low-high-max)/Z.ai Code BenchでGLM-5.2比+50%/Terminal Bench 3.0・Agents Last Exam(CLI)オープンウェイトSOTA/CyberGym漏洞発見最高・漏洞利用系2倍超。ZCode=GLM-5.3公式ハーネス(zcode.z.ai/macOS Apple Silicon/マルチAgent Vibe Coding)確立。GLM Coding PlanがGLM-5.3全量公開(ポイント割当体系)。オープンウェイト公開は未確認。"
+    notes: "2026.12.07更新: 11/20〜12/6ギャップ調査。HF直接取得でGLM-5.4未確認のままzai-orgはGLM-5.3両組4リポジトリ (最終更新10/15)、search=GLM-5.4は第三者jm2787/GLM5.4-5B-1130(base_model:zai-org/GLM-5.3/loop-transformer微調)とPreTrainBenchシード3み。コミュニティでは掘金12/3(b8b847a5)がGLM-5.4=Loop Transformer(28層共有重み2ラウンド)と主張する観測記事(score2・プレビューのみ・単一ソース未検証)。11/20判定(未確認)は据え置き、名称先行リーク段階を初記録。wiki concepts/chatglm.mdに12/7節追記。 2026.11.20更新: 9/12〜11/19ギャップ調査。HF直接取得でGLM-5.3/GLM-5.3-Flash/BF16の4リポジトリ確認（作成8/25、最終更新10/15）=APIのみだったオープンウェイト悬案がクローズ（一次検証済み）。docs.bigmodel.cn GLM-5.3ページdateModified 11/11で漏洞利用链段階推論と269プロジェクト/2,436漏洞/中高危1,097の安全協働実績を公式明記。GLM-5.4未確認、ZCode記述不変、ダイジェストに智譜関連エントリーゼロ。wiki concepts/chatglm.mdに11/20節追記。 2026.09.11更新: GLM-5.3-Flash公式ドキュメントページ(/cn/guide/models/vlm/glm-5.3-flash/9/9更新stamp)確認—GLM-5系列首个原生多模态(動画・画像・テキスト・ファイル入力/1M/128K)/総320B激活18B/稀疏+線形注意力混合アーキテクチャ首个开源前沿模型(注意力計算量1/3.01・KV cache 1/4.44)/視覚Coding/GLM Coding Plan全量上線・額度3倍/跑在国产芯片上。V2EX(9/7)Zcode定時タスクでglm-5.3-flash無料時間帯を搾る実務=free tier定着シグナル。固有メジャーリリースなし=静穏。9/4-9/11。2026.08.27更新: GLM-5.3正式APIリリース確認(8/27公式ドキュメントdocs.bigmodel.cn/GLM-5.3 Hot+GLM-5.3-Flash New/「迁移至GLM-5.3」ガイド公開)。仕様:1Mコンテキスト/最大出力128K/テキストのみ/思考常時オン(無効化非互換/reasoning_effort low-high-max)/Z.ai Code BenchでGLM-5.2比+50%/Terminal Bench 3.0・Agents Last Exam(CLI)オープンウェイトSOTA/CyberGym漏洞発見最高・漏洞利用系2倍超。ZCode=GLM-5.3公式ハーネス(zcode.z.ai/macOS Apple Silicon/マルチAgent Vibe Coding)確立。GLM Coding PlanがGLM-5.3全量公開(ポイント割当体系)。オープンウェイト公開は未確認。"
     added: 2026-04-17
-    last_crawled: 2026-11-20
+    last_crawled: 2026-12-07
 
   - slug: kimi
     title: "Kimi — Moonshot AI (月之暗面)"
@@ -230,9 +230,9 @@ topics:
       - "百融智能 RaaS 硅基員工"
     wiki_pages:
       - concepts/china-ai-agent-ecosystem
-    notes: "2026.11.21更新: 豆包工作上线3ヶ月でDAU800万/企業ARR20億元(火山引擎Agent社区・掘金11/20・単一ソース・未検証)。8/30正式版→SuperCLUE-Office10月総榜1位→事業数値公表の3段シグナル=办公Agent収益化フェーズ突入。FORCE原動力大会12/16-18上海定档(11/19)。wiki concepts/china-ai-agent-ecosystem.mdに11/21節追記。規制トピック(china-ai-regulation)はダイジェスト11/13-20に監管キーワード0件=新規情報なし据え置き。 2026.08.27更新: エコシステム横断の大型イベントなし(Harness OSS 8/13後消化期継続)。企業個別:智谱GLM-5.3正式API+公式ハーネスZCode+Coding Plan全量公開(垂直統合)、阿里Qwen-UI-Agent/Qwen-CUA(GUI・computer-use基盤)台頭。横断転換点はなし。詳細はchatglm/qwenページ参照。"
+    notes: "2026.12.04更新: 扣子一部套餐停止新售・阿里云AgentCoreへの迁移指南(阿里云云原生12/1・単一ソース・未検証)=平台套餐ペードアウト初可視化。concepts/china-ai-agent-ecosystem.mdに12/3節(他セッション追記)対照。 2026.11.21更新: 豆包工作上线3ヶ月でDAU800万/企業ARR20億元(火山引擎Agent社区・掘金11/20・単一ソース・未検証)。8/30正式版→SuperCLUE-Office10月総榜1位→事業数値公表の3段シグナル=办公Agent収益化フェーズ突入。FORCE原動力大会12/16-18上海定档(11/19)。wiki concepts/china-ai-agent-ecosystem.mdに11/21節追記。規制トピック(china-ai-regulation)はダイジェスト11/13-20に監管キーワード0件=新規情報なし据え置き。 2026.08.27更新: エコシステム横断の大型イベントなし(Harness OSS 8/13後消化期継続)。企業個別:智谱GLM-5.3正式API+公式ハーネスZCode+Coding Plan全量公開(垂直統合)、阿里Qwen-UI-Agent/Qwen-CUA(GUI・computer-use基盤)台頭。横断転換点はなし。詳細はchatglm/qwenページ参照。"
     added: 2026-04-17
-    last_crawled: 2026-11-21
+    last_crawled: 2026-12-04
 
   - slug: openclaw
     title: "OpenClaw — オープンソースAI Agentエンドポイントツール"
@@ -272,9 +272,9 @@ topics:
       - "Coze 蝦評 InStreet Skills Agent World"
     wiki_pages:
       - concepts/coze
-    notes: "2026.11.23更新: 8/31〜11/23長期静穏—ダイジェスト11/14-22にCoze/扣子0件。字节系話題は豆包工作DAU800万/ARR20億(11/20・単一ソース)とFORCE大会12/16-18に移行。追跡項目(Coze Studio国際版/MCP連携深化)据え置き。concepts/coze.mdに静穏確認節追記。 2026.08.31更新: 8/19-30。Coze固有リリースなし＝安定稼働。企業級Agent平台比較(掘金8/29,8/30)にCoze継続登場だが新機能・価格変更なし。前サイクル「字节系→中立基盤」「Coze3.0多Agent」が現行到達点。Coze3.0エンタープライズ採用/Coze Studio国際版/MCP連携深化を次回確認。2026.08.18更新: 65日間クロールギャップ(6/14〜8/18)。Coze固有リリースなし(2.5安定継続/2.6未リリース)。火山引擎FORCE大会(6/23)でSeedance 2.5発表(Coze Skills Storeでも対応)。DeepSeek Harness OSS(8/13)がCoze/Dify/LangChainに対抗する新競合。Agent Worldエコシステム変化なし(蝦評365Skills/InStreet 2万+Agent)。2026.08.04更新: 51日間クロールギャップ(6/14〜8/4)。Coze固有の新規リリース・メジャーアップデート確認されず。静定期継続。次回はAgent Worldの実運用事例・Coze 2.6リリース有無を確認。"
+    notes: "2026.12.04更新: 長期静穌判定直後に構造変化—12/1阿里云云原生公式発で扣子一部套餐停止新售・分批下線と「扣子应用迁移至阿里云 AgentCore操作指南」を公開(プレビューのみ/競合プロモ源につき火山引擎公式発表未取得=未検証)。12/3 AgentCore身份与权限治理(出站MCPツール級鑑権)継続投稿=AgentCore攻勢。concepts/coze.mdに12/4節追記。 2026.11.23更新: 8/31〜11/23長期静穏—ダイジェスト11/14-22にCoze/扣子0件。字节系話題は豆包工作DAU800万/ARR20億(11/20・単一ソース)とFORCE大会12/16-18に移行。追跡項目(Coze Studio国際版/MCP連携深化)据え置き。concepts/coze.mdに静穏確認節追記。 2026.08.31更新: 8/19-30。Coze固有リリースなし＝安定稼働。企業級Agent平台比較(掘金8/29,8/30)にCoze継続登場だが新機能・価格変更なし。前サイクル「字节系→中立基盤」「Coze3.0多Agent」が現行到達点。Coze3.0エンタープライズ採用/Coze Studio国際版/MCP連携深化を次回確認。2026.08.18更新: 65日間クロールギャップ(6/14〜8/18)。Coze固有リリースなし(2.5安定継続/2.6未リリース)。火山引擎FORCE大会(6/23)でSeedance 2.5発表(Coze Skills Storeでも対応)。DeepSeek Harness OSS(8/13)がCoze/Dify/LangChainに対抗する新競合。Agent Worldエコシステム変化なし(蝦評365Skills/InStreet 2万+Agent)。2026.08.04更新: 51日間クロールギャップ(6/14〜8/4)。Coze固有の新規リリース・メジャーアップデート確認されず。静定期継続。次回はAgent Worldの実運用事例・Coze 2.6リリース有無を確認。"
     added: 2026-04-17
-    last_crawled: 2026-11-23
+    last_crawled: 2026-12-04
 
   - slug: dify
     title: "Dify — Open-Source LLMOps Platform"
@@ -445,8 +445,9 @@ topics:
       - "AAIF 43新メンバー 2026"
     wiki_pages:
       - concepts/mcp-china
-    notes: "2026.11.23更新: 11/11〜22走査。掘金で「ツール過剰」期の按需加载記事群をクラスター化—泯泷11/15(上百個工具で逆に見せる量が勝負・小標本で検索は精度向上せず/未検証)、Gemini Tool Retrieval解説2本(11/20・11/22)、BM25+依存補完実装(11/14)、153サーバー工具数実測(11/11・プレビューのみ)、MCP協議入門(11/22)。AG-UI紹介連載(冬奇Lab11/17/第262篇)。GitHub一次確認: ag-ui-protocol/ag-ui Stars 21,241/pushed 11-22、CopilotKit 38,898。プロトコル新仕様・CVEなし=静穏期継続。concepts/mcp-china.mdに§12追記。 2026.09.15更新: 8/18〜9/14静穏期継続(新規発表/CVEなし)、32Skills+8MCP解説の長期トラクション(score 846→850)をconcepts/mcp-china.md§11に記録。2026.08.17更新: 8/10-17にMCP固有の大規模リリースなし。GitMCP(CAD連携/掘金8/16)確認。DeepSeek Harness MCP対応。Stateless仕様未リリース。理解深化期継続。2026.08.10更新: 7/28〜8/2期間にMCP固有の主要リリース・新規CVE・AAIF新メンバーなし。MCP SDK月間3億DL/公開サーバー9,400+維持。掘金でMCP+Claude Code連携チュートリアル多数(32 Skills+8 MCP等)。MCP無状態仕様は7/28リリース予定→実装状況不明。静定期継続。2026.08.10更新: MCP理解深化期(8/3-10)。Tool/Resource/Prompt三機能の理解拡大。新規MCPサーバー: iOS SandboxServer(V2EX8/4)、DataZen v0.0.8(V2EX8/7)、codebase-memory-mcp(掘金8/7)。Agent Skills完全指南(Juejin8/8)。LiteLLM脆弱性警告(36kr8/4)。新規CVEなし。2026.07.28更新: 45日間クロールギャップ。MCP Stateless最終仕様7/28リリース予定(Google共同開発)。    added: 2026-04-17
-    last_crawled: 2026-11-23
+    notes: "2026.12.04更新: 阿里云AgentCore出站MCPツール級鑑権(身份伝達/二段授権・プレビューのみ・未検証)+WorkBuddy「确实需要时再配MCP」運用論(知行砚)。concepts/mcp-china.mdに§13追記。プロトコル新仕様/CVEなし継続。 2026.11.23更新: 11/11〜22走査。掘金で「ツール過剰」期の按需加载記事群をクラスター化—泯泷11/15(上百個工具で逆に見せる量が勝負・小標本で検索は精度向上せず/未検証)、Gemini Tool Retrieval解説2本(11/20・11/22)、BM25+依存補完実装(11/14)、153サーバー工具数実測(11/11・プレビューのみ)、MCP協議入門(11/22)。AG-UI紹介連載(冬奇Lab11/17/第262篇)。GitHub一次確認: ag-ui-protocol/ag-ui Stars 21,241/pushed 11-22、CopilotKit 38,898。プロトコル新仕様・CVEなし=静穏期継続。concepts/mcp-china.mdに§12追記。 2026.09.15更新: 8/18〜9/14静穏期継続(新規発表/CVEなし)、32Skills+8MCP解説の長期トラクション(score 846→850)をconcepts/mcp-china.md§11に記録。2026.08.17更新: 8/10-17にMCP固有の大規模リリースなし。GitMCP(CAD連携/掘金8/16)確認。DeepSeek Harness MCP対応。Stateless仕様未リリース。理解深化期継続。2026.08.10更新: 7/28〜8/2期間にMCP固有の主要リリース・新規CVE・AAIF新メンバーなし。MCP SDK月間3億DL/公開サーバー9,400+維持。掘金でMCP+Claude Code連携チュートリアル多数(32 Skills+8 MCP等)。MCP無状態仕様は7/28リリース予定→実装状況不明。静定期継続。2026.08.10更新: MCP理解深化期(8/3-10)。Tool/Resource/Prompt三機能の理解拡大。新規MCPサーバー: iOS SandboxServer(V2EX8/4)、DataZen v0.0.8(V2EX8/7)、codebase-memory-mcp(掘金8/7)。Agent Skills完全指南(Juejin8/8)。LiteLLM脆弱性警告(36kr8/4)。新規CVEなし。2026.07.28更新: 45日間クロールギャップ。MCP Stateless最終仕様7/28リリース予定(Google共同開発)。"
+    added: 2026-04-17
+    last_crawled: 2026-12-04
 
   - slug: mcp-chinese-tools
     title: "Chinese MCP Tools & Servers (中国MCP工具)"

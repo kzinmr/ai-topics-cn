@@ -1,7 +1,7 @@
 ---
 title: "中国AI全景 — BAT + ByteDance + スタートアップのエコシステムマップ"
 created: 2026-04-19
-updated: 2026-08-11
+updated: 2026-12-03
 tags: [ecosystem, market, china, bat, bytedance, overview]
 aliases: ["中国AI全景", "China AI Landscape", "BAT AI", "中国AI市場構造"]
 source_lang: zh-CN
@@ -110,6 +110,7 @@ ChinAI #370（2026-08-10）の分析によると、2025〜2026年にかけて**�
 | **LLM開発** | 智谱AI (Zhipu) | GLMシリーズ、学術連携 | GLM-5 744B |
 | **LLM開発** | 01.AI (零一万物) | 李开复率いる、Yiシリーズ | Yi-Lightning |
 | **AI Agent** | 阶跃星辰 (StepFun) | Step 3.5 Flash、MTP-3並列予測 | Agent特化モデル |
+| **LLM開発** | 星辰大模型（階躍星辰系） | Xing4.1-Preview、国産超節点 Day0 適配 | 12/3 active-crawl 新規追加 |
 | **AIプラットフォーム** | Dify (开源) | LLMOps、GitHub 50k+ Star | エンタープライズ版 |
 | **AIチップ** | 寒武纪 (Cambricon) | MLUシリーズ、NPU設計 | 590世代 |
 | **AIチップ** | 壁仞科技 (Biren) | BR100 GPU、CUDA互換 | 量産フェーズ |
@@ -151,6 +152,19 @@ Megateck自社モデル (Qwen/ERNIE/Hunyuan/Doubao)
 - **米国対中国**: GPT-4/Claude Opus vs Qwen3.5/DeepSeek-V4。性能差は縮小中だが、エコシステム規模で依然として米国が優位
 - **オープンソース**: HuggingFace中国ミラー（ModelScope/魔搭）が国産OSSモデルのハブに
 - **地政学**: 米国GPU輸出規制が中国AI開発のボトルネックに。国産チップ（昇騰/寒武纪/壁仞）への移行加速
+
+
+## 2026年12月 Active Crawl 補足 — 星辰 Xing4.1-Preview の台頭
+
+### 星辰大模型 Xing4.1-Preview と阿里云灵骏真武 M890 Day0 適配（2026-11-30）
+
+阿里云公式アカウント（大数据AI技術、掘金 11/30、score 0・単一ソース）が、**灵骏真武 M890 超節点**での **星辰大模型 Xing4.1-Preview** の Day0 適配完了を公表。权重加載・算子性能・並行戦略・規模化在線サービスまでの全棧加速を主張。
+
+- **位置づけ**: 中国AI全景のスタートアップ勢力図で阶跃星辰（StepFun）は Agent 特化欄にのみ記載されていたが、Xing4.1-Preview の登場と国産 GPU 超節点（真武 M890）との官民協調 Day0 適配は、星辰系が基礎モデル競争に復帰しつつあることを示す新規シグナルとして LLM開発欄に追加。
+- **国産チップ適配の文脈**: Nvidia 依存脱却・国産チップ優先提供の流れ（本ページ「CUDA生態系からの脱却」節、昇騰/寒武紀/壁仞/摩爾線程の一覧）に、真武 M890 超節点が新たに加わった事例。他社最新モデルへの国産ハードウェア即日適配は、チップ側の実用性向上の末端観察でもある（主張レベル・未検証）。
+
+> **出典**: 阿里云大数据AI技術（掘金 post/7713793847490854938、2026-11-30 収集・プレビューのみ本文断片）。単一ソース・未検証。2026-12-03 active-crawl 追記。
+
 
 ## 関連リンク
 

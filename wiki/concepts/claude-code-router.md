@@ -71,6 +71,7 @@ ccr switch claude-opus-4.5
 
 ### 内部リンク
 - [[claude-code]] — ルーターの対象ツール
+- [[concepts/jev-decision-engine]] — 隣接路線: 振り分け（router）ではなく決定自体を「選択題」に置換する主張（2026-09 観測・未検証）
 - [[kimi-moonshot]] — 主要な代替モデル
 - [[glm-zhipu]] — GLM-5もAPI互換で利用可能
 - [[cc-monitor]] — Claude Code用リアルタイムToken消費モニター

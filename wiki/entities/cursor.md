@@ -1,7 +1,7 @@
 ---
 title: Cursor — IDE統合型AIコーディングツール
 created: 2026-04-17
-updated: 2026-08-31
+updated: 2026-10-13
 tags: [ai-agents, coding-agents, tooling, closed-source, cursor]
 aliases: [\"cursor\", \"Cursor IDE\", \"cursor-ide\"]
 source_lang: zh-CN
@@ -147,6 +147,26 @@ Opus 4.7のCursorBench 70%達成は重要：
 ⚠️ **注意**: 本主張の一次ソース（OpenAI/SpaceX/Cursor公式発表）は本クロール範囲内では未確認。単一ソースの未検証情報として扱う。
 
 > **出典**: 掘金（王若風）— [OpenAI 断供 Cursor](https://juejin.cn/post/7679222800792338483) [T3・未検証]、収集: 2026-08-31
+
+## 最新動向（2026年9月21日）
+
+### Grok 4.7 の CursorBench 最上位記録主張 — Cursor 公式ベンチが第三者モデル対決の場へ
+
+- V2EX スレ（t/1243785、score 0、2026-09-21）が API 中转サービス「Modelflare」の告知を転載。**xAI の Grok 4.7 が CursorBench の Extra High 設定で 46.3% を記録し、同档の Claude Opus 5 Extra High（46.1%）を僅差で上回った**と主張。Opus 5 Max は 46.6% で依然最上位。単タスク換算コストは Grok 4.7 約 $6.01 vs Opus 5 EH 約 $11.43（公开标价折算）。Cursor 側は「スコアに変動があり接戦の分差は統計的有意とは限らない」と明記している点も転載されている。
+- 同スレは新モデル（50万トークンコンテキスト、Chat Completions / Responses API 対応）の中转経由価格表（0.03x〜0.11x 倍率グループ）を伴う**販促性質の投稿**であり、ベンチ数値は一次ソース（Cursor 公式 Leaderboard・xAI 発表）未確認。単一ソース・未検証として記録。
+- （推論）恒久的に価値があるのは数値そのものより構図側：米中問わずベンダー中立を標榜する Cursor の自社ベンチが、Grok と Claude の陣営対決を測る公開場として機能し始め、かつ中国系中转がその数値を自グループの販促に組み込むルートになっている点。08-31 の「OpenAI 断供」節が示した供給リスク議論と合わせ、CursorBench がモデル供給陣営の優劣判定インフラ化しつつある（本 agent の推論）。
+
+> **出典**: V2EX [t/1243785](https://www.v2ex.com/t/1243785)（Modelflare 転載・販促混在）[T1・単一ソース・未検証]、収集: 2026-09-21
+
+## 最新動向（2026年10月13日）
+
+### 新サブスク改定 — 最上位 Ultra でも第三方モデル額度が消滅、Claude 最大の外部消費経路が閉じる方向
+
+- **V2EX t/1248443（imnotlxy、2026-10-13、score 0、本文受領、単一ソース）**: 新プランでは第三方モデルは Premium（$30）以上でのみ利用可だが、**額度込みではなく API 定価・チャージ従量課金**に変わる。旧 Ultra（$200/月）は約 $500 相当（$400 約束額＋約 $100 ボーナス）の第三方モデル额度を含み「Claude 用量最も慷慨な第三方製品」とみなされていたが、**改定後は最高額 Ultra ですら第三方モデル用量を含まない**。既存ユーザーは現プラン継続可のため報告者は「アップグレードするな・代替を探す時」と助言。一次リンクとして x.ai のサブスク告知（x.ai/news/x-subscription）と cursor.com/pricing が本文中に挙げられており、価格ページ側の文言（"third-party models ... billed separately at API list prices, through top-ups"）も引用されている——つまり**改定の実在を示す公式ページ引用を伴う単一スレ**。
+- **構図（推論）**: 08-31 の「OpenAI 断供」節が示した供給リスク（他社が供給を握る）に対し、今回は**需要側の価格構造変更**という逆向きの供給摩擦。Cursor の Claude 消費枠消滅は、Anthropic 側BAN（自用号リスク）と並ぶ「Claude 大規模利用の出口の縮小」の第二の弧として [[entities/anthropic]] の供給確保（Akamai $11.6B 主張）議論と接続する。中国開発者にとっては中转（Modelflare 等、09-21 節）経由への回帰圧力になる（本 agent の推論）。
+- **反応（参照のみ）**: 掘金「Cursor 转 Codex 大半个月，聊聊我的真实感受」（深小乐、本文日付 2026-05-10、収集 10-13、score 530）は今回の改定ではなく 5 月の旧記事の再クロール（saturation-recollection）。Codex を「超级Agent に近い段階」と評価する内容で、Cursor→Codex 移行論の既存アーカイブに該当、新事実なし。
+
+> **出典**: V2EX [t/1248443](https://www.v2ex.com/t/1248443)（本文受領・単一ソース）、収集: 2026-10-13。掘金 post/7637856870833635343（再クロール・参照のみ）
 
 ## 関連リンク
 

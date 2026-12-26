@@ -1,7 +1,7 @@
 ---
 title: 華為（Huawei）— 中国半導体・通信機器大手、τ法則提唱
 created: 2026-06-03
-updated: 2026-06-03
+updated: 2026-09-12
 tags: [company, semiconductor, chip, china, huawei, ascend, τ-law, skybridge]
 aliases: ["华为", "Huawei", "Huawei Technologies", "昇騰", "Ascend"]
 source_lang: zh-CN
@@ -41,6 +41,16 @@ source_lang: zh-CN
 - クロック信号を底面から上面へではなく、**上面から底面へ**配信
 - テープアウト後もクロックスキューを調整可能
 - 性能**5%以上向上**、製造ばらつきに対する耐性向上、歩留まり改善
+
+### Kirin 9050 Pro / Mate XT2 — 「Tao's Law」チップ初の搭載（2026年9月11日、主張・単一ソース）
+
+Tech Taiwan（胡說科技）2026年9月11日付レポートによれば、華為は9月8日（月）に三つ折りスマートフォン **Mate XT2** を発表。全ラインナップが **Kirin 9050 Pro** を搭載し、米国輸出規制発効以来6年ぶりに旗艦製品発表で完全新設計の麒麟チップを導入した首个例となった。
+
+- **「Tao's Law」フレームワークに基づく初のスマートフォンチップ**：EUVによるスケーリングが限界となる中、**hybrid bonding（混合結合）で7nmロジックチップを垂直スタック**
+- 華為の主張（**未検証**）：前世代比で単位面積あたりトランジスタ密度 **+55%**、性能 **+42%**
+- 海外機関アナリスト（匿名）のコメント：「9050 Proは世代刷新として期待される性能向上を実際に達成した。今後の焦点は量産（ramp up volume）能否」
+- 対照：Appleの折りたたみiPhone Duo（TSMC 2nmプロセスチップ搭載、米国$1,999〜）と中国市場で正面衝突。中国折りたたみ市場で華為は**70%シェア**（2025年、世界折りたたみ市場はスマホ全体の1.6%、その半分が中国で販売）
+- ⚠️ 単一ソース（Tech Taiwan）かつ華為公式主張を含むため、密度・性能数値は**主張扱い**。量産歩留まりは未確認
 
 ### 業界からの反応
 
@@ -106,5 +116,6 @@ Zhihu contributor @且听沧海：
 - Zhihu Frontier Weekly (2026-06-02): [Huawei's τ Law](https://substack.com/app-link/post?publication_id=6222474&post_id=200266407)
 - Zhihu: [τ法則についての議論](https://www.zhihu.com/question/2042176040638707165)
 - Zhihu: [DeepSeek価格戦略](https://www.zhihu.com/question/2041262830561875450)
+- Tech Taiwan（胡說科技）, "Semicon Series 2 | Nvidia's $3.5 Billion Bet: Why MediaTek Built a New Team With Intel and Apple Veterans" (2026-09-11) — [Substack](https://substack.com/@techtaiwan)
 - 量子位: DeepSeek V4と昇騰統合報道
 - ChinAI #361: Mary Clare McMahon分析、CANNエコシステム

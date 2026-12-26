@@ -53,6 +53,13 @@ Builder (write ASCII /tmp script, run via terminal):
 - Pre-run guards that caught everything on 2026-11-04: (a) the ascii SyntaxError
   above; (b) a malformed `put()` call (copy-paste leftover with a duplicated arg)
   fired its own expect assert before first execution. Budget 0–1 fix rounds.
+- Pre-run presence gates (2026-12-20 extension): gate every content token AND
+  every multi-token frame/collocation (e.g. an ASCII slug + its following
+  particle+verb) you intend to reuse from a prior register — individually-attested
+  fragments can compose a 0-count phantom frame. Deny asserts must PRINT the hit
+  (codepoints) before asserting; a blind deny death wastes rounds. Scope bad-form
+  denies to the composed summary region, never blob-wide (legit homonyms exist
+  elsewhere in log.md).
 - Deny asserts over the composed JSON: トライアトル, ノーオパ, ディジェスト,
   ボイラプレート, ネースレター, のの, でです, ででした, ととして, なかったでした
   (copula double), + surrogate pre-grep `\\ud[89a-f]` + octal pre-grep `\\[0-7]`.
@@ -167,4 +174,47 @@ Fingerprints:
 5. Append-only invariant git diff grep -c '^-[^-]' == 0; pipe-prefix invariant
    over region; CN deny (U+6536/7EE7/5BF9/9F48/8282/67E5/5B9E/7684/5148/5FDC/7741)
    clean over region.
+
+## 2026-12-20 run (run_id 20261220T070011Z, zero repo writes, full detail in references/nl-empty-2026-12-20.md)
+
+Clean case-a no-op: 394-byte collect boilerplate, no 2026-12-20 digest (latest
+committed digest 2026-12-18), decisions [], strict JSON delivered. 5 build rounds,
+0 delivered defects. NEW CLASSES (see the dated register for the converged S1-S4
+shape to copy next run):
+
+1. PHANTOM-FRAME CLASS: individually-attested tokens can form a 0-count COMBO —
+   the 12-18 register's 「no-opとして確認」 frame (U+3068 U+3057 U+3066 +
+   U+30AB U+30AF U+30CB,0x30F3) probed count=0 in the committed blob. Presence-gate
+   multi-token frames/collocations reused from prior registers, not just tokens;
+   on 0, drop the frame (converged: 「no-opで」 + ten-mark).
+2. DENY ASSERTS MUST PRINT THE HIT before asserting (`if d in summary: print(...)`
+   + codepoints) — a blind deny death cost rounds; the hit was the phantom frame
+   from (1), i.e. real signal caught cheaply once it prints.
+3. BLOB-WIDE single-DE カンデデート deny is OVER-STRICT (legit word elsewhere in
+   log.md — recollect family); scope it to the composed summary region only.
+4. Attested S4 predicate stack (probed): 変更なし x15, アップデートなし x3,
+   決定なし x1, 新規情報なし x24; deshita x0 (plain-form nashi only), 「全決定」 x0
+   and 「収集なし」 x0 are PHANTOMS — 12-18's S3 「全決定なし」 shape is REJECTED.
+5. ZERO-BURYUMU = U+30BC U+30ED U+30DC U+30EA U+30E5 U+30FC U+30E0 (U+30DC, NOT
+   U+30D0) -- hand-typed U+30D0 died the pre-build gate as the 12-13 register warned.
+
+## 2026-12-21 run (run_id 20261221T070026Z, zero repo writes, full detail in repo copy newsletter-empty-day-learnings.md)
+
+Clean case-a no-op: 394-byte collect boilerplate, no 2026-12-21 digest (latest
+committed digest 2026-12-18 Nvidia-stock 7322dc51), decisions [], strict JSON.
+~7 fix rounds, 0 delivered. NEW CLASSES:
+1. TRIPLE-PARTICLE: KONO (this) shipped as U+3053 U+306E U+306E (ko-ni-no, 3 chars)
+   vs correct U+3053 U+306E (2). The no-no deny (U+306E U+306E) is a TRUE positive
+   here -- keep it active, dump the written string, never delete the deny to
+   silence an assert.
+2. ASCII-SLUG-FOR-CJK-PHANTOM: katakana 'collect file' is 0-count in blob; the
+   committed 12-20 entry writes it as ASCII 'collect file'. Fall back to the ASCII
+   term when a katakana transliteration of an English tech token is 0-count.
+3. DENY LITERAL IS A RECALL SITE: mis-typed a deny as U+30CE U+30CE (katakana
+   no-no) vs U+306E U+306E (hiragana) -- burned rounds; dump written string first.
+4. PHANTOM FRAME 'today-wa-kettei-nashi' (0-count) rejected; converged S1-S4
+   shape now in the repo register -- copy it, re-derive tokens via U() INT tuples
+   + presence-gate on 'git show HEAD:wiki/log.md'.
+5. kettei (decision) = JP U+6C7A U+5B9A; CN U+51B3 is a 0-count deny (11-05 rule).
+6. execute_code BLOCKED in cron -- rebuild scripts via write_file/patch, not loops.
 

@@ -1,7 +1,7 @@
 ---
 title: "browser-use — 浏览器AgentのDOM処理パイプライン"
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-11-13
 tags: [browser-agent, dom-processing, llm, ai-agents, open-source]
 aliases: ["browser-use", "DOM処理", "ブラウザAgent"]
 source_lang: zh-CN
@@ -47,6 +47,10 @@ browser-useの核心は4段階パイプライン：
 - **[[mcp]]** — ブラウザ操作の標準プロトコル
 - **Playwright / Puppeteer** — ブラウザ自動化
 - **Vision Model** — 画面截圖ベースの理解
+
+## 関連：Tencent BrowserSkill（2026-09-18）
+
+Tencent がオープンソース公開した **BrowserSkill**（4.7K⭐ 主張）は、Agentを**ユーザーのログイン済み実ブラウザセッション**に接続する仕組み（CLI + 守护进程 + ブラウザ拡張プロトコル）を掲げる。本ページのDOM処理パイプライン路線（ブラウザを分離起動し構造を構築し直す）に対し、**実セッションの借用**という別解を提示するもので、Agentのブラウザ統合における対照的な設計軸として併走観察。詳細は `concepts/agent-skills.md` の2026-09-18節参照（単一ソース・プレビューのみ・未検証）。
 
 ## 主要信息来源
 

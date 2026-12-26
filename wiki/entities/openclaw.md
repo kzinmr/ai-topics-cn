@@ -1,7 +1,7 @@
 ---
 title: OpenClaw — AI Agentエンドポイントツール
 created: 2026-04-17
-updated: 2026-08-26
+updated: 2026-09-16
 tags: [ai-agents, open-source-ai, tooling, china, releases, safety]
 aliases: [\"openclaw\", \"OpenClaw\"]
 source_lang: zh-CN
@@ -660,6 +660,14 @@ Bing検索結果およびGitHubリリースノートより：
 - **DeepSeek Harnessプラグインエコシステム急拡散**: 公開1週間で16超の超ポピュラーなプラグインが登場（8/23、程序员魚皮）。OpenClawと並ぶ「Agent実行基盤」としての競争がプラグイン数で可視化（出典: Juejin 8/23）
 - **新規リリースなし**: v2026.7.1安定版継続。GitHub Starsは384K台（変動なし）
 - **MiniClaw具身ハードウェア解説連載**: 掘金で「【OpenClaw具身硬件】MiniClaw 阅读笔记」連載（8/19、第4回ファイル入出力まで）。OpenClaw派生ハードウェアの内部機構を段階的に解説する初の体系的コンテンツ（出典: Juejin 8/19、単一ソース）
+
+### 2026年8月26日〜9月15日の状況（active-crawl）
+
+- **ZeroClaw 源码解读连载开始（9/8）**: 掘金で「OpenClaw 极简版本 ZeroClaw 源码解读」系コンテンツが散見され始め、軽量化派生の実装内部を段階解説する動き。MiniClaw 具身ハードウェア解説（8/19〜）に続く、派生実装の体系解説第2弾（出典: Juejin 9/8、単一ソース・preview のため詳細未検証）
+- **OpenClaw 固有リリースは確認できず**: v2026.7.1 安定版が継続中の模様（v2026.9.x の言及は 9/4〜9/15 digest に出現せず）。9/11 の「豆包录 Skill」（操作流程をそのまま Skill に録る UX、出典: Juejin 9/11、score 0・プロモ併走）は Skill 作成 UX の一般動向として併記
+- **ロブスターウォーズ側派生は他ページで観察継続**: 網易「LongChat」（龍蝦系派生、9/9 digest 言及）等は concepts/china-ai-agent-ecosystem を参照
+
+**出典**: ローカル inbox / daily_digests（2026-09-04〜09-15）-derived（live web search は LLM サービス障害のため本運行では使用できず）。
 
 ## 関連リンク
 

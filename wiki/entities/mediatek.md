@@ -6,6 +6,7 @@ category: semiconductor-company
 tags: [semiconductor, AI-chips, TPU, Google, Broadcom, TSMC, CoWoS]
 status: complete
 created: 2026-05-02
+updated: 2026-09-12
 source_lang: zh-CN
 ---
 
@@ -75,6 +76,13 @@ Tech Taiwan（胡說科技）の最新独占報道によれば、Agentic AIの�
 - Broadcom CEO Hock Tan（陳福陽）がBloombergインタビューで初めてMediaTekを言及、「ankle-biter（足首に噛み付く小敵）」と揶揄。これはMediaTekの脅威を公然と認めたもの
 - **パッケージング**: Intel EMIB-T（2.5D）を採用。量産能力の成否が焦点
 - 詳細は [[semiconductor-packaging]] を参照
+
+### AI時代向け組織再編 — Intel/Apple出身幹部の新チーム（2026年9月11日、主張・単一ソース）
+
+Tech Taiwan（胡說科技）SEMICON Taiwan 2026シリーズ第2弾（「MediaTek編」）の予告によれば、MediaTekは**IntelおよびApple出身の幹部2名**を登用し、AI時代への挑戦に向けた大規模な**組織再編**を進行中。両幹部はSEMICON Taiwanで初登壇する予定。見出しには「Nvidiaの35億ドルの賭け（Nvidia's $3.5 Billion Bet）」とあり、Nvidiaとの提携/受注関係を背景にした布陣とみられる。
+
+- ⚠️ 単一ソース（Tech Taiwan独占・予告段階）のため組織規模・体制の詳細は**未検証**。本編全文はメール会員限定で、クロールできたのは予告パートのみ
+- 先行するTSMC CoWoS人材流入（上記）に続く「外部人材の第2波」という位置付け
 
 ## Sources
 

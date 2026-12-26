@@ -56,3 +56,16 @@ this file — there is no append mode in skill_manage write_file.
 - Script hygiene: batch yaml bump script died on a stale-bounds variant - re-derived idx/j INSIDE the mutate loop but forgot that after assigning c[:i]+body+c[j:], the NEXT slug's bounds must come from the MUTATED string; fix = recompute bounds(content, slug) fresh per iteration (helper function), never reuse a pre-loop index. Landed first-try after that.
 - Validation: validate-hot-topics-yaml-basic.py reported the same 5 issues before AND after the edit (mcp-china missing added / closing-quote, monitor nulls) - all pre-existing, left alone per pre-existing-lint pitfall.
 - Commits: two-step (pages, then log+yaml), pushed clean (3557cec..5144d1c). index.md left to sibling (many sibling dirty files in tree).
+
+
+## 2026-12-04 active-crawl run (coze / china-ai-agent-ecosystem / mcp-china)
+
+Selected: coze (laterals/medium, LC 11/23), china-ai-agent-ecosystem (deepdive/high, LC 11/21), mcp-china (deepdive/high, LC 11/23). Other high topics LC < 3 days.
+
+Durable take (local inbox 12/01-03 only, no web): Coze plan stop-selling + 'migrate to Aliyun AgentCore' guide published by the Aliyun cloud-native official juejin account (12/1, score 0, preview-only). Competitor-promo source -> structural signal recorded on concepts/coze.md (inserted BEFORE the external-sources table), announcement itself unverified pending official volcengine/coze.cn confirmation. china-ai-agent-ecosystem.md already had a 12/3 section from an earlier session TODAY (checked git diff first) -> only the yaml notes pointer added, no section duplicate. mcp-china got section 13 (AgentCore outbound MCP tool-level authz 12/3 + WorkBuddy 'configure MCP only when needed' ops article).
+
+LESSONS:
+1. SILENT WRITE-Failure class: batch yaml script mutated only the in-memory copy and wrote the file AFTER the trailing verify asserts; on assert failure the file was left UNCHANGED while earlier prints suggested progress. Rule: verify in-memory, then write, then re-read-verify; always end with `git diff --stat <file>` — a clean diff after a 'successful' script means it wrote nothing.
+2. Expect-side recall leak again: hand-typed \uXXXX for a common kanji (an 'wen-an'-family char) shipped one codepoint off (U+7A4C vs U+7A44) inside a notes prepend. Verify asserts passed because they only checked the date prefix. Rule: every CJK char in a build-script payload must come from a chr(0x..) literal with the hex digit copied from a live committed example, and the post-write dump of the WRITTEN region (not of belief) is the arbiter.
+3. Legacy mcp-china notes field has NO closing quote and NO newline before '    added:' (single space separator) — regexes anchored on '\\n    added:' miss it entirely. Tolerate per-skill pre-existing-lint rule; verify with a find-based slice instead of that regex.
+4. Sibling dirty tree is the norm (30+ dirty files at start); committed only 5 explicit paths in two narrow commits, never directory-wide add.

@@ -1,7 +1,7 @@
 ---
 title: "Kimi (月之暗面) — Moonshot AIの旗艦AIアシスタント"
 created: 2026-04-22
-updated: 2026-11-18
+updated: 2026-12-24
 tags: [llm, moonshot, long-context, agent, open-source, chinese-llm, kimi-k3, kimi-k2-7, k3-opensource]
 aliases: ["Kimi", "月之暗面", "Moonshot AI", "Kimi Chat", "Kimi K2"]
 source_lang: zh-CN
@@ -1010,3 +1010,24 @@ K3が「BlackBox分解・再実装」の対象としてコミュニティに定�
 - 「Qoder Qwen3.8Max白嫖测试…和K3比如何」（40fc748f）は同一内容の毎日再収集。比較結論の新規性なし。スキップ。
 
 **出典**: local daily digest 2026-11-10〜17 + inbox/juejin・v2ex フロントマター日付検証ベース（web検索経由の一次確認なし）。K3.1 Pro は単一ソース・未検証。
+
+
+### 2026年12月24日 Active Crawl（11/18〜12/23期間）
+
+11/18〜12/23 のデイリーダイジェスト＋inbox（v2ex / juejin）を走査（36kr / zhihu / wechat-media は当該期間クロール0件のため窓が狭い点に留意）。Kimi固有の大型新事実を1件記録する。
+
+#### Kimi K3.2 Flash 公開（12/22、掘金・単一ソース・未検証）
+
+- 掘金（Cosolar、12/22、score 4、本文プレビューのみ、12/23 に再収集）: 月之暗面**首款 Flash 模型「Kimi K3.2 Flash」**を発表。主張仕様: **1M コンテキスト / 入力 2元/百万token / ネイティブ画像・動画入力**、34項目ベンチマーク中 **Agentic 系で同価格帯の競合を上回る**が前沿モデルとはなお差あり。
+- 掘金（stormzhangV、12/23、score 0）: 「模型内卷、MITNC 与 Kimi 3.2 Flash」— K3.2 Flash を「速くて安い」と評価し日常タスクは high 档推論で足りると述べる論評。単一ユーザー見解なので仕様傍證にはしない。
+- 含意: K3.1 Pro（11/11、上位版・クラウド経由流通）に続く K3 系の価格帯下 expansion。1M コンテキスト 2元/百万token は既存記録上の低価格帯（K2.5 の 359元プラン論争、V4-Flash 値下げ報道）と同一トレンド上の一段と位置づけられるが、Moonshot 公式発表はローカルデータでは未取得のため**単一ソース・未検証**扱い。
+- entities/kimi-moonshot.md は 11/11 記録を保持しているが K3.2 Flash の記載なし（企業側の追記は次回）。
+
+#### スキップ記録（saturation-recollection / 旧日付再収集）
+
+- 「DeepSeek V4.1 Flash：一次把自家旗舰送走的发布」（47）、「浪费时间！DeepSeek 4.1 Flash」（94）、「实测…不到1元」（1）: いずれもフロントマター日付 9月上旬の旧記事の 12/20〜23 再収集。
+- 「爆火的《牛来》模型…GLM-5.3-Flash」「漫话大模型：7家中国公司被点名蒸馏」（95）、「DeepSeek Harness 10个神级插件」（12/8付）、「Step 5 Preview 实测」（9/23付）、「老AI人面对MCP、Skills等新名词」（10/17付）: 旧日付の再収集で新規事実なし。
+- 「截图压掉 97%，token 一分没省」（王中阳讲AI、12/23、score 1）: 新規だが多模态前処理の実務教訓であり deepseek/マルチモーダル系概念ページの候補。本runではスキップ（Kimi不関連）。
+- v2ex の中転站・送token系プロモ（A6API / Hooxi / 元启AI / XLLM 等）および「台湾站長…中转」は既知のプロモ archetype としてスキップ。「为什么有人觉得 DeepSeek 行？」（score 135、12/21）は単一ユーザーの不満スレで永続ファクトなし。
+
+**出典**: inbox/juejin・v2ex 2026-12-18〜23 フロントマター日付検証ベース（web検索経由の一次確認なし）。K3.2 Flash の仕様は単一ソース（掘金 Cosolar 12/22）につき未検証。

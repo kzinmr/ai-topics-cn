@@ -168,3 +168,70 @@ readback fix), 0 delivered-defect rounds.
 - NEW leak class: bare すみ (スミ-suffix) spliced as a verb after a noun phrase -> grammar leak the good-tuple gate PASSED (token individually committed); flow read caught it.
 - Fix rounds re-leaked twice (hand-built particle junk, then composition seam); converged in the 3rd repair round via live hex-dump + replace on the FULL extracted bullet line. RULE: a catch-up-done bullet should copy a committed shape (e.g. コミット 済み) instead of composing new particles.
 - Log-only commit d23ed96, append-only invariant 0 deletions, [SKIP] record first-try to output_path.
+
+## 2026-12-21 run (run_id 20261221T070026Z, zero repo writes, strict JSON, ~7 fix rounds, 0 delivered)
+
+Two-fact empty-day green: collect file 394 bytes (wc -c), no 2026-12-21 digest
+(latest committed digest 2026-12-18 Nvidia-stock 7322dc51, commit 25f8378).
+decisions [], processed_count 0, no repo writes. Contract strict JSON (no SILENT).
+
+NEW leak/verify classes this run:
+
+1. TRIPLE-PARTICLE DEFECT (new shape of the 11-18 hiragana-recall class). The word
+   KONO (this, U+3053 U+306E = ko-no, TWO chars) shipped as THREE chars
+   U+3053 U+306E U+306E -- an extra trailing no. The blanket no-no deny (U+306E
+   U+306E) caught it, so that deny was a TRUE positive. RULE: hiragana particles
+   are recall sites; keep the no-no deny ACTIVE and let it fire on 'this' + a
+   following no. Do NOT delete a deny to silence an assert -- first codepoint-dump
+   the WRITTEN string; a 'this' word leaking a third mora is a real leak.
+
+2. ASCII-SLUG-FOR-CJK-PHANTOM WORKAROUND. 'collect file' rendered in katakana
+   (U+30B3 U+30EC U+30AF U+30C8 U+30D5 U+30A1 U+30A4 U+30EB) probed count=0 in the
+   committed blob (PHANTOM). The committed 12-20 entry writes it as the ASCII slug
+   'collect file'. RULE: when a katakana transliteration of an English tech term
+   is 0-count in the blob, fall back to the ASCII term itself -- do NOT invent the
+   katakana. (Proactive version of the 12-08 ASCII-paraphrase recovery.)
+
+3. DENY-LIST ITSELF IS A LEAK SITE (reconfirmed). I twice mis-typed a deny entry
+   as U+30CE U+30CE (katakana no-no) instead of U+306E U+306E (hiragana no-no). A
+   deny literal is a recall event exactly like a val or good check. On any deny
+   HIT, codepoint-dump the WRITTEN string before 'fixing' the build -- the HIT may
+   be the deny literal being wrong. Two rounds burned on the deny-side typo here.
+
+4. PHANTOM FRAME 'kyou-wa-kettei-nashi' (today's decision: none, 0-count). The
+   12-18 register S3 'today wa kettei nashi' shape is NOT attested in the blob
+   (12-20 already rejected 'zen-kettei'; this run rejects 'today wa kettei nashi'
+   as a frame too). Converged 4-sentence shape that passed all gates -- copy it,
+   re-derive every CJK token via U() INT tuples + presence-gate on
+   'git show HEAD:wiki/log.md':
+   S1 KONO-newsletter-triage-wa, checkpoint-ga-zero-buryumu-de, shin-shin-hou-nashi,
+      candidate-mo-nashi,
+   S2 'collect file'-wa-394-byte-no-boilerplate-de,
+   S3 digest-wa-2026-12-18-ga-saishin-de,
+   S4 update-nashi, wiki-change-nashi.
+   (Plain-form nashi predicates only, no deshita, no ASCII comma, no CN shuu.)
+
+5. RARE-KANJI EXPECT RECONFIRMED (11-05 rule). kettei (decision) JP form is U+6C7A
+   U+5B9A (x5 in blob); the CN form U+51B3 U+5B9A is a 0-count deny. First build
+   used the CN codepoint by recall and the deny fired (TRUE positive). Decision/
+   decide words must be probed + built from the JP U+6C7A tuple, never recalled.
+
+6. execute_code BLOCKED in cron (approvals gate, no user present) -- reconfirmed.
+   Stripping the CJK from build-script comments (the ascii-decl SyntaxError guard)
+   was done with targeted skill_manage/patch edits, not an execute_code loop. In
+   cron, rebuild the whole script via write_file with pure-ASCII comments rather
+   than reaching for execute_code.
+
+7. REVIEW-TIME CLASS (the skill_manage patch tool, not the build script): a
+   `skill_manage(action='patch')` whose old_string is copied from a skill_view dump
+   that rendered raw CJK as \\uXXXX LITERALS can match those escapes AND store them
+   literally -- silently converting a pre-existing raw-CJK line into dead
+   backslash-u escape text. In this session the 12-21 build-register append silently
+   corrupted the 12-20 line 5 (katakana -> literal \\u30bc...) because the patch's
+   new_string carried escapes. RULE: never put CJK-bearing old/new_string into a
+   skill_manage patch as \\uXXXX escapes expecting decode; the tool does NOT decode.
+   Write the repair with the SAME script (ASCII) the tool already stores, or restore
+   the original raw-CJK line via `git checkout -- <path>` (the register is
+   git-tracked) and re-append with an ASCII /tmp io.open('a') script. After any
+   skill_manage patch on a CJK file, re-skill_view the touched region and confirm
+   no NEW literal \\u sequences appeared.

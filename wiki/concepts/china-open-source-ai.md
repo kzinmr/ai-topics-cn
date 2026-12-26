@@ -1,7 +1,7 @@
 ---
 title: "中国开源AI社区 — ModelScope、HuggingFace中国、Giteeエコシステム"
 created: 2026-04-19
-updated: 2026-08-15
+updated: 2026-11-25
 tags: [open-source, community, china, modelscope, huggingface, gitee]
 aliases: ["中国开源AI", "开源LLM社区", "ModelScope魔搭", "Gitee AI"]
 source_lang: zh-CN
@@ -372,3 +372,23 @@ Manusが8月25日まで期間限定で無料化。エージェント市場での
 Piエージェント+DeepSeek V4 Flash+Composioの組み合わせが30項目ベンチマークでClaude Codeを上回るという実測結果。低コストでのコーディングエージェント活用事例として注目。
 
 **出典**: hot-topics.yaml notes、Juejin、V2EX（2026年8月3日〜15日）
+
+
+## 2026年11月25日時点の状況（8/16 以来のギャップ調査）
+
+日次ダイジェスト 11/20〜11/24 と GitHub API 直接取得で走査。ModelScope/魔搭・HF 中国勢のプラットフォーム固有の大型発表は確認されず。コミュニティ側の开源活動は以下が主だったもの。
+
+### 1. DeepSeek Harness の開発活性が継続（GitHub API 一次確認）
+- **Stars 286,656 / MIT / pushed 2026-11-22**（11/17 記録の 282,481 から +4,175/8日）。
+- 掘金 11/24 に「DeepSeek 昨晚刚开源了 Harness：附万少的2万字保姆级教程」（万少）が再収載（ec310824、実体は 8/13 OSS 公開記事の再収集=saturation-recollection）。Redis/MySQL 管理プラグイン等の DSH 周辺プラグイン記事も 11/23 に複数収録=プラグインエコシステムの定着シグナル。
+
+### 2. 语阅 Yuyue — Rust + ネイティブ UI のローカル読書・聴書アプリ（v2ex 11/23）
+免ログイン・無広告の OSS ローカルアプリ。llm/DeepSeek タグ付きでローカル推論連携を匂わせるが、AI 固有の目玉機能は本文未取得（プレビューのみ・未検証）。ローカル完結型ツール志向の一派として参照のみ。
+
+### 3. LangChain 系リリース継続（GitHub API・Verified）
+langchain-ai/langchain **Stars 149,961 / MIT / pushed 11-25 当日**。11/23 に langchain==1.2.0 系（text-splitters/ollama/qdrant/huggingface 等）が一斉リリース。Agent engineering プラットフォーム路線（"The agent engineering platform."）は継続。中国开源コミュニティ直接の動きではないが、国内 Agent 開発の下敷きレイヤーの活性維持として記録。
+
+### 4. 蒸留論争の解説コンテンツ再収載
+「七家中国 AI 公司被控蒸馏」解説（掘金 11/23）——詳細は [[model-distillation]] の 11/23 節参照。
+
+> **出典**: GitHub API（直接取得・Verified）、日次ダイジェスト 2026-11-20〜11-24、掘金・V2EX [T1]

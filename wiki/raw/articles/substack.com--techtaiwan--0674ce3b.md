@@ -1,8 +1,8 @@
 ---
 title: "Tech Taiwan | Substack"
 url: "https://substack.com/@techtaiwan"
-fetched_at: 2026-11-06T07:00:31.975589+00:00
-source_date: 2026-11-05
+fetched_at: 2026-12-26T07:00:36.679457+00:00
+source_date: 2026-12-25
 tags: [newsletter, auto-ingested]
 source_lang: zh-CN
 ---
