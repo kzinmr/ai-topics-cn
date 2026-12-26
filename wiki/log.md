@@ -5784,3 +5784,17 @@ Originating conversation: (scheduled cron)
 |クローリング候補：なし（source_count>=3の16件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐は各コンセプトページ, 多模态は各モデルエンティティ hints, 規制=china-ai-regulation, 文心一言=china-ai-agent-ecosystem間接），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor/MiniMax）は意圖的未登録を維持）
 |
 |判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
+
+|
+|## [2026-12-26] trending-topics | shelley-trending-topics.timer
+|12-22〜12-26
+|
+|内訳: v2ex 81 / juejin 83 / 36kr 0件 / zhihu 0件 / wechat 0件。
+|
+|ゼロボリューム 10-25/10-26/10-27/10-28/10-29/10-30/10-31/11-01/11-02/11-03/11-04/11-05/11-06/11-07/11-08/11-09/11-10/11-11/11-12/11-13/11-14/11-15/11-16/11-17/11-18/11-19/11-20/11-21/11-22/11-23/11-24/11-25/11-26/11-27/11-28/11-29/11-30/12-01/12-02/12-03/12-04/12-05/12-06/12-07/12-08/12-09/12-10/12-11/12-12/12-13/12-14/12-16/12-17/12-18/12-19/12-20/12-21/12-22/12-23/12-24/12-25/12-26に続き77目（監視アイテム，据え置き）
+|
+|新規ページ推奨：なし。AI Agent=ai-agent, Claude=claude, OpenAI=openai, GPT=gpt, DeepSeek=deepseek, Gemini/Google=gemini-google, Vibe Coding=vibe-coding, MCP=mcp, Cursor=cursor, RAG=rag, Kimi/Moonshot=kimi-moonshot, Anthropic=anthropic, 豆包/ByteDance=doubao-bytedance, Qwen=qwen, AI安全=ai-safety-subconscious, RLHF/対齐=rlhf-alignment, 多模态=multimodal, MiniMax=minimax, Function Calling=function-calling, 微調=fine-tuning, 文心一言/Baidu=baidu-ernie, 規制/コンプライアンス=china-ai-regulation。
+|
+|クローリング候補：なし（source_count>=3の16件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐は各コンセプトページ, 多模态は各モデルエンティティ hints, 規制=china-ai-regulation, 文心一言=china-ai-agent-ecosystem間接），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor/MiniMax）は意圖的未登録を維持）
+|
+|判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
