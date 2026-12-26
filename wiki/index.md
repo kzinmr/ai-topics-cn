@@ -1,6 +1,23 @@
 # AI Topics China Wiki — Index
 
-最終更新: 2026-12-08
+最終更新: 2026-12-26
+
+### 本日更新（2026-12-26 Crawl Triage: Qwen4-35B-A3B 拆解・GLM-5.4 权重公开・MCP 工具路由器）
+- `entities/qwen.md` — **更新**: Qwen4-35B-A3B 开源首日深度拆解（Margrop 12-23、プレビューのみ）を 12-26 続報として追記。総参数35Bに対し実効56.8B（20.5B Engram 表を外存卸载）パラメータ会計+MLX 量子化翻車。12/4・12/7 A3B 実測シリーズの系列。単一ソース・未検証
+- `entities/glm-zhipu.md` — **更新**: GLM-5.4 权重公开+显存账单（afumu 12-24、プレビューのみ）を新節として収録。HFウェイト公開主張+12月4モデル显存一覧。単一ソース・未検証
+- `concepts/mcp.md` — **更新**: MCP 工具路由器（海螺_AIHCC 12-25、プレビューのみ）を新節として収録。数十ツール登録のコンテキスト圧食に対し毎回6個選別で召回96%主張。単一ソース・未検証
+- 新規ページ: なし。collect: take 3 件 juejin inbox コミット（7f81a99）
+
+### 今日更新（2026-12-19 Newsletter Triage: Tech Taiwan Nvidia 株価半減続報）
+- `entities/nvidia.md` — **更新**: 単一ソース連続チェーンの続報（Tech Taiwan 2026-12-18、digest 7322dc51）。10月史上高値から株価無勝半減、2026-11-23 CEO復帱の記述を收録 — 11-13辞任断定と自師矛盾、未取得本文は823字プレビューのみ。単一ソース・未検証として事実断定なし
+- 新規ページ: なし。collect: digest 7322dc51 + raw 6件（多URL重複含む）を同日 inbox コミット
+
+
+### 本日更新（2026-12-17 Active Crawl: DeepSeek 1214 / Vibe-Coding 中転キャッシュ)
+- `entities/deepseek.md` — **更新**: 12/14 DeepSeek-V4.1-Flash-1214 こっそり更新。昇騰混訓・耗时半減主張+復測口径検証+中転站即日上架+dsh Goクライアント他エージェント接続。単一ソース・未検証
+
+- `concepts/vibe-coding-china.md` — **更新**: 11/24〜12/16 定着期継続。Claude Code キャッシュ算術による中転実質コスト分析(V2EX t/1265226)を新規観察として追記
+- `config/hot-topics.yaml` — **last_crawled更新**: deepseek / vibe-coding-china / china-gpu-restrictions(昇騰混訓観察)
 
 ### 本日更新（2026-12-08 Crawl Triage: Claude Verification Portal 障害・Gemini 額度変更観測）
 - `entities/anthropic.md` — **更新**: V2EX「Claude Verification Portal 一直处于 Being Checked」（t/1263088、本文受領）を日付セクション化。4月KYC義務化→凍結問題に続く認証インフラ側の新failure mode（portal状態停滞）。単一ソース・未検証

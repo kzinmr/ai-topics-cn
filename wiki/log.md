@@ -5798,3 +5798,10 @@ Originating conversation: (scheduled cron)
 |クローリング候補：なし（source_count>=3の16件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐は各コンセプトページ, 多模态は各モデルエンティティ hints, 規制=china-ai-regulation, 文心一言=china-ai-agent-ecosystem間接），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor/MiniMax）は意圖的未登録を維持）
 |
 |判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
+
+|
+|## [2026-12-26] crawl-triage | crawl-and-triage (evening)
+|- run_id 20261226T210230Z / checkpoint run_id 20261226T090542Z: pre-run script said ok:false (failed to parse JSON response) but '## Response' held the intact strict-JSON decisions array = case-(a) parse-only. Checkpoint 60 candidates -> 8 unique (53x aafeba3f 2017 flood = permanent baseline, 7 unique body-less v2ex stale re-queues dated Apr-Jul, all skip).
+|- fresh-day manual take (checkpoint outside scope, my own triage): juejin 56 files today. take 3: Qwen4-35B-A3B 开源首日深度拆解 (Margrop 12-23, 35B/実効56.8B/20.5B Engram 外存卸载 -> entities/qwen.md 12-26 続報); GLM-5.4 权重公开+显存账单 (afumu 12-24 -> entities/glm-zhipu.md 新節); MCP 工具路由器 6個/召回96% (海螺_AIHCC 12-25 -> concepts/mcp.md 新節). reference 0 / skip 残 (score 0 プレビューのみ解説・恒例再収集 (阿里版Codex 11-05 score50, DeepSeek Harness 插件 11-13, Hy4-flash 11-20, Harness工程 09-30 saturation-recollection), 非AI ERP広告, 恒例空候補).
+|- 全件 単一ソース・プレビューのみ・未検証。収集は朝の 09:00 wave + 21:00 wave、 同日 trending job (cbb1399) とは対象が重複しない。
+|- commits: pages 0e556c7 / inbox collect 7f81a99 / log+index このコミット。
