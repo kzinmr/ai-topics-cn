@@ -48,6 +48,17 @@
 |
 |
 |
+|## [2026-12-28] active-crawl | ChatGLM(GLM-5.4公式ウェイト)
+|
+|### Wiki更新
+|- `concepts/chatglm.md` — **更新**: GLM-5.4 オープンウェイト公開を HF API で一次確認（zai-org/GLM-5.4・FP8・BF16/作成 2026-12-01/最終更新 12-23/tags glm_loop・mxfp8/safetensors 総パラ約754B）。12/7節の「GLM-5.4 未確認」判定を解消し、11/20→12/7→12/28 の「リリース→数週間後ウェイト公開」パターン再現を記録。掘金 afumu 12/24（b50f7855）显存账单記事を傍證化
+|
+|### hot-topics.yaml更新
+|- slug: chatglm — last_crawled 2026-12-07 → 2026-12-28（notes に12/28節追記）
+|
+|### 選定メモ
+|- 対象: chatglm（deepdive、HF一次検証余地ありで選定）。qwen(12/07)・china-ai-agent-ecosystem(12/04)・openclaw(11/22) 等は inbox 12/18-27 走査で固有大型新規なしと確認し見送り。deepseek は 12/24 active-crawl §33 直後で対象期間重複なし
+|
 |## [2026-12-17] active-crawl | DeepSeek(V4.1-Flash-1214 Ascend hun-training) / Vibe-Coding (zhongzhuan cache arithmetic)
 |
 |### Wiki更新

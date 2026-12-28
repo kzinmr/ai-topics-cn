@@ -1,6 +1,9 @@
 # AI Topics China Wiki — Index
 
-最終更新: 2026-12-26
+最終更新: 2026-12-28
+
+### 本日更新（2026-12-28 Active Crawl: ChatGLM/智谱）
+- `concepts/chatglm.md` — **更新**: GLM-5.4 公式オープンウェイト公開を HF API で一次確認（zai-org 3リポジトリ/作成12-01/tags glm_loop/約754B）。12/7 の「未確認」判定を解消。掘金12/24显存账单記事を傍證として12/28節追記
 
 ### 本日更新（2026-12-26 Crawl Triage: Qwen4-35B-A3B 拆解・GLM-5.4 权重公开・MCP 工具路由器）
 - `entities/qwen.md` — **更新**: Qwen4-35B-A3B 开源首日深度拆解（Margrop 12-23、プレビューのみ）を 12-26 続報として追記。総参数35Bに対し実効56.8B（20.5B Engram 表を外存卸载）パラメータ会計+MLX 量子化翻車。12/4・12/7 A3B 実測シリーズの系列。単一ソース・未検証
