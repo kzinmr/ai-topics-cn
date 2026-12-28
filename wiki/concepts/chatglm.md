@@ -3,7 +3,7 @@ title: "ChatGLM (智谱清言) — Zhipu AI"
 type: concept
 tags: [LLM, chinese-ai, open-source, agent, zhipu, multimodal]
 created: 2026-04-20
-updated: 2026-12-07
+updated: 2026-12-28
 aliases: ["智谱清言", "GLM-4", "GLM-5", "GLM-5.1", "GLM-5.2", "GLM-5.3", "GLM-5.3-Flash", "GLM-5-Turbo", "Zhipu AI", "智谱AI", "ZCode"]
 source_lang: zh-CN
 ---
@@ -464,6 +464,16 @@ AutoClaw（澳龙）のiOSアプリ版が正式リリース。PC版のローカ�
 
 - **出典**: Hugging Face API huggingface.co/api/models?author=zai-org および search=GLM-5.4（2026-12-07 直接取得）[T1・検証済]、inbox juejin 2026-12-05（星核0penstarry 12/3・ハッシュ b8b847a5 / 王若风 8/26・ハッシュ 77620636）frontmatter 日付検証済み [T1・プレビューのみ・単一ソース・未検証]、daily-digest 2026-11-21〜12-06 [T1]
 
+
+
+### 2026年12月28日 Active Crawl（12/7〜12/27 ギャップ調査）
+
+- **GLM-5.4 オープンウェイト公開を確認（Hugging Face、12/28 直接取得）⭐**: zai-org オーガナイゼーションに **GLM-5.4 / GLM-5.4-FP8 / GLM-5.4-BF16** の3リポジトリが存在（作成日 2026-12-01、最終更新 2026-12-23、メインDL 14,124 / いいね 1,090）。12/7 時点の「GLM-5.4 未確認」判定は**解消**。リポジトリ tags に **glm_loop**・mxfp8 を含み、safetensors 総パラメータは約 **754B**（F8_E4M3 主体の量子化版 + BF16 約2.76B）。コミュニティ側が 12/3 に主張した「GLM-5.4 = Loop Transformer（28層共有重み循環）」（12/7節・未検証扱い）と整合するアーキテクチャタグが公式リポジトリ側でも確認された格好で、名称先行リーク→重み公開の弧がクローズした。
+- **コミュニティ顕在化（掘金、12/24 付 afumu、score 1）**: 「GLM-5.4 权重放出来了，你的显卡能跑吗？我把 12 月四个开源模型的显存账单算了一遍」（12/26〜27 再収集）— HF 上の权重体積と量子化档位から「12月四モデル」のローカル実行可否を表計算した記事。重み公開の存在を裏付ける傍證（単一ソース・低スコア）。
+- **ローカルダイジェスト（12/8〜12/27、収集日 12/8/13〜17/23/26/27）に智谱固有大型イベントなし**: inbox 上の智谱関連は上記 afumu 記事の実質1件（他は同一ハッシュの再収集）のみ。
+- **位置づけ**: 11/20（GLM-5.3 オープンウェイト）→ 12/7（GLM-5.4 名称先行）→ 12/28（GLM-5.4 重み公開確認）と、智谱の「リリース→数週間後にオープンウェイト」パターンが 5.4 でも再現された。glm_loop タグは Loop Transformer 路線の公式裏付けとして注目（ただし層数・循環詳細の一次仕様は未取得＝当該部未検証）。
+
+- **出典**: Hugging Face API huggingface.co/api/models?author=zai-org および /api/models/zai-org/GLM-5.4（2026-12-28 直接取得）[T1・検証済]、inbox/juejin 2026-12-26（afumu 12/24・ハッシュ b50f7855・フロントマター日付検証済み）[T1・傍證]、daily-digest 2026-12-08〜12-27 [T1]
 
 ## 出典一覧
 
