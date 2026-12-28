@@ -5860,4 +5860,5 @@ Originating conversation: (scheduled cron)
 |- case-(a) parse-only failure: pre-run ok:false, but ## Response decisions JSON intact (decisions=[], empty queue). No take/reference decisions, no wiki edits.
 |- collect strays: none. 394-byte boilerplate checkpoint, latest digest 2026-12-25 (ChinAI c31acd1e) already committed 2026-12-27 (6d437e7). find -newermt 2026-12-28 and git status both zero strays.
 |- trending-topics job fired earlier today (0907d74), so today's wave is not collect strays.
+||-　スキル更新: wiki-entity-upgrade に dead-token guard 規則追加 (assert list = tokens actually emitted, build lines first; トリアージ run orphan-token class).
 |
