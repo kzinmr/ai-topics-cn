@@ -5898,3 +5898,12 @@ Originating conversation: (scheduled cron)
 |クローリング候補：なし（source_count>=3の16件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐は各コンセプトページ, 多模态は各モデルエンティティ hints, 規制=china-ai-regulation, 文心一言=china-ai-agent-ecosystem間接），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor/MiniMax）は意圖的未登録を維持）
 |
 |判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
+|## [2026-12-30] newsletter-triage | ChinAI (case-a empty-queue no-op)
+|
+|- 20261230T070050Z トリアージ run: ニュースレター カンデート 0, ダイジェスト zero-volume, no-op.
+|
+|- case-(a) parse-only failure: pre-run ok:false, but ## Response decisions JSON intact (decisions=[], empty queue). No take/reference decisions, no wiki edits.
+|- collect strays: none. 394-byte ボイラープレート checkpoint, latest digest 2026-12-25 (ChinAI c31acd1e) already コミットed. find -newermt 2026-12-30 and git status both zero strays.
+|- trending-topics job fired earlier today (3a518c3), so today's wave is not collect strays.
+|- 最新 digest: 2026-12-25 (ChinAI c31acd1e). 決定 なし, 変更 なし.
+|
