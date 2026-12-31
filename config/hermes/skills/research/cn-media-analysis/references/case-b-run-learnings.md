@@ -807,3 +807,12 @@ decisions [], processed_count 0. ZERO repo writes.
 - NEW PITFALL (watch-suffix terminator): grabbing the watch suffix with pattern FF08-class '[^FF09]*...FF09' stops before the sentence final U+3002, shipping '(...sueoki)' without the full stop. First build had this defect caught in the flow readback. Fix: anchor the grab on the counter itself -- re.search(U-ni+U-tsuzuki + r'\d+' + U-me + r'([^\n]+)') and take group(1), then assert it endswith U+3002. Rule: when reusing a tail clause, grab it as the REST-OF-LINE after a unique ASCII/kanji anchor, never as a bracket-balanced fragment (terminators/particles live outside the brackets).
 - Counter lineage continued: 72 (12-21) -> 73 (12-22). Date list appended '12-22' verbatim from committed list (never retyped). 36kr+zhihu dual-zero pair unbroken since 10-25.
 - Pre-run git log check found 12-21 trending already committed (032d602) -- no same-day rerun conflict.
+
+
+## 2026-12-31 trending-topics run (commit 8e56680, 82nd zero-volume watch)
+
+- Steady-state run: 25 topics, all paged, zero new YAML, 36kr/zhihu/wechat=0 (82nd). Counter line 81->82 via live-dump splice of the immediately-preceding committed entry (ZERO token + watch tail + counter tail all live-dumped, only digits spliced).
+- NEW GRAB PITFALL: the committed zerolist token is NOT the hand-typed katakana tuple - committed shape is ZE+RO+BO(RU)+RI+SYU long-vowel hybrid, my recalled ZERO (with BA) missed rfind entirely. Rule: NEVER type the zerolist token; locate the line by the ni+tsuzuki+me ASCII-free probe and slice ZERO_LIVE = line[:first date regex match], tail = line[counter-match-end:].
+- SECOND pitfall: prev_entry slice must be lines[ph:ph+12] (fixed window), NOT lines[ph:zi] - zi (counter line) sits BEFORE the newpage/crawl/verdict lines, so a ph..zi window silently omits the very lines being grabbed (grab-fail assert caught it).
+- ascii-decl died twice on raw CJK in code (rfind literal + find literal), not just comments - all lookup strings built via U() chr-tuples or live-dumped.
+- Zero-diff pre-append flow read + range audit + post-commit blob verify all clean (82 present, 81 absent, no U+6536/U+7EE7/U+9F48/U+5F59 in entry region).
