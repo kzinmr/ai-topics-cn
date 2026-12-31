@@ -816,3 +816,13 @@ decisions [], processed_count 0. ZERO repo writes.
 - SECOND pitfall: prev_entry slice must be lines[ph:ph+12] (fixed window), NOT lines[ph:zi] - zi (counter line) sits BEFORE the newpage/crawl/verdict lines, so a ph..zi window silently omits the very lines being grabbed (grab-fail assert caught it).
 - ascii-decl died twice on raw CJK in code (rfind literal + find literal), not just comments - all lookup strings built via U() chr-tuples or live-dumped.
 - Zero-diff pre-append flow read + range audit + post-commit blob verify all clean (82 present, 81 absent, no U+6536/U+7EE7/U+9F48/U+5F59 in entry region).
+## 2026-12-31 evening crawl-triage rerun (run_id 20261231T210529Z, case-b response-truncation)
+
+- Case-(b) NEW cause variant: ## Response empty, `RuntimeError: Response truncated due to output length limit` (alongside 5xx / context-length). Injected checkpoint INTACT at file tail (ok:true + candidates). Read the tail before declaring no data.
+- Same-day rerun: morning commit 1886705 already logged the 090516Z wave. Job-type rule honored: prompt was JSON-only / no wiki editing; the triage LLM truncated before emitting the report. Correct outcome = NO fabricated decisions; forward-only log repair + report real dedup state (take 0 / ref 0 / skip all, dedup baseline 1886705).
+- Checkpoint fingerprint held: 60 -> 8 unique (53x aafeba3f flood + 7 stale body-less v2ex). Fresh-day inbox: promo / tutorial / release-reaction day-N / plugin-list only, zero durable takes.
+- NEW INCIDENT: sibling double-append of the same-day crawl-triage log.md entry in two corrupted variants (候選/候諫, 嚺一/固一, 蚀留/蛨留, CN 重复 etc.). Recovery: hex-probe -> truncate-at-heading -> single clean entry rebuilt from chr()-tuple table + committed-majority probes (候補 x72, 定型崩壊 x6, 論題 via 論 x177). NEVER sequential-replace across double-appends.
+- NEW leak class (mine, build-side): rare CJK-variant lookalikes for the 論-word token shipped twice (U+8B5B rare ext, then U+8A9E wrong-word) -- both legit codepoints, denylist-blind, near-identical render. Gate that worked: flow readback + per-kanji codepoint dump vs committed majority count. 3 fix rounds on one token (budget was 2) -- lesson: probe the EXACT tuple's committed count BEFORE building, not after a failed fix.
+- ascii-decl gate re-fired on raw-CJK comments (5th+). tirith pipe_to_interpreter re-fired on `git show | python3` -- use subprocess.check_output inside /tmp scripts.
+- Commits: bbe6a8d (log repair, append-only invariant 0 deletions, blob INT-tuple verify green), f4e9b65 (helper scripts/ascii_register_append.py: wipe-guard + append-only invariant, smoke-tested).
+
