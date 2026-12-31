@@ -5930,3 +5930,15 @@ Originating conversation: (scheduled cron)
 |- trending-topics job fired earlier today (8e56680), so today's wave is not collect strays.
 |- latest digest: 2026-12-25 (ChinAI c31acd1e). 決定 変更 なし.
 |
+|
+|
+|
+|
+|
+|## [2026-12-31] crawl-triage | run_id 20261231T210529Z
+|
+|- case-(b) (## Response empty, RuntimeError: Response truncated due to output length limit), injected checkpoint intact. Same-day rerun, dedup基準 = morning commit 1886705.
+|- checkpoint: 60 候補 -> 8 一意 (定型崩壊: aafeba3f 複製53件 + v2ex 旧候補7件, 53x aafeba3f flood).
+|- 今日新規 inbox scan: juejin/v2ex fresh files = release-reaction day-N, promo, tutorial, side-project showcase, plugin list -- 以上 skip. Durable topics (蒸留, Harness, 論題解説系列, agent security) already covered by 12-17/12-24/12-29/12-31 morning commits.
+|- take 0 / reference 0 / skip all. 判定: 今日 wa 新規ページ nashi, 参考 のみ. 同日朝 no crawl-triage (1886705) 対象 が 重複していない.
+|
