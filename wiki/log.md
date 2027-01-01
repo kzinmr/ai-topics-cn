@@ -48,6 +48,15 @@
 |
 |
 |
+## [2027-01-01] active-crawl | Harness-Engineering / Agent Runtime
+
+### Wiki更新
+- `concepts/harness-engineering.md` — **更新**: 12-31 続報節を追記。(1) 掘金12-30「C盘一夜少了34GB」= AI Agentの远程操控/本机実行/コード断片アップロードの三経路分離論（プレビューのみ・未検証）、(2) V2EX12-31 a13n主維護者による長程runtime性能実測（25,000ターンで目録22.4MB→二級ページ化で11.06ms、保存2,951ms→21.11ms）、(3) 掘金12-31 OpenAI SkydiveのOSS代替（15MB/10日7K Star主張・未検証）。
+- 見送り: deepseek/qwen/kimi（11月以降本cron対象で大型新規なし・triage側が12-31に蒸留断供・agent-securityを既コミット 1886705/bbe6a8d）、chatglm/china-ai-model-filing/vram-optimization（直近クロール3日以内）。36kr/zhihuクローラは継続0件（パイプライン側ウォッチ、据え置き）。
+
+### hot-topics.yaml更新
+- harness-engineering概念はhot-topics未登録（concepts側の恒久ページ）。対象トピック china-coding-agents / china-ai-agent-ecosystem のlast_crawledを2027-01-01へ更新。
+
 |## [2026-12-28] active-crawl | ChatGLM(GLM-5.4公式ウェイト)
 |
 |### Wiki更新
@@ -5942,3 +5951,17 @@ Originating conversation: (scheduled cron)
 |- 今日新規 inbox scan: juejin/v2ex fresh files = release-reaction day-N, promo, tutorial, side-project showcase, plugin list -- 以上 skip. Durable topics (蒸留, Harness, 論題解説系列, agent security) already covered by 12-17/12-24/12-29/12-31 morning commits.
 |- take 0 / reference 0 / skip all. 判定: 今日 wa 新規ページ nashi, 参考 のみ. 同日朝 no crawl-triage (1886705) 対象 が 重複していない.
 |
+
+|
+|## [2027-01-01] trending-topics | shelley-trending-topics.timer
+|12-30〜01-01
+|
+|内訳: v2ex 89 / juejin 104 / 36kr 0件 / zhihu 0件 / wechat 0件。
+|
+|ゼロボリューム 10-25/10-26/10-27/10-28/10-29/10-30/10-31/11-01/11-02/11-03/11-04/11-05/11-06/11-07/11-08/11-09/11-10/11-11/11-12/11-13/11-14/11-15/11-16/11-17/11-18/11-19/11-20/11-21/11-22/11-23/11-24/11-25/11-26/11-27/11-28/11-29/11-30/12-01/12-02/12-03/12-04/12-05/12-06/12-07/12-08/12-09/12-10/12-11/12-12/12-13/12-14/12-16/12-17/12-18/12-19/12-20/12-21/12-22/12-23/12-24/12-25/12-26/12-27/12-28/12-29/12-30/01-01に続き83目（監視アイテム，据え置き）
+|
+|新規ページ推奨：なし。AI Agent=ai-agent, Claude=claude, OpenAI=openai, GPT=gpt, DeepSeek=deepseek, Gemini/Google=gemini-google, Vibe Coding=vibe-coding, MCP=mcp, Cursor=cursor, RAG=rag, Kimi/Moonshot=kimi-moonshot, Anthropic=anthropic, 豆包/ByteDance=doubao-bytedance, Qwen=qwen, AI安全=ai-safety-subconscious, RLHF/対齐=rlhf-alignment, 多模态=multimodal, MiniMax=minimax, Function Calling=function-calling, 微調=fine-tuning, 文心一言/Baidu=baidu-ernie, 規制/コンプライアンス=china-ai-regulation。
+|
+|クローリング候補：なし（source_count>=3の16件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐は各コンセプトページ, 多模态は各モデルエンティティ hints, 規制=china-ai-regulation, 文心一言=china-ai-agent-ecosystem間接），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor/MiniMax）は意圖的未登録を維持）
+|
+|判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
