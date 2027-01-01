@@ -826,3 +826,13 @@ decisions [], processed_count 0. ZERO repo writes.
 - ascii-decl gate re-fired on raw-CJK comments (5th+). tirith pipe_to_interpreter re-fired on `git show | python3` -- use subprocess.check_output inside /tmp scripts.
 - Commits: bbe6a8d (log repair, append-only invariant 0 deletions, blob INT-tuple verify green), f4e9b65 (helper scripts/ascii_register_append.py: wipe-guard + append-only invariant, smoke-tested).
 
+
+
+## 2027-01-01 evening crawl-triage — case-(a) parse-only recovery, productive (take 3)
+
+- run_id 20270101T210136Z. Pre-run script ok:false "failed to parse JSON response from crawl-triage output" but `## Response` held an INTACT ```json decisions array (take 3 / reference 3 / skip 14). One-check discriminator worked as documented: jumped to `## Response`, parsed, honored as work queue.
+- All 3 takes verified fresh before writing: content-hash unique among inbox files, and wiki grep confirmed no prior coverage of the specific events (文心智能体平台 shutdown, AgiBot Pudong cluster new claims, Grok 5 test claim).
+- take dispositions: (1) baidu-ernie.md dated section (platform shutdown 12-31 0:00, economics thesis marked article-side claim; flagged china-ai-agent-ecosystem.md AgentBuilder row for status update next run). (2) agi-bot.md dated section, BUT WITA filing already on china-ai-model-filing.md (11-30) — cross-ref only, no duplication; neighbor company MicroGenius surgical-LLM claim kept as unverified single-source. (3) Grok 5 claim → entities/spacex.md (no xai page exists; spacexsi.com source + Colossus/xAI integration rationale noted, marked 単一ソース・未検証, migration note for future xai page).
+- Leaks this run: one — CN 面 U+9762 inside my JP prose (「全面超越」 quoting the v2ex post). Caught ONLY by the CN-denylist codepoint audit (rendered as a legit-looking glyph in the tail read). Fix = paraphrase to 上回る (wording change, not a re-typed CJK replacement — no fix re-leak). Lesson: when quoting Chinese post text in Japanese prose, prefer paraphrase over verbatim CN phrases; verbatim CN quotes are denylist-hit magnets.
+- ascii-decl gate fired AGAIN on literal CJK in the build script (3rd+ occurrence of the utf-8-decl corollary). Script had literal CJK strings → dropped ascii decl, no escaping surgery. Working shape confirmed.
+- Commits: aa785be (pages+inbox, narrow), 592597c (index+log). Append-only invariant on log.md = 0 deletion lines. No trending/newsletter overlap (morning active-crawl + 3655c8f trending both disjoint).
