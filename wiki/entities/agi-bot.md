@@ -1,7 +1,7 @@
 ---
 title: AgiBot（智元机器人）— 中国人形机器人出货No.1企業
 created: 2026-04-26
-updated: 2026-08-25
+updated: 2027-01-01
 tags: [company, humanoid-robot, china, hardware, manufacturing]
 aliases: ["AgiBot", "智元机器人", "智元创新", "AGIBOT", "Zhiyuan Robotics"]
 source_lang: zh-CN
@@ -108,6 +108,16 @@ ChinAI #372 / 晚点LatePost（2026-08-24）の報道により、智元の「生
 - 米側の人才面ではDHSがCPT（curricular practical training）を厳格解釈し留学生のco-op・インターン抑制の方向（ChinAI #372 併載記事）。中国人材流出・確保の文脈で留意
 
 > **出典**: ChinAI #372（Jeff Ding, 2026-08-24）raw `substack.com--app-link-post--3d6d6829.md`; 晚点LatePost 翻訳 raw `substack.com--redirect-f7d89800-e93d-430b-9564-277191b29458--2c01592d.md`; The Robot Report / FCCロボット規制 raw `substack.com--redirect-6d0e6cf7-7720-4bd5-8928-a4ebb90d1073--473d2f8f.md`
+
+## 浦東ロボットクラスタの最新成果（新智元、2027-01-01）
+
+新智元（微信公众号、2027-01-01）が浦東新区のロボット企業群の相次ぐ成果を集中報道。智元関連では以下を確認：
+
+- **具身研究中心の第二世代一体化モデル**: 智元が第二代一体式モデルを含む新成果2項を発表（本文プレビューは第2世代一体化モデル以降が未受領のため仕様詳細は未取得）
+- **WITA 備案の位置づけ**: 全国初の「具身智能交互大模型」としての WITA（硅光动语）合規备案は 2026-11-30 クロール分で既に `concepts/china-ai-model-filing.md` に記録済み。本報道はその浦東クラスタ文脈での再言及
+- **ミニ侵入ロボット側（参考）**: 微创机器人が神经元 **MicroGenius マルチモーダル自律手術大模型**を基盤に、**世界初の「大模型自律手術」動物実験**を完了と報道。智元本体ではなく浦東クラスタ隣接企業であり、単一ソースの主張として未検証で併記
+
+> **出典**: 新智元 2027-01-01（wechat-media、プレビューのみ・本文未受領）[T3]。WITA备案詳細: `concepts/china-ai-model-filing.md`（2026-11-30 節）
 
 ## 関連企業
 

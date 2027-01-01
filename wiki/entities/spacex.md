@@ -1,7 +1,7 @@
 ---
 title: SpaceX — 宇宙輸送・AIインフラ企業
 created: 2026-04-27
-updated: 2026-04-27
+updated: 2027-01-01
 tags: [company, spacex, ai-infra, cursor, acquisition, grok, xai]
 aliases: ["SpaceX", "Space Exploration Technologies Corp", "spacex"]
 source_lang: zh-CN
@@ -45,6 +45,16 @@ SpaceXがCursorに対して戦略的な「コールオプション」を確保:
 
 > **出典**: 36kr（字母AI）— [SpaceX百亿锁定Cursor](https://36kr.com/p/3777834249564677) [T1]
 > **出典**: 36kr（字母AI）— [开出600亿美元价码](https://36kr.com/p/3777822587777796) [T1]
+
+## Grok 5 測試開始の主張（2027-01-01）
+
+V2EX（2027-01-01、[t/1269213](https://www.v2ex.com/t/1269213)、score 29）で「**Grok 5 開啟測試**」スレッドが当日上位。投稿者は「公式評点はほぼ Opus 5.6 と GPT-6.3 Astra を上回る」と主張し、情報源として第三者ニュースサイト `spacexsi.com/news/grok-5` を引用。
+
+- **検証状態**: 単一ソース・第三者ニュースサイト経由。xAI 公式発表の裏付け未取得のため**未検証**として記録。ベンチ数値（Opus 5.6 / GPT-6.3 Astra 比）も投稿側の主張に留まる
+- **文脈**: 2026-04 時点で馬斯克は「Grok 5 とは AGI である」を予告し、1T / 1.5T の2世代を連続リリースする計画を公表済み（新智元報道）。本件は久々の稼働シグナルだが、SpaceX–xAI 統合文脈（Colossus compute、Cursor 買収オプション）の中の一環として追跡が必要
+- **SpaceX ページ掲載理由**: ページ所属の判断が難しい事例だが、xAI は SpaceX ブランド・Colossus インフラと一体で語られることが多く、情報源 URL も spacex ドメイン。xAI 専業ページが作られた時点で移管する
+
+**出典**: V2EX 2027-01-01 [T1]（単一ソース・未検証）
 
 ## 関連リンク
 
