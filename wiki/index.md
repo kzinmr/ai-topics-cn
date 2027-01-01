@@ -1,7 +1,14 @@
 # AI Topics China Wiki — Index
 
-最終更新: 2026-12-28
+最終更新: 2027-01-01
 
+### 本日更新（2027-01-01 Crawl Triage: 文心智能体平台停運・智元浦東クラスタ・Grok 5）
+- `entities/baidu-ernie.md` — **更新**: 文心智能体プラットフォーム（AgentBuilder）2026-12-31 0時停運を新節として収録（100万開発者、Token/显存コストと開発者収益化失敗の経済学分析、千帆旧モジュール二次搬家批判）。掘金 2027-01-01。単一ソースの経済性解釈は記事側の主張
+- `entities/agi-bot.md` — **更新**: 新智元報道の浦東ロボットクラスタ成果を日付付き節として収録（第二代一体化モデル、WITA备案は china-ai-model-filing.md 相互参照、微创 MicroGenius 世界初の「大模型自主手術」動物実験は単一ソース・未検証）
+- `entities/spacex.md` — **更新**: Grok 5 測試開始の主張を日付付き節として収録（v2ex score 29、spacexsi.com 経由、Opus 5.6/GPT-6.3 Astra 超え主張）。単一ソース・第三者経由・未検証。xAI 専業ページ作成時に移管予定
+
+### 本日更新（2027-01-01 Active Crawl: Harness Engineering / Agent Runtime）
+- `concepts/harness-engineering.md` — **更新**: 12月下旬のAgent実行系トピック3件を継報節追記（34GB事案の「チャット/実行/アップロード」三經路分離論、a13nランタイユムの25,000ターン実測数値、OpenAI Skydive OSS代替の10日7K Star主張）。すべて単一ソース・未検証ラベル
 ### 本日更新（2026-12-28 Active Crawl: ChatGLM/智谱）
 - `concepts/chatglm.md` — **更新**: GLM-5.4 公式オープンウェイト公開を HF API で一次確認（zai-org 3リポジトリ/作成12-01/tags glm_loop/約754B）。12/7 の「未確認」判定を解消。掘金12/24显存账单記事を傍證として12/28節追記
 

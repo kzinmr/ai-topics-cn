@@ -5965,3 +5965,13 @@ Originating conversation: (scheduled cron)
 |クローリング候補：なし（source_count>=3の16件はすべて直接ページ登録（deepseek/qwen/kimi/doubao/tencent-hunyuan/mcp-china/vibe-coding-china/cursor-china-adoption/china-ai-agent-ecosystem/china-open-source-ai/china-local-deployment/chatglm）または間接カバーすみ（AI Agent=china-ai-agent-ecosystem hints, RAG=dify hints, Anthropic=claude系，量化=vram-optimization hints, AI安全/対齐は各コンセプトページ, 多模态は各モデルエンティティ hints, 規制=china-ai-regulation, 文心一言=china-ai-agent-ecosystem間接），全球エンティティ（Claude/OpenAI/GPT/Gemini/Cursor/MiniMax）は意圖的未登録を維持）
 |
 |判定：新規ページなし、新規 YAML提案なし（steady state）。log.mdのみコミット。
+|## [2027-01-01] crawl-triage | run_id 20270101T210136Z
+|
+|- case-(a) parse-only: pre-run ok:false (failed to parse JSON) but ## Response held intact decisions array (take 3 / reference 3 / skip 14). Decisions honored as work queue.
+|- checkpoint: run_id 20270101T210136Z (ok:true, injected intact). take 3 items verified fresh (content-hash unique, no prior coverage).
+|- take1 文心智能体プラットフォーム停運（12-31 0時, 100万開発者, Token/显存コスト収益化失敗）→ entities/baidu-ernie.md 新節。concepts/china-ai-agent-ecosystem.md の AgentBuilder 行は閉鎖ステータス要更新（次回フォローアップ）。
+|- take2 智元（AgiBot）浦東クラスタ成果（新智元, プレビューのみ・本文未受領）→ entities/agi-bot.md 日付付き節。WITA备案は concepts/china-ai-model-filing.md 11-30節で既出のため相互参照のみ。微创 MicroGenius 世界初の「大模型自主手術」動物実験は隣接企業・単一ソース未検証で併記。
+|- take3 Grok 5測試開始の主張（v2ex score 29, spacexsi.com 経由, Opus 5.6/GPT-6.3 Astra 超え主張）→ entities/spacex.md 日付付き節。単一ソース・未検証ラベル。xAI専業ページ作成時に移管予定。
+|- reference 3 / skip 14 は checkpoint 判定に従い処理済み（RAG入門x3, Kimi吹捧, AGENTS.md解説シリーズ等は既存概念ページ網羅済み）。
+|- 同日朝の active-crawl（harness-engineering）と trending-topics（3655c8f）とは対象が重複しない。
+|
