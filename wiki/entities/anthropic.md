@@ -1,7 +1,7 @@
 ---
 title: Anthropic — AI研究企業
 created: 2026-04-17
-updated: 2026-12-08
+updated: 2027-01-02
 tags: [company, lab, ai-safety, claude, anthropic]
 aliases: ["Anthropic", "anthropic"]
 source_lang: zh-CN
@@ -133,6 +133,15 @@ Anthropicが中国5社（Alibaba/Qwen、Moonshot/Kimi、DeepSeek、Zhipu/GLM、X
 - **掘金「GPT-6 Sol 和 Claude Opus 5.5 发布，直接杀死比赛！」（JavaGuide、2026-09-23、score 1、本文先頭のみ受領）**: 09-23 クロールでプレビューのみ記録した「GPT-6 Sol と Claude Opus 5.5 の同日リリース」報道（[[entities/openai]] 09-23 続報節参照）の同主題別記事。本文冒頭によれば「今日凌晨、OpenAI と Anthropic が相次いで GPT-6 Sol と Claude Opus 5.5 をリリース。两家又撞到同一天」とのことで、**Opus 5.5 について「Fable 5.1 に迫る性能」という前回の見出しレベル情報に加え、中国側大型アカウント（JavaGuide）がリリース当日の反応記事を書いている**ことが確認できた。ただし受領本文は冒頭数文のみ（「Claude Opus 5 が凄く牛逼いという投稿を多く目にした」以降が未スクレイプ）で、性能・価格の数値的裏取りは依然不可能。同一リリース弧の二次観測であり**検証ステータスは据え置き（単一ソースチェーン・プレビュー部分受領・未検証）**。
 
 > **出典**: 掘金 post/7688571406653849646（JavaGuide、本文日付 2026-09-23、収集 2026-09-24）[T1・同チェーン二次記事・未検証]
+
+## Anthropic Rattle の非公式開示 — 中国個人開発者の自研言語 CuTT との撞車（2027-01-02、プレビューのみ・単一ソース・未検証）
+
+- **主張（見出し・プレビューのみ）**: 掘金（zrr1999、本文日付 2027-01-02、score 0）「去年 3 月开源自研语言，12 月撞车 Anthropic Rattle：从「想少写测试」到 CuTT 的 9 个月复盘」によると、**Anthropic は 2026 年 12 月に "Rattle" という言語（系）を公開**しており、中国の個人開発者が 2025 年 3 月から独自開発していたテスト低減目的の言語 **CuTT** と設計意図が「撞車」（衝突/重複）したという。同記事は同一の exprc 式コンパイラを題材に **Rattle の「双語言隔離」と CuTT 側の「Spore 単語法同ファイル互証」を対照実験**し、9 か月の演进復盤・6 言語対照・現段階の低リスク用法を添付している。Rattle の公式発表ページ・仕様書は未受領で、機能範囲はプレビュー記述のみ。
+- **位置づけ（推論）**: Anthropic が言語レベルのツールを投入したという主張は本ページ既存の節（Routines/Hooks、Claude Code Skills）に続くエージェント周辺インフラ拡張の一環と読めるが、「Rattle」の名称・公開時期・仕様のいずれも一次ソース未確認のため、事実として断定しない。中国側コミュニティが Anthropic 新製品を"撞車"（後追い発覚）として消費する構図は、AI 系ベンダーの新機能報道チェーン（例: 2026-11 の Siren 評測、12-08 Verification Portal 障害）と同型。
+
+> **出典**: 掘金 [post/7725725393327620150](https://juejin.cn/post/7725725393327620150)（zrr1999、収集 2027-01-02）[T3・プレビューのみ・単一ソース・未検証]
+
+生記事: `raw/articles/juejin--anthropic-rattle-cutt--adb02215.md`
 
 ## 関連リンク
 

@@ -1,7 +1,7 @@
 ---
 title: "Coding Agent 静默中断 — Premature Turn Termination"
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2027-01-02
 tags: [ai-agents, coding-agent, reliability, failure-mode, v2ex]
 aliases: ["premature-turn-termination", "空闲turn", "静默中断", "idle-turn"]
 source_lang: zh-CN
@@ -48,6 +48,15 @@ source_lang: zh-CN
 
 - turn-basedエージェントのプロトコル上「tool callなし＋実質内容なし」は暗黙にターン終了と解釈される設計であり、モデルが長セッションでこの状態に確率的に入る限り再発する。
 - 可靠性はモデルの自覚に依存させず、**外部フック＋空闲率メトリクス**で担保する方向が示唆される。これは[[harness-engineering]]の外部化（externalization）論、[[agent-team-swarm]]の産出保存則（子Agent分割の情報回収が2.3倍で頭打ち）と方向を同じくする、マルチAgent運用の「モデル側改善では解決しない制約」一族。
+
+## 続報（2027-01-02 crawl-triage）: 「加提醒」無効・産物検証の外部化が有効（単一ソース・未検証）
+
+- **報告（本文受領・掘金 樊小肆、本文日付 2026-12-31、score 5）**: DeepSeek 系モデルに切替えた coding agent で調査行為が収束しなくなる再発を確認。**プロンプトでの「提醒」（リマインド指示）追加は無効**で、効いたのは構造変更のみ — (1) 調研方案を**ファイルに書き出させる**、(2) 検証表（验收表）に**成果物チェック（产物检查）を追加**する、の 2 点。過程指標（プロセス側の合否判定）は全通過したが、実際に生成物を調べると **13 実行中まともに使えたのは 2 実行のみ**という「验收全绿、页面空白」事案。
+- **位置づけ（推論）**: 本ページの対策実効度ランキング（プロンプト指示は無効・外部フック有効）と同一方向の追加証拠。「検証の合格判定をモデルの自己申告から外部成果物検査へ移す」harness-engineering 外部化論の実務事例。単一ユーザー実測のため比率・再現条件は未検証。
+
+> **出典**: 掘金 [post/7724985308610248730](https://juejin.cn/post/7724985308610248730)（樊小肆、収集 2027-01-02）[T1・単一ソース・未検証]
+
+生記事: `raw/articles/juejin--agent-output-verification--d9f80072.md`
 
 ## 出典
 
