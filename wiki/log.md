@@ -5997,3 +5997,14 @@ Originating conversation: (scheduled cron)
 |- trending-topics job fired earlier today (b76a31c), so today's wave is not collect strays.
 |- latest digest: 2026-12-25 (ChinAI c31acd1e). 決定 変更なし. トリアージ job no-op.
 |
+|## [2027-01-02] crawl-triage(2) | run_id 20270101T210136Z (case-a parse-only, manual fresh-day triage)
+|
+|- case-(a) parse-only: pre-run ok:false (failed to parse JSON response) but ## Response held intact decisions JSON (18 decisions, take 0 / reference 0 / skip 18, checkpoint_run_id 20270101T210136Z). Checkpoint is the stale 60-candidate evening wave (53x aafeba3f flood) - all skip verdicts are saturation-recollections, honored as no-op.
+|- manual fresh-day triage (my own take/reference/skip split since the LLM decisions covered only the stale checkpoint): 45 fresh inbox files for 2027-01-02 (juejin 15 + v2ex 30), hash-dedup vs older copies applied.
+|- take 3: (1) 验收全绿页面空白 (樊小肆 12-31, score 5) -> premature-turn-termination.md dated section: reminder-injection ineffective, externalization of acceptance checks effective, 13 runs -> only 2 usable outputs. (2) 不配合的 Claude 安全分析 (掘金安东尼 01-01, score 0) -> agent-team-swarm: subagent split as guardrail risk-isolation layer (750+ subagents, 200k lines, vuln-repro isolated). (3) Anthropic Rattle / CuTT 撞车 (zrr1999 01-02, score 0) -> anthropic.md dated section, preview-only single-source claim. All marked 未検証.
+|- reference 1: 本地沙盒实测 87 款 AI Agent CLI 压缩基准 (PerrinYong 01-01, score 0, preview-only) - logged here only, no page change (concrete numbers not scraped).
+|- skip (main): 87款CLI 以外の再収集群 (Orca 22463d31 x4 / AGENTS.md 08a3a267 x3 / GLM 免费额度 39c03f94 x3 / TEA 34d694a9 x3 / Alma 记忆 6bae75b4 x2 / AI-Gateway c49139cb x9 / Pi d4ba26f0 x34 / Anthropic Git f6b74083 / Blender 92cf927e x3 / 导演工作台 ab4f3fc1 x2 = saturation-recollections), 文心停运 b7bb3a74 (already taken 01-01 commit aa785be), v2ex promo (Plus 代充 c49b0472 / API 中转推广 476d259f / 兑换码 35da107f), side-project showcases (HushDock, eros3-ai, 桌面助手, 字幕app, Rust-Tauri 工具), 暂无内容/闲聊系 (销售岗位, 启发式学习, agy 重置, 额度重置), 不封号解密微信db (privacy-gray tool promo), AI 破甲方案 (jailbreak solicitation).
+|- no overlap with today's trending (b76a31c) and morning newsletter-triage no-op (0afe948).
+|- raw articles: 3 saved to wiki/raw/articles/ (d9f80072 / dd203807 / adb02215).
+|- commits: 61e8269 (pages + raw), this entry + index in follow-up commit.
+|

@@ -1,7 +1,11 @@
 # AI Topics China Wiki — Index
 
-最終更新: 2027-01-01
+最終更新: 2027-01-02
 
+### 本日更新（2027-01-02 Crawl Triage(2): 産物検証の外部化・护栏迂回分割・Anthropic Rattle）
+- `concepts/premature-turn-termination.md` — **更新**: 続報（12-31 収集 01-02 受領）「验收全绿页面空白」事案を収録（リマインド指示無効・方案のファイル化と検証表への産物チェック追加が有効、13実行中2実行のみ使える）。単一ソース・未検証
+- `concepts/agent-team-swarm/index.md` — **更新**: 子Agent分割の护栏迂回用途（Claude セキュリティ監査で750+子智能体・脆弱性再現のみ独立隔離）。単一ソース・未検証
+- `entities/anthropic.md` — **更新**: Anthropic Rattle 公開主張を日付付き節として収録（2026-12 公開の主張、中国個人開発者 CuTT と撞車、対照実験）。プレビューのみ・単一ソース・未検証
 ### 本日更新（2027-01-01 Crawl Triage: 文心智能体平台停運・智元浦東クラスタ・Grok 5）
 - `entities/baidu-ernie.md` — **更新**: 文心智能体プラットフォーム（AgentBuilder）2026-12-31 0時停運を新節として収録（100万開発者、Token/显存コストと開発者収益化失敗の経済学分析、千帆旧モジュール二次搬家批判）。掘金 2027-01-01。単一ソースの経済性解釈は記事側の主張
 - `entities/agi-bot.md` — **更新**: 新智元報道の浦東ロボットクラスタ成果を日付付き節として収録（第二代一体化モデル、WITA备案は china-ai-model-filing.md 相互参照、微创 MicroGenius 世界初の「大模型自主手術」動物実験は単一ソース・未検証）
